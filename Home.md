@@ -1,2 +1,2 @@
 ## Setup
-- [Steup GitHub](Setup-GitHub)
+- [Setup GitHub](Setup-GitHub)
