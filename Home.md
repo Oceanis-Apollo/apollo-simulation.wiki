@@ -1,2 +1,8 @@
+## Simulateurs
+Il existe un nombre assez restreint de simulateurs pour les missions Apollo. A ce jour 3 sont listés ici, mais cette liste n'est peut-être pas exaustive.  
+- [Orbiter 2016 + AMSO](https://www.acsoft.ch/AMSO/2016/2016.html): AMSO est un module (addon) pour le simulateur spatial Orbiter. La philosophie de ce module porte plutôt sur la navigation spatiale. Toutes les fonctionnalités du CSM ne sont pas simulées. Le pilotage est donc bien présent mais ne fait pas appel spécifiquement à toutes les commandes du CSM ou du LEM. La simulation est ici plutôt tournée vers les principes de la navigation qui conduisent à permettre la mission. On retrouve toutes les phases permettant d'aller de la Terre à la Lune et de revenir. On comprend comment fonctionne le train spatial dans son ensemble, et comment on navigue entre la planète et son satellite. On simule aussi les opérations sur le sol lunaire.
+- [Orbiter 2016 + NASSP](https://github.com/orbiternassp/NASSP): NASSP est aussi un module pour le simulateur spatial Orbiter. Cette fois ci, la simulation est essentiellement portée sur le fonctionnement du CSM et du LEM. Quasiment la totalité des commandes de ces deux composants du train spatial Apollo sont simulés. Cela permet donc de comprendre le fonctionnement des systèmes Apollo. En particulier on peut détailler la totalité des procédures courantes. En particulier on découvre la gestion de l'énergie, ce qui était un sujet très important dans le CSM. Mais on a aussi accès à l'ensemble des commandes de navigation, et donc comment le CSM était orienté dans l'espace, comment les moteur fonctionnaient, etc. En revanche, les EVA ne sont quasiment pas pris en charge par NASSP. 
+- Reentry
+
 ## Setup
 - [Setup GitHub](Setup-GitHub)
