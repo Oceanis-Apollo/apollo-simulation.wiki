@@ -12,6 +12,7 @@ ssh-add C:\Users\xxxxx\.ssh\id_ed25519
 
 Ajouter la clef publique dans l'interface GitHub.
 
+Tester la connexion
 ```bash
 ssh -T git@github.com
 ```
