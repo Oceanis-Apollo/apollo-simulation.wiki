@@ -1,17 +1,25 @@
+Dans la documentation qui suit on fait référence aux variables définies dans [Setup Environement]()
+
 ## Clef SSH
-```bash
+En utilisant un terminal PowerShell ADMIN
+```ps
 ssh-keygen -t ed25519 -C "your_email@example.com"
-# Sauvegarde dans /c/Users/jerom/.ssh/id_ed25519 (crée 2 fichiers)
-eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_ed25519
+# Sauvegarde dans C:\Users\xxxxx/.ssh/id_ed25519 (crée 2 fichiers)
+Get-Service -Name ssh-agent | Set-Service -StartupType Manual
+Start-Service ssh-agent
+ssh-add C:\Users\xxxxx\.ssh\id_ed25519
 ```
+
 Ajouter la clef publique dans l'interface GitHub.
+
 ```bash
 ssh -T git@github.com
 ```
 
 ## Cloner le projet
-```bash
+Il faut bien évidemment avoir préalablement installé [Git Windows](https://git-scm.com/install/windows).
+
+```bat
 cd /git/home
 git clone git@github.com:Oceanis-Apollo/apollo-simulation.git
 cd apollo-simulation
