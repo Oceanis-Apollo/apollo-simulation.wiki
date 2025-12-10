@@ -8,6 +8,7 @@ Lequel choisir?
 Orbiter et ses modules est open source, Rentry n'est pas très cher (à ce jour 34€). La bonne idée serait donc de se munir des trois simulateurs, car ils sont relativement complémentaires. AMSO permet de comprendre le déroulement global de la mission, comment s'effectue la navigation Terre-Lune, et permet de découvrir les paysages lunaires en EVA. NASSP permet de mettre en pratique la navigation en utilisant les vraies commandes employées par les astronautes, mais dans un contexte un peu austère et sans EVA. Cependant NASSP permet de simuler n'importe quelle mission réelle ou imaginaire en effectuant toute la navigation. Rentry permet d'accéder à une simulation plus réaliste mais dont le scénario est plus contraint. On y déroule la mission en actionnant toutes les commandes conformément à la check list. Par ailleurs Rentry est plug and play, contrairement à Orbiter qui est plus complexe à configurer.
 
 ## Setup
+- [Setup Environment]()
 - [Setup GitHub](Setup-GitHub)
 
 ## Installation
