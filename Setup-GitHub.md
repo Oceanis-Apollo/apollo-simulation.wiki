@@ -1,4 +1,4 @@
-Dans la documentation qui suit on fait référence aux variables définies dans [Setup Environement]()
+Dans la documentation qui suit on fait référence aux variables définies dans [Setup Environment](Setup-Environment)
 
 ## Clef SSH
 En utilisant un terminal PowerShell ADMIN
@@ -20,7 +20,7 @@ ssh -T git@github.com
 Il faut bien évidemment avoir préalablement installé [Git Windows](https://git-scm.com/install/windows).
 
 ```bat
-cd /git/home
+cd /D %_GIT_ROOT%
 git clone git@github.com:Oceanis-Apollo/apollo-simulation.git
 cd apollo-simulation
 git config user.name "My Name"
