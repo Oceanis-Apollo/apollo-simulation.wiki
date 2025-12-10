@@ -1,2 +1,3 @@
-- X
-- Y
+- Home
+- Setup
+  - Setup GitHub
