@@ -5,5 +5,5 @@ On suggère aussi de travailler dans un terminal CMD.
 ```bat
 set _GIT_ROOT=\path\to\git\root\for\project
 set _APL_SIM=%_GIT_ROOT%\apollo-simulation 
-set _ORBITER_2016=%_APL_SIM%\orbiter-2016
+set _ORBITER_2024=%_APL_SIM%\orbiter-2024
 ```
