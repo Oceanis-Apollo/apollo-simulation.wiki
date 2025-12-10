@@ -1,2 +1,12 @@
-## Installation de Orbiter 2016
-Il faut préalablement avoir installé Orbiter 2016. On suggère d'effectuer cette installation dans `%_APL_SIM%\`. Cf. [Installation Orbiter 2016]().
+AMSO est un module (addon) Orbiter. Désormais AMSO a été porté pour Orbiter 2016, on peut donc l'installer dans cette version du simulateur.
+
+## Installation de Orbiter
+Pour disposer de AMSO il faut préalablement avoir installé Orbiter 2016. On suggère d'effectuer cette installation dans `%_APL_SIM%\`. Cf. [Installation Orbiter 2016](Installation-Orbiter-2016).  
+**NOTA BENE**: A date de rédaction de cette documentation, un test de AMSO dans Orbiter 2024 a été effectué. AMSO ne fonctionne pas dans Orbiter 2024.  
+
+## Installation du module AMSO
+La page officielle du module AMSO est: [Apollo Mission Sim for Orbiter](https://www.acsoft.ch/AMSO/amso.html). On y trouve les liens de téléchargement du module pour Orbiter 2010-P1 mais aussi Orbiter 2016.
+
+On télécharge donc l'archive contenant AMSO (à ce jour `AMSO-2016-123-191221.zip`) et on extrait cette archive dans la racine d'orbiter (`%_ORBITER_2016%`).
+
+Pour tester l'installation on démarre Orbiter. 
