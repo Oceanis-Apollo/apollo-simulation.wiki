@@ -18,7 +18,7 @@ Le client graphique D3D9 améliore grandement le rendu dans Orbiter. Il convient
 
 Là encore le site d'origine du développeur de ce client a disparu. Il faut donc trouver des archives:
 - [D3D9 for Orbiter 2016 R4.26 - Orbiter Forum](https://www.orbiter-forum.com/resources/d3d9-for-orbiter-2016.5493/)
-- [[D3D9 for Orbiter 2016 R4.26 - Archives Oceanis Apollo](https://drive.google.com/file/d/1WHDWNgs8RPAg9Q-TZXKdyoFSh0CD-CNy/view?usp=sharing)
+- [D3D9 for Orbiter 2016 R4.26 - Archives Oceanis Apollo](https://drive.google.com/file/d/1WHDWNgs8RPAg9Q-TZXKdyoFSh0CD-CNy/view?usp=sharing)
 
 Ce client est un module qu'on installe en dézippant l'archive en racine de `%_ORBITER_2016%`.
 
