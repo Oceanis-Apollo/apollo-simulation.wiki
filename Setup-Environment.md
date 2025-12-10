@@ -4,5 +4,5 @@ On suggère aussi de travailler dans un terminal CMD.
 
 ```bat
 set _GIT_ROOT=\path\to\git\root\for\project
-set _APL_SIM=%_GIT_ROOT\apollo-simulation 
+set _APL_SIM=%_GIT_ROOT%\apollo-simulation 
 ```
