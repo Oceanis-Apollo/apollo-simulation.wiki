@@ -10,5 +10,14 @@ On utilise la version ZIP d'Orbiter 2016.
 
 L'installation consiste usuellement à désarchiver Orbiter 2016 dans le répertoire projet `orbiter-2016` qui vient (presque) vide du repository Git. Ce répertoire est désigné par la variable d'environnement `%_ORBITER_2016%`. On peut évidement choiri tout autre emplacement si on y tient.
 
-On teste que le logiciel fonctionne en lançant `orbiter.exe`.
-Il est possible qu'il soit nécessaire de modifier les paramètres Video dans le Launchpad.
+On teste que le logiciel fonctionne en lançant `orbiter.exe` (pas `Orbiter_ng.exe`).
+Il est possible qu'il soit nécessaire de modifier les paramètres *Video* dans le *Launchpad*. On veut juste vérifier qu'une image s'affiche lorsqu'on lance un scénario.
+
+## Jarmonik's D3D9
+Le client graphique D3D9 améliore grandement le rendu dans Orbiter. Il convient donc de l'installer.
+
+Là encore le site d'origine du développeur de ce client a disparu. Il faut donc trouver des archives:
+- [D3D9 for Orbiter 2016 R4.26 - Orbiter Forum](https://www.orbiter-forum.com/resources/d3d9-for-orbiter-2016.5493/)
+Si ca ne fonctionne pas il est possible que le problème *DirectX Runtime* évoqué dans la documentation `%_ORBITER_2016%\Doc\D3D9Client.pdf` soit en cause. Dans ce cas, il faut suivre le lien donné dans la documentation: [DirectX End-User Runtimes - Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=8109).  
+On exécute le fichier `.exe` téléchargé. Ce dernier demande un répertoire temporaire dans lequel il désarchive une quantité de fichiers. Parmi ces fichiers se trouve `DXSETUP.exe` qu'on exécute, ce qui conduit à l'installation de DirectX. Une fois cette installation terminée, on peut se débarasser de l'espace temporaire de désarchivage, ainsi que le fichier d'archives auto-extractibles.  
+Une fois cette correction effectuée, on refait le test.
