@@ -9,3 +9,6 @@ Orbiter et ses modules est open source, Rentry n'est pas très cher (à ce jour 
 
 ## Setup
 - [Setup GitHub](Setup-GitHub)
+
+## Installation
+- [Installation AMSO]()
