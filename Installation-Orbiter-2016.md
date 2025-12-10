@@ -27,3 +27,15 @@ Une fois le client installé, on le teste en lançant `Orbiter_ng.exe`. Dans le 
 Si ca ne fonctionne pas il est possible que le problème *DirectX Runtime* évoqué dans la documentation `%_ORBITER_2016%\Doc\D3D9Client.pdf` soit en cause. Dans ce cas, il faut suivre le lien donné dans la documentation: [DirectX End-User Runtimes - Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=8109).  
 On exécute le fichier `.exe` téléchargé. Ce dernier demande un répertoire temporaire dans lequel il désarchive une quantité de fichiers. Parmi ces fichiers se trouve `DXSETUP.exe` qu'on exécute, ce qui conduit à l'installation de DirectX. Une fois cette installation terminée, on peut se débarasser de l'espace temporaire de désarchivage, ainsi que le fichier d'archives auto-extractibles.  
 Une fois cette correction effectuée, on refait le test.
+
+## XRSound
+Dans Orbiter 2016 le son n'est pas natif, il est produit par un module. Il en existe plusieurs (deux pour ce que j'en sais: XRSound et OrbiterSound). Désormais, la majorité tend à utiliser XRSound.
+
+On peut télécharger XRSound depuis sa source officielle:  
+- [XRSound - Altea Aerospace](https://www.alteaaerospace.com/index-3.html)  
+- [XRSound Official 2.0 - Orbiter Forum](https://www.orbiter-forum.com/resources/xrsound-official.5455/)
+- [XRSound Official 2.0 - Archives Oceanis Apollo](https://drive.google.com/file/d/1_MMYk80zode-gMEa1V8XZa2yvG8eepd-/view?usp=sharing)
+
+On dézippe le module en racine de `%_ORBITER_2016%`.  
+
+Pour tester il faut activer le module *Modules* et *Sound module for Orbiter / XRSound*. Puis lancer un scénario. Le module fait entendre la phrase "Welcome on board commander..." au démarrage de tout scénario.
