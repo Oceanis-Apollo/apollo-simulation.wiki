@@ -39,3 +39,7 @@ On peut télécharger XRSound depuis sa source officielle:
 On dézippe le module en racine de `%_ORBITER_2016%`.  
 
 Pour tester il faut activer le module *Modules* et *Sound module for Orbiter / XRSound*. Puis lancer un scénario. Le module fait entendre la phrase "Welcome on board commander..." au démarrage de tout scénario.
+
+## Installations complémentaires
+Il existe un certain nombre d'installations facultatives qui permettent d'améliorer la simulation ou simplifier l'usage.
+- [Installation des Textures Haute Résolution Orbiter](Installation-des-Textures-Haute-Résolution-Orbiter): Orbiter vient avec des modèles planétaires par défaut assez simplistes. Des fichiers plus détaillés ont été produits, utilisant les données d'observation des diverses sondes qui ont orbité autour des principaux objets du système solaire. Il est **FORTEMENT RECOMMANDE** de procéder à leur installation.
