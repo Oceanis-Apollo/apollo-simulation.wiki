@@ -12,4 +12,9 @@ La page officielle du module AMSO est: [Apollo Mission Sim for Orbiter](https://
 
 On télécharge donc l'archive contenant AMSO (à ce jour `AMSO-2016-123-191221.zip`) et on extrait cette archive dans la racine d'orbiter (`%_ORBITER_2016%`).
 
-Pour tester l'installation on démarre Orbiter. 
+Pour tester l'installation du module on démarre Orbiter, et on choisit un scénario AMSO.
+
+## 
+Le document [ReadMeFirst.txt](https://www.acsoft.ch/AMSO/2016/ReadMeFirst.txt) qu'on peut trouver en ligne ainsi que dans la documentation (`%_ORBITER_2016%\Doc\AMSO\ReadMeFirst.txt`) indique un certain nombre de choses à installer en plus du seul module AMSO.
+
+AMSO fonctionne correctement uniquement avec le modèle 3D *High Resolution Moon*. Il est donc indispensable de procéder à l'étape [Installation des Textures Haute Résolution]() comme proposé lors de l'installation d'Orbiter.
