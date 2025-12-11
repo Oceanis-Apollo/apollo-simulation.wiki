@@ -1,7 +1,7 @@
 AMSO est un module (addon) Orbiter. Désormais AMSO a été porté pour Orbiter 2016, on peut donc l'installer dans cette version du simulateur.
 
 ## Installation d'Orbiter
-Pour disposer de AMSO il faut préalablement avoir installé Orbiter 2016. On suggère d'effectuer cette installation dans %_ORBITER_2016%` (`orbiter-2016`) comme décrit dans [Installation Orbiter 2016](Installation-Orbiter-2016).  
+Pour disposer de AMSO il faut préalablement avoir installé Orbiter 2016. On suggère d'effectuer cette installation dans `%_ORBITER_2016%` (`orbiter-2016`) comme décrit dans [Installation Orbiter 2016](Installation-Orbiter-2016).  
 **NOTA BENE**: A date de rédaction de cette documentation, un test de AMSO dans Orbiter 2024 a été effectué. AMSO ne fonctionne pas dans Orbiter 2024.  
 
 ## Installation du module AMSO
