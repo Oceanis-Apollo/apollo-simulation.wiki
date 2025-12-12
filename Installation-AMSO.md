@@ -29,7 +29,7 @@ AMSO est cablé pour fonctionner avec Orbiter Sound, or ici nous utilisons plut�
 
 Le principe de SoundBridge étant d'émuler OrbiterSound dans XRSound, il faut impérativement activer le module *OrbiterSound*  ET *XRSound* depuis le *launchpad*.
 
-## Configuration
+## Configuration Graphique
 
 Pour faire fonctionner correctement AMSO, le concepteur indique que l'on doit utiliser le client graphique D3D9, version R3.13. Il déconseille l'usage d'une version ultérieure (comme R4.26). Cependant nous avons effectué les tests d'AMSO avec R3D9 version R4.26. Si des problèmes notables venaient à apparaitre dans le temps nous corrigerions cette documentation.  
 En lien avec D3D9, la configuration d'AMSO impose que dans le *launchpad* on effectue les réglages suivants:  
