@@ -46,3 +46,9 @@ En lien avec D3D9, la configuration d'AMSO impose que dans le *launchpad* on eff
 *Video / Advanced*: Cocher *Experimental lunar terrain interpolation*. (**D3D9 R3.13**)
 *Video / Advanced*: *Reflexion and custom camera settings / Reflexion mode*: sélectionner *Full scene*.
 
+## Modules de Navigation
+Pour effectuer la navigation Terre Lune avec AMSO il faut disposer de deux modules "classiques" de navigation:
+
+- Interplanetary MFD (IMFD): Ce module permet de calculer les trajectoires dans le système solaire, et ainsi définir les paramètres adéquats pour effectuer le trajet Terre Lune, aller et retour. Cet utilitaire se présent sous forme d'un MFD (Multi Functionnal Display = interface d'affichage standard pour les utilitaires Orbiter, visible dans le cockpit de tous les appareils). Ce MFD est très complet et permet de nombreuses choses il est donc très utiles de consulter sa documentation. Il existe aussi un [Manuel IMFD en ligne](https://www.orbiterwiki.org/wiki/IMFD_Manual). Téléchargeable ici:
+  - [Interplanetary MFD 5.7 - Orbiter Forum](https://www.orbiter-forum.com/resources/interplanetary-mfd.5500/)
+  - [Interplanetary MFD 5.7 - Archives Oceanis Apollo](https://drive.google.com/file/d/1dMu_2AHwATJ1HftAMNUjayKeTm-gq0bh/view?usp=sharing)
