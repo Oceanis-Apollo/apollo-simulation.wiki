@@ -57,3 +57,7 @@ Pour effectuer la navigation Terre Lune avec AMSO il faut disposer de deux modul
   - [LunarTransfer MFD 1.6 - Archives Oceanis Apollo](https://drive.google.com/file/d/18IH3W2lSgUGAoIQvGgBNZ48AHMMLBDC1/view?usp=sharing)  
 
 Ne pas oublier d'activer ces modules dans le *Launchpad*.
+
+## Nettoyage
+On peut effacer le répertoire `%_ORBITER_2016%\_ADDONS`.
+
