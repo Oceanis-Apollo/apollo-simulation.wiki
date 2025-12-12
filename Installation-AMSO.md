@@ -19,6 +19,16 @@ Le document [ReadMeFirst.txt](https://www.acsoft.ch/AMSO/2016/ReadMeFirst.txt) q
 
 AMSO fonctionne correctement uniquement avec le modèle 3D *High Resolution Moon*. Il est donc indispensable de procéder à l'étape [Installation des Textures Haute Résolution Orbiter](Installation-des-Textures-Haute-Résolution-Orbiter) comme proposé lors de l'installation d'Orbiter.
 
+## Micro Textures
+Même si ce module n'est pas impératif en complément de AMSO, il apporte beaucoup de réalisme, surtout lors des EVA qu'AMSO est seul à permettre. Il est donc préférable de procéder à l'[Installation des Micro Textures](Installation-des-Micro-Textures).
+
+## Module SoundBridge
+AMSO est cablé pour fonctionner avec Orbiter Sound, or ici nous utilisons plutôt XRSound. Pour obtenir un son conforme au module, il faut installer le module SoundBridge. Tléchargeable ici:  
+- [SoundBridge 2.0 - Orbiter Forum](https://www.orbiter-forum.com/resources/soundbridge.204/)  
+- [SoundBridge 2.0 - Archives Oceanis Apollo](https://drive.google.com/file/d/1dWK932FPePKL8aiHm1uBdDHfyZMMwyPg/view?usp=sharing)
+
+Le principe de SoundBridge étant d'émuler OrbiterSound dans XRSound, il faut impérativement activer le module *OrbiterSound*  ET *XRSound* depuis le *launchpad*.
+
 ## Configuration
 
 Pour faire fonctionner correctement AMSO, le concepteur indique que l'on doit utiliser le client graphique D3D9, version R3.13. Il déconseille l'usage d'une version ultérieure (comme R4.26). Cependant nous avons effectué les tests d'AMSO avec R3D9 version R4.26. Si des problèmes notables venaient à apparaitre dans le temps nous corrigerions cette documentation.  
@@ -30,9 +40,3 @@ En lien avec D3D9, la configuration d'AMSO impose que dans le *launchpad* on eff
 *Video / Advanced*: Cocher *Experimental lunar terrain interpolation*. (**D3D9 R3.13**)
 *Video / Advanced*: *Reflexion and custom camera settings / Reflexion mode*: sélectionner *Full scene*.
 
-## Modules supplémentaires
-AMSO est cablé pour fonctionner avec Orbiter Sound, or ici nous utilisons plutôt XRSound. Pour obtenir un son conforme au module, il faut installer le module SoundBridge. Tléchargeable ici:  
-- [SoundBridge 2.0 - Orbiter Forum](https://www.orbiter-forum.com/resources/soundbridge.204/)  
-- [SoundBridge 2.0 - Archives Oceanis Apollo](https://drive.google.com/file/d/1dWK932FPePKL8aiHm1uBdDHfyZMMwyPg/view?usp=sharing)
-
-Le principe de SoundBridge étant d'émuler OrbiterSound dans XRSound, il faut activer le module *OrbiterSound*  ET *XRSound* depuis le *launchpad*.
