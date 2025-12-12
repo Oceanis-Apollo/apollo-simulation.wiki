@@ -13,7 +13,7 @@ Notons qu'il existe aussi une version dite **Orbiter Beta r90** qui dans certain
 
 On utilise la version ZIP d'Orbiter 2016.
 
-L'installation consiste usuellement à désarchiver Orbiter 2016 dans le répertoire projet `orbiter-2016` qui vient (presque) vide du repository Git. Ce répertoire est désigné par la variable d'environnement `%_ORBITER_2016%`. On peut évidement choiri tout autre emplacement si on y tient.
+L'installation consiste usuellement à désarchiver Orbiter 2016 dans le répertoire projet `orbiter-2016` qui vient (presque) vide du repository Git. Ce répertoire est désigné par la variable d'environnement `%_ORBITER_2016%`. On peut évidement choisir tout autre emplacement si on y tient.
 
 On teste que le logiciel fonctionne en lançant `orbiter.exe` (pas `Orbiter_ng.exe`).
 Il est possible qu'il soit nécessaire de modifier les paramètres *Video* dans le *Launchpad*. On veut juste vérifier qu'une image s'affiche lorsqu'on lance un scénario.
