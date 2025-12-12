@@ -5,3 +5,5 @@ Le module peut être téléchargé ici:
 - [D3D9 MicroTexture Pack 1.0 - Archives Oceanis Apollo](https://drive.google.com/file/d/1sNrbM6wyD1Wo0G237iegvK7eG1VR02xz/view?usp=sharing)
 
 Pour l'utiliser on déploie l'archive `MicroTextures.zip` en racine de `%_ORBITER_2016%`.
+
+On teste le module en chargeant le scénario *Delta-Glider / Brighton Beach*. On constate alors que le sol lunaire est texturé.
