@@ -37,6 +37,7 @@ Pour Orbiter 2016 Beta, il faut utiliser la version Beta30.7:
 Ce client est un module qu'on installe en dézippant l'archive en racine de `%_ORBITER_2016%`.
 
 Une fois le client installé, on le teste en lançant `Orbiter_ng.exe`. Dans le *Launchpad*, il faut aller dans *Modules* activer *Graphic engines / D3D9Client*. Il faut aussi passer par *Video* pour y vérifier les paramètres.  
+En particulier en mode *Full Screen*, le sélecteur *Full Screen Mode* est par défaut positionné à la valeur *True Full Screen (no alt-tab)*. Cette valeur est très restrictive. Tout changement d'écran (alt tab ou changement de bureau virtuel) produit un arrêt et un message d'erreur. On suggère plutôt de choisir *Full Screen Window*.
 
 Si ca ne fonctionne pas il est possible que le problème *DirectX Runtime* évoqué dans la documentation `%_ORBITER_2016%\Doc\D3D9Client.pdf` soit en cause. Dans ce cas, il faut suivre le lien donné dans la documentation: [DirectX End-User Runtimes - Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=8109).  
 On exécute le fichier `.exe` téléchargé. Ce dernier demande un répertoire temporaire dans lequel il désarchive une quantité de fichiers. Parmi ces fichiers se trouve `DXSETUP.exe` qu'on exécute, ce qui conduit à l'installation de DirectX. Une fois cette installation terminée, on peut se débarasser de l'espace temporaire de désarchivage, ainsi que le fichier d'archives auto-extractibles.  
