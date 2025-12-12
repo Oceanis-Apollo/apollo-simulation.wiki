@@ -31,6 +31,7 @@ Le principe de SoundBridge étant d'émuler OrbiterSound dans XRSound, il faut i
 
 Le module AMSO contient une série de fichiers de configuration XRSound. Sur la base de ces fichiers on a constitué une archive encore plus adéquate au contexte attendu. La modification est très subtile et consiste à supprimer la musique. Cette archive de configuration se trouve ici:
 - [XRSound_AMSO_OA](https://drive.google.com/file/d/1WY_vAg9Pmab0vffJ8kswKV06FqzUXemk/view?usp=sharing)  
+
 Pour l'installer il faut préalablement effectuer un backup du fichier d'origine `%_ORBITER_2016%\XRSound\XRSound.cfg` en en faisant une copie portant le nom `%_ORBITER_2016%\XRSound\XRSound.cfg.org`.  
 Ensuite il suffit d'extraire l'archive `XRSound_AMSO_OA.zip` en racine de `%_ORBITER_2016%`.
 
