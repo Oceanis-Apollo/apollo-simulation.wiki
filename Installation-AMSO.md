@@ -34,3 +34,5 @@ En lien avec D3D9, la configuration d'AMSO impose que dans le *launchpad* on eff
 AMSO est cablé pour fonctionner avec Orbiter Sound, or ici nous utilisons plutôt XRSound. Pour obtenir un son conforme au module, il faut installer le module SoundBridge. Tléchargeable ici:  
 - [SoundBridge 2.0 - Orbiter Forum](https://www.orbiter-forum.com/resources/soundbridge.204/)  
 - [SoundBridge 2.0 - Archives Oceanis Apollo](https://drive.google.com/file/d/1dWK932FPePKL8aiHm1uBdDHfyZMMwyPg/view?usp=sharing)
+
+Le principe de SoundBridge étant d'émuler OrbiterSound dans XRSound, il faut activer le module *OrbiterSound*  ET *XRSound* depuis le *launchpad*.
