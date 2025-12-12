@@ -16,3 +16,5 @@ La bonne pratique consiste à renommer ces fichiers ainsi (lores signifie basse 
 - `%_ORBITER_2016%\Textures\Moon\Archive\Elev.tree.lores`  
 - `%_ORBITER_2016%\Textures\Moon\Archive\Surf.tree.lores`  
 Ensuite on recopie tous les fichiers *Moon* téléchargés dans le répertoire `%_ORBITER_2016%\Textures\Moon\Archive\`.  
+
+On procède ainsi pour tous les fichiers `.tree` dans les répertoires `%_ORBITER_2016%\Textures\Moon\Archive\` et `%_ORBITER_2016%\Textures\Earth\Archive\`.
