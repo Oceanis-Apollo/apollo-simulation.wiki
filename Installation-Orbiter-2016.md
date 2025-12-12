@@ -22,8 +22,17 @@ Il est possible qu'il soit nécessaire de modifier les paramètres *Video* dans 
 Le client graphique D3D9 améliore grandement le rendu dans Orbiter. Il convient donc de l'installer.
 
 Là encore le site d'origine du développeur de ce client a disparu. Il faut donc trouver des archives:
+
+La dernière version disponible est la R4.26:
 - [D3D9 for Orbiter 2016 R4.26 - Orbiter Forum](https://www.orbiter-forum.com/resources/d3d9-for-orbiter-2016.5493/)
 - [D3D9 for Orbiter 2016 R4.26 - Archives Oceanis Apollo](https://drive.google.com/file/d/1WHDWNgs8RPAg9Q-TZXKdyoFSh0CD-CNy/view?usp=sharing)
+
+Une autre version est disponible (fournie dans AMSO pour Orbiter 2016), la R3.13:
+- [D3D9 for Orbiter 2016 R3.13 - Archives Oceanis Apollo](https://drive.google.com/file/d/1dh6EOEx2w3GWvpKlvKdMM8ty-2BFptjC/view?usp=sharing)
+
+Pour Orbiter 2016 Beta, il faut utiliser la version Beta30.7:
+- [D3D9ClientBeta30.7-forBETA r90(r1436) - Tuttovola.org](https://www.tuttovola.org/index.php?action=downloads;sa=view;down=1150)
+- [D3D9ClientBeta30.7-forBETA r90(r1436) - Archives Oceanis Apollo](https://drive.google.com/file/d/11Q2QiawvXnm4vpW9HNoBQqk6H8mE3M4r/view?usp=sharing)
 
 Ce client est un module qu'on installe en dézippant l'archive en racine de `%_ORBITER_2016%`.
 
