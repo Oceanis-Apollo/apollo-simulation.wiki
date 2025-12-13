@@ -19,5 +19,5 @@ Activer IMFD (Interplanetary)
 - MNU MOD: Global configuration  
 - Mission timer: GET  
 
-TLI 003:12:40 GET
-LOI 088:54:21 GET
+TLI 003:12:40 GET  
+LOI 088:54:21 GET  
