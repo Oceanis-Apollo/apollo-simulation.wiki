@@ -46,6 +46,13 @@ En lien avec D3D9, la configuration d'AMSO impose que dans le *launchpad* on eff
 *Video / Advanced*: Cocher *Experimental lunar terrain interpolation*. (**D3D9 R3.13**)
 *Video / Advanced*: *Reflexion and custom camera settings / Reflexion mode*: sélectionner *Full scene*.
 
+## Setup optimal
+Dans le *Launchpad* il faut vérifier un certain nombre de paramètres:  
+- *Parameters / Complex flight model* activé  
+- *Parameters / Limited fuel* activé  
+- *Visual Effects / Particle streams* activé  
+- *Visual Effects / Ambient light level* entre 15 et 30  
+
 ## Modules de Navigation
 Pour effectuer la navigation Terre Lune avec AMSO il faut disposer de deux modules "classiques" de navigation:
 
