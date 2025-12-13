@@ -2,6 +2,7 @@ Le lancement était programmé pour 1972-12-07 02:53:00 UTC. Une interruption du
 Le moments importants de la mission sont:
 
 | GET | Event |
+
 | ----------------- | --------- |
 | **000:00:00 GET** | Décollage |   
 | **000:11:53 GET** | Earth orbit insertion | 
