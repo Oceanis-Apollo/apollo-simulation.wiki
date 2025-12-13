@@ -18,6 +18,8 @@ L'installation consiste usuellement à désarchiver Orbiter 2016 dans le répert
 On teste que le logiciel fonctionne en lançant `orbiter.exe` (pas `Orbiter_ng.exe`).
 Il est possible qu'il soit nécessaire de modifier les paramètres *Video* dans le *Launchpad*. On veut juste vérifier qu'une image s'affiche lorsqu'on lance un scénario.
 
+**NOTE:** C'est une bonne pratique de cocher *Scenarios / Start paused* dans le launchpad.
+
 ## Client Graphique D3D9
 Le client graphique D3D9 améliore grandement le rendu dans Orbiter. Il convient donc de l'installer.
 
