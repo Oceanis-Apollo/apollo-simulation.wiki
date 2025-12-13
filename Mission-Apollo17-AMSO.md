@@ -14,4 +14,10 @@ Paramètres de navigation AMSO initialisés dans le scénario:
 - 10s avant le décollage (1972-12-07 05:32:50 UTC): K
 Le décollage est effectué automatiquement piloté par l'Instrument Unit de la Saturn V. On devrait être en orbite à une altitude voisine de 173km d'après le plan de vol. En réalité le simulateur nous place à 166.7km (altitude pour toutes les missions à partir d'Apollo 15, 187.7km pour les précédentes).
 
-# TLI
+## TLI
+Activer IMFD (Interplanetary)  
+- MNU MOD: Global configuration  
+- Mission timer: GET  
+
+TLI 003:12:40 GET
+LOI 088:54:21 GET
