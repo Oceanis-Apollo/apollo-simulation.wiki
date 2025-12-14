@@ -80,5 +80,6 @@ Sur l'IMFD de gauche
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
 - [AMSO IMFD Tutorial v2 - Orbiter Forum](https://orbiter-forum.com/threads/amso-imfd-tutorial-v2.8748/#post-168870): Tutoriel d'utilisation d'IMFD pour AMSO.  
 - [Apollo 11 avec AMSO - Pappy's Hangar](http://francophone.dansteph.com/?download=90)  
-- [IMFD Manual - OrbiterWiki](https://www.orbiterwiki.org/wiki/IMFD_Manual): Manuel en ligne IMFD. NOTA: Le Manuel officiel se trouve aussi en local (`%_ORBITER_2016%\Doc\InterplanetaryMFD\Manual53.pdf`). 
+- [IMFD Manual - OrbiterWiki](https://www.orbiterwiki.org/wiki/IMFD_Manual): Manuel en ligne IMFD. NOTA: Le Manuel officiel se trouve aussi en local (`%_ORBITER_2016%\Doc\InterplanetaryMFD\Manual53.pdf`).  
+- [Apollo - IBM](https://www.apollopresskits.com/hubfs/Apollo%20Press%20Kits/IBM.pdf)  
 
