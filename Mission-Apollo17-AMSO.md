@@ -74,7 +74,7 @@ Realtime -> Off-Axis
 MOD - Offset Disabled -> Velocity Frame (Vel. Frame)  
 Rad = 8M
 
-Sur l'IMFD de gauche
+Sur l'IMFD de gauche on a donc initié IMFD en programme *Target Interception* à destination de la Lune. L'IMFD effectue donc par défaut un calcul allant de l'orbite actuelle visant le centre de la Lune. Le mode de poussée choisi est *Off-Axis* qui est un mode de calcul justement approprié aux injections translunaires et les missions Apollo en particulier.
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
