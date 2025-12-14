@@ -61,6 +61,9 @@ Paramètres de navigation AMSO initialisés dans le scénario:
 Le décollage est effectué automatiquement piloté par l'Instrument Unit de la Saturn V. On devrait être en orbite à une altitude voisine de 173km d'après le plan de vol. En réalité le simulateur nous place à 166.7km (altitude pour toutes les missions à partir d'Apollo 15, 187.7km pour les précédentes).
 
 ## TLI
+C'est probablement la manoeuvre la plus complexe à programmer. Il faut ici déterminer la trajectoire que doit suivre le train spatial pour se mettre en route vers la Lune. Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée adéquate qui va conduire Apollo au plus près de la Lune. Usuellement cette opération de calcul était conduite par le [RTCC (Real-Time Computer Complex)](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_msc_rtcc) d'IBM à Huntsville. Le fameux ordinateur embarqué [AGS (Apollo Guidance Computer)](https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer), était nourri de paramètres calculés par le RTCC et transmis par Mission Control aux astronautes. Donc en permanence l'AGS était informé de corrections nécessaires à effectuer, et appliquait les commandes adéquates au vaisseau en fonction de ces paramètres.  
+Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.  
+
 Activer IMFD (Interplanetary) à gauche et à droite.  SEL - Interplanetary
 
 A Gauche:  
@@ -70,6 +73,8 @@ Target Object Required, Select the Target - TGT - 'Moon'
 Realtime -> Off-Axis  
 MOD - Offset Disabled -> Velocity Frame (Vel. Frame)  
 Rad = 8M
+
+Sur l'IMFD de gauche
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
