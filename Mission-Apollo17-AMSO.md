@@ -90,12 +90,15 @@ A Droite:
 - REF - 'Moon'  
 - CNT - 'r-moon'  
 
+L'IMFD de droite est partagé avec celui de gauche; Cela signifie qu'ils travaillent tous deux sur le même calcul. Ce qu'on a programmé à droite c'est une vue *Map*, donc une carte. Le référentiel de cette carte est la Lune. Le paramètre time limit borne le calcul de trajectoire à 600 000s dans le futur (soit environ 7 jours), largement de quoi faire l'aller vers la Lune. On a centré la carte sur la Lune dont on voit la trajectoire, mais surtout la trajectoire calculée qui passe à environ 8M m (8000km) de  la surface de de la lune (paramètre Pea).
+
 A Gauche
 - BV (on lit le Burn Time BT en secondes)
 
-L'étage SIVb qui va effectuer la poussée dispose d'environ 340s de carburant. Il faut donc trouver une trajectoire bien en dessous de cette valeur de BT. Pour ça on peut jouer sur TeJ (Time of Ejection), soit l'heure à laquelle est effectuée la poussée. Un bon point de d2pqrt est de le fixer à 003:12:37 GET pour respecter la situation historique. NOTA: le temps de poussée (BT) est lié au dV qui représente la variation de vitesse que doit fournir la poussée. Donc faire diminuer BT revient à diminuer dV. C'est ce paramètre qu'on va surveiller. 
-
-L'IMFD de droite est partagé avec celui de gauche; Cela signifie qu'ils travaillent tous deux sur le même calcul. Ce qu'on a programmé à droite c'est une vue *Map*, donc une carte. Le référentiel de cette carte est la Lune. Le paramètre time limit borne le calcul de trajectoire à 600 000s dans le futur (soit environ 7 jours), largement de quoi faire l'aller vers la Lune. On a centré la carte sur la Lune dont on voit la trajectoire, mais surtout la trajectoire calculée qui passe à environ 8M m (8000km) de  la surface de de la lune (paramètre Pea).
+L'étage SIVb qui va effectuer la poussée dispose d'environ 340s de carburant. Il faut donc trouver une trajectoire bien en dessous de cette valeur de BT. NOTA: le temps de poussée (BT) est lié au dV qui représente la variation de vitesse que doit fournir la poussée. Donc faire diminuer BT revient à diminuer dV. C'est ce paramètre qu'on va surveiller.  
+Pour ça on peut jouer sur TeJ (Time of Ejection), soit l'heure à laquelle est effectuée la poussée TLI. Un bon point de départ est de le fixer à **003:12:37 GET** pour respecter la situation historique.  
+On peut aussi intervenir sur TIn (Time of Injection), qui est l'heure de la LOI (Lunar Orbit Insertion). Sa valeur historique est **086:14:23 GET**.  
+On peut encore jouer sur les paramètres d'Offset, mais initailement pour viser Taurus Littrow on avait **Lon=17°**, **Lat=-16.2°**, reste Rad qu'on peut faire varier.
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
