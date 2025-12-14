@@ -110,7 +110,9 @@ Il faut faire en sorte d'être à moins de 300s de BT à 30mn de la TLI.
 
 A droite:
 - AB
-On acive ainsi l'autoburn, comme si l'AGC allait prendre le relais.
+On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
+
+Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s.
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
