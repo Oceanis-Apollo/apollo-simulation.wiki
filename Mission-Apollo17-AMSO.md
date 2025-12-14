@@ -68,13 +68,14 @@ Activer IMFD (Interplanetary) à gauche et à droite.  SEL - Interplanetary
 
 A Gauche:  
 MNU - Course  
-Tranfsfert Programs: Transfert Intercept - SET  
+Tranfsfert Programs: Target Intercept - SET  
 Target Object Required, Select the Target - TGT - 'Moon'  
 Realtime -> Off-Axis  
 MOD - Offset Disabled -> Velocity Frame (Vel. Frame)  
 Rad = 8M
+MOD (pour voir la carte)
 
-Sur l'IMFD de gauche on a donc initié IMFD en programme *Target Interception* à destination de la Lune. L'IMFD effectue donc par défaut un calcul allant de l'orbite actuelle visant le centre de la Lune. Le mode de poussée choisi est *Off-Axis* qui est un mode de calcul justement approprié aux injections translunaires et les missions Apollo en particulier.
+Sur l'IMFD de gauche on a donc initié IMFD en programme *Target Interception* à destination de la Lune. L'IMFD effectue donc par défaut un calcul allant de l'orbite actuelle visant le centre de la Lune. Le mode de poussée choisi est *Off-Axis* qui est un mode de calcul particulièrement approprié aux injections translunaires et aux missions Apollo en particulier. Il consiste à calculer un vecteur de poussée sur les trois dimensions tangentielle à la trajectoire du vaisseau, et en particulier de compenser un éventuel décalage dans le cas où les orbites de départ et d'arrivée ne sont pas parfaitement alignées. Ensuite l'offset a été activé. Cela permet, au lieu de viser le centre de la Lune, de s'en écarter d'un vecteur dont on fixe le paramètre en coordonnées sphériques (latitude, longutude, et rayon). On a fixé ici un rayon de 8M (8.10^6m = 8000km).
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
