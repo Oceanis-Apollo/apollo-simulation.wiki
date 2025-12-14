@@ -112,7 +112,17 @@ A droite:
 - AB
 On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
 
-Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s.
+76.5k 002:12:50
+70.0k 002:13:20 30s
+60.0k 002:14:04 44s
+50.0k 002:14:48 44s
+40.0k 002:15:33 45s
+30.0k 002:16:18 45s
+20.0k 002:17:02 44s
+10.0k 002:17:47 45s
+00.0k 002:18:32 45s
+
+Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner. TODO: Vérifier la quantité de carburant SIVb dans le scénario. 
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
