@@ -108,6 +108,10 @@ En résumé, les valeurs nominales sont:
 
 Il faut faire en sorte d'être à moins de 300s de BT à 30mn de la TLI.
 
+A droite:
+- AB
+On acive ainsi l'autoburn, comme si l'AGC allait prendre le relais.
+
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
 - [AMSO IMFD Tutorial v2 - Orbiter Forum](https://orbiter-forum.com/threads/amso-imfd-tutorial-v2.8748/#post-168870): Tutoriel d'utilisation d'IMFD pour AMSO.  
