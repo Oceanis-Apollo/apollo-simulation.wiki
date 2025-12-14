@@ -67,15 +67,30 @@ Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée cal
 Activer IMFD (Interplanetary) à gauche et à droite.  SEL - Interplanetary
 
 A Gauche:  
-MNU - Course  
-Tranfsfert Programs: Target Intercept - SET  
-Target Object Required, Select the Target - TGT - 'Moon'  
-Realtime -> Off-Axis  
-MOD - Offset Disabled -> Velocity Frame (Vel. Frame)  
-Rad = 8M
-MOD (pour voir la carte)
+- MNU - Course  
+- Tranfsfert Programs: Target Intercept - SET  
+- Target Object Required, Select the Target - TGT - 'Moon'  
+- Realtime -> Off-Axis  
+- MOD - Operation modes:  Offset Disabled -> Velocity Frame (Vel. Frame)  
+- Rad = 8M
+- MOD (pour voir la carte)
 
 Sur l'IMFD de gauche on a donc initié IMFD en programme *Target Interception* à destination de la Lune. L'IMFD effectue donc par défaut un calcul allant de l'orbite actuelle visant le centre de la Lune. Le mode de poussée choisi est *Off-Axis* qui est un mode de calcul particulièrement approprié aux injections translunaires et aux missions Apollo en particulier. Il consiste à calculer un vecteur de poussée sur les trois dimensions tangentielle à la trajectoire du vaisseau, et en particulier de compenser un éventuel décalage dans le cas où les orbites de départ et d'arrivée ne sont pas parfaitement alignées. Ensuite l'offset a été activé. Cela permet, au lieu de viser le centre de la Lune, de s'en écarter d'un vecteur dont on fixe le paramètre en coordonnées sphériques (latitude, longutude, et rayon). On a fixé ici un rayon de 8M (8.10^6m = 8000km).
+
+A Droite:   
+- MNU - PG - '0'  
+- MAP - TGT - 'Moon'  
+- MOD (jusqu'à avoir l'écran *Map-config*)  
+- Time Limit -> 600k  
+- MOD (écran *Map*)  
+- Désactiver Azo  
+- Activer Dsp (All)    
+- Activer Int  
+- Activer Plan (Course-Plan)  
+- REF - 'Moon'  
+- CNT - 'r-moon'  
+
+L'IMFD de droite est partagé avec celui de gauche; Cela signifie qu'ils travaillent tous deux sur le même calcul. Ce qu'on a programmé à droite c'est une vue *Map*, donc une carte. Le référentiel de cette carte est la Lune. Le paramètre time limit borne le calcul de trajectoire à 600 000s dans le futur (soit environ 7 jours), largement de quoi faire l'aller vers la Lune. On a centré la carte sur la Lune dont on voit la trajectoire, mais surtout la trajectoire calculée qui passe à environ 8M m (8000km) de  la surface de de la lune (paramètre Pea).
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
