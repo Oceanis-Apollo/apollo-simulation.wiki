@@ -100,6 +100,12 @@ Pour ça on peut jouer sur TeJ (Time of Ejection), soit l'heure à laquelle est 
 On peut aussi intervenir sur TIn (Time of Injection), qui est l'heure de la LOI (Lunar Orbit Insertion). Sa valeur historique est **086:14:23 GET**.  
 On peut encore jouer sur les paramètres d'Offset, mais initailement pour viser Taurus Littrow on avait **Lon=17°**, **Lat=-16.2°**, reste Rad qu'on peut faire varier.
 
+En résumé, les valeurs nominales sont:
+- TeJ = 003:12:37 GET  
+- TIn = 086:14:23 GET  
+- Lon = 17.0°
+- Lat = -16.2°
+
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
 - [AMSO IMFD Tutorial v2 - Orbiter Forum](https://orbiter-forum.com/threads/amso-imfd-tutorial-v2.8748/#post-168870): Tutoriel d'utilisation d'IMFD pour AMSO.  
