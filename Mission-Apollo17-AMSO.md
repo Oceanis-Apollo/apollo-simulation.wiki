@@ -45,7 +45,7 @@ Le moments importants de la mission sont:
 | **301:42:15** | End blackout |
 | **301:46:18** | Drogue deployment |
 | **301:51:59** | Landing |    
-**NOTE IMPORTANTE** Les GET énnoncés ci dessus sont les GET réels. A cause du décalage de 2h40 subi au décollage, 
+**NOTE IMPORTANTE** Les GET énnoncés ci dessus sont les GET réels. A cause du décalage de 2h40 subi au décollage, la correspondance en GET et les horaires UTC étaient erronées. En d'autres termes si on suivait le planning en GET tel qu'il était rédigé dans les documents de vol, le planning au sol était retardé de 2h40. Donc, le mission control a décidé qu'à 065:00:00 GET les horloges de bord soient avancées à 067:40:00. De cette manière le planning prévu était à nouveau synchronisé sur les horaires GET.
 
 Le scénario `scenarios\Apollo-17\AMSO\Apollo 17.scn` démarre à 1972-12-07 05:27:30 UTC = 41658.227431 MJD
 
