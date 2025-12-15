@@ -106,7 +106,7 @@ En résumé, les valeurs nominales sont:
 - Lon = 17.0°
 - Lat = -16.2°
 
-Il faut faire en sorte d'être à moins de 300s de BT à 30mn de la TLI.
+Si on fait en sorte d'être à environ 300s de BT à 30mn de la TLI on est largement bon. Il reste alors un peu de carburant dans la SIVb pour l'envoyer un peu plus loin que notre trajectoire et la faire percuter la Lune.
 
 A droite:
 - AB
