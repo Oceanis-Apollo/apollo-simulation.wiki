@@ -138,7 +138,8 @@ Mais ensuite, il faut procéder à une manoeuvre de pilotage du CSM pour accoste
   - Lacet droite: 3
   - Arret: 5
 
-L'objectif est d'aligner la cible en forme de T du LEM avec le signe central ^ du hud (touche H pour sélectionner le hud). On est dans l'axe si le T rouge et le T noir sont supperposés.
+Pour effectuer l'accostage il faut viser un point qu'on ne peut pas viser avec le hud du CSM. Tout au plus de dispositi en forme de T sur le LEM permet d'orienter le vaisseau. Et on doit viser un point se trouvant alors à la verticale du sas, mais dont la hauteur n'est pas identifiable. Donc le seul ùmoyen pour procéder correctement à cette opération est d'utiliser le MDF Docking.  
+Lorsque la séparation CSM / Saturn a été opérée il faut choisir TGT *AS-512_Stage3, dock 1*, et se baser sur les instruments.
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
