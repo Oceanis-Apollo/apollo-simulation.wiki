@@ -45,6 +45,7 @@ Le moments importants de la mission sont:
 | **301:42:15** | End blackout |
 | **301:46:18** | Drogue deployment |
 | **301:51:59** | Landing |    
+**NOTE IMPORTANTE** Les GET énnoncés ci dessus sont les GET réels. A cause du décalage de 2h40 subi au décollage, 
 
 Le scénario `scenarios\Apollo-17\AMSO\Apollo 17.scn` démarre à 1972-12-07 05:27:30 UTC = 41658.227431 MJD
 
