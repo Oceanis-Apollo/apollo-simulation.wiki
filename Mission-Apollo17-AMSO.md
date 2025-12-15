@@ -141,6 +141,9 @@ Mais ensuite, il faut procéder à une manoeuvre de pilotage du CSM pour accoste
 Pour effectuer l'accostage il faut viser un point qu'on ne peut pas viser avec le hud du CSM. Tout au plus de dispositi en forme de T sur le LEM permet d'orienter le vaisseau. Et on doit viser un point se trouvant alors à la verticale du sas, mais dont la hauteur n'est pas identifiable. Donc le seul ùmoyen pour procéder correctement à cette opération est d'utiliser le MDF Docking.  
 Lorsque la séparation CSM / Saturn a été opérée il faut choisir TGT *AS-512_Stage3, dock 1*, et se baser sur les instruments.
 
+## Ejection du 
+Le CSM Apollo 17 docké au LEM sont restés accrochés à l'étage SIVb jusqu'à 004:45:00 GET. C'est donc à cet instant qu'on choisit de décrocher l'ensemble CSM + LEM de ce qu'il reste du lanceur. On conduit cette opération en appuyant sur J.
+
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
 - [AMSO IMFD Tutorial v2 - Orbiter Forum](https://orbiter-forum.com/threads/amso-imfd-tutorial-v2.8748/#post-168870): Tutoriel d'utilisation d'IMFD pour AMSO.  
