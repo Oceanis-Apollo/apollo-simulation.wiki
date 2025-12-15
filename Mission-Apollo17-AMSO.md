@@ -138,16 +138,15 @@ Mais ensuite, il faut procéder à une manoeuvre de pilotage du CSM pour accoste
   - Lacet droite: 3
   - Arret: 5
 
-Pour effectuer l'accostage il faut viser un point qu'on ne peut pas viser avec le hud du CSM. Tout au plus de dispositi en forme de T sur le LEM permet d'orienter le vaisseau. Et on doit viser un point se trouvant alors à la verticale du sas, mais dont la hauteur n'est pas identifiable. Donc le seul ùmoyen pour procéder correctement à cette opération est d'utiliser le MDF Docking.  
-Lorsque la séparation CSM / Saturn a été opérée il faut choisir TGT *AS-512_Stage3, dock 1*, et se baser sur les instruments.
+Pour effectuer l'accostage de manière traditionnelle, il faut se mettre en vue cockpit virtuel (F1, F8). Et se placer au dessus du siège du commandant. Là il y a un réticule avec lequel on doit viser un repère en forme de T sur le LEM.
+
+On peut éventuellement choisir la facilité et utiliser  le MDF Docking, dans lequel, lorsque la séparation CSM / Saturn est effective, il faut choisir TGT *AS-512_Stage3, dock 1*, et se baser sur les instruments.
 
 ## Ejection du Lanceur SVIb
 Le CSM Apollo 17 docké au LEM sont restés accrochés à l'étage SIVb jusqu'à 004:45:00 GET. C'est donc à cet instant qu'on choisit de décrocher l'ensemble CSM + LEM de ce qu'il reste du lanceur. On conduit cette opération en appuyant sur J.
 
 ## Manoeuvre d'évasion du SIVb
-Si on veut être extrèmement rigoureux avec la simulation, il faut tenir compte du fait que l'étage SIVb effectue une dernière poussée qui produit un trajectoire de collision avec la Lune. On peut donc simuler cette poussée et suivre l'étage pendant la mission.
-
-On change de vaisseau et on choisit *AS-512_Stage3*. Et on configure IMFD.
+AMSO produit seul, sans qu'il soit nécessaire d'agir, la manoeuvre d'évasion de l'étage SIVb qui doit s'écraser à la surface de la Lune. On peut guetter la courte poussée qui a lieu quelques minutes après la séparation.
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
