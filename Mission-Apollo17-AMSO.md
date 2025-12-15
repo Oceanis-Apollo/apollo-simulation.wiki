@@ -123,10 +123,10 @@ Mais ensuite, il faut procéder à une manoeuvre de pilotage du CSM pour accoste
 - Zoom: W, X
 - Bascule translation / rotation: /
 - Translation (CTRL=réglage fin)
-  - Avant: 9
-  - Arrière: 6
-  - Montée: 8
-  - Descente: 2
+  - Avant: 6
+  - Arrière: 9
+  - Montée: 2
+  - Descente: 8
   - Gauche: 1
   - Droite: 3
 - Rotation (CTRL=réglage fin)
