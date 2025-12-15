@@ -114,17 +114,31 @@ A droite:
 - AB
 On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
 
-76.5k 002:12:50
-70.0k 002:13:20 30s
-60.0k 002:14:04 44s
-50.0k 002:14:48 44s
-40.0k 002:15:33 45s
-30.0k 002:16:18 45s
-20.0k 002:17:02 44s
-10.0k 002:17:47 45s
-00.0k 002:18:32 45s
-
 Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner. TODO: Vérifier la quantité de carburant SIVb dans le scénario. 
+
+## Séparation CSM
+A 003:42:29 GET le CSM d'Apollo 17 s'est séparé de l'étage SIVb. On procéde à cette séparation en appuyant sur la touche J
+
+Mais ensuite, il faut procéder à une manoeuvre de pilotage du CSM pour accoster au LEM. Les commandes sont:
+- Zoom: W, X
+- Bascule translation / rotation: /
+- Translation (CTRL=réglage fin)
+  - Avant: 9
+  - Arrière: 6
+  - Montée: 8
+  - Descente: 2
+  - Gauche: 1
+  - Droite: 3
+- Rotation (CTRL=réglage fin)
+  - Tangage haut: 2
+  - Tangage bas: 8
+  - Roulis gauche: 4
+  - Roulis droite: 6
+  - Lacet gauche: 1
+  - Lacet droite: 3
+  - Arret: 5
+
+L'objectif est d'aligner la cible en forme de T du LEM avec le signe central ^ du hud (touche H pour sélectionner le hud). On est dans l'axe si le T rouge et le T noir sont supperposés.
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
