@@ -69,6 +69,8 @@ Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée cal
 Activer IMFD (Interplanetary) à gauche et à droite.  SEL - Interplanetary
 
 A Gauche:  
+- MNU - MOD: Global Configuration
+- 
 - MNU - Course  
 - Tranfsfert Programs: Target Intercept - SET  
 - Target Object Required, Select the Target - TGT - 'Moon'  
