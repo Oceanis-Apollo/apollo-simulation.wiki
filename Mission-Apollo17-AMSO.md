@@ -161,7 +161,7 @@ A 035:30:00 GET, Apollo 17 a procédé à une midcourse correction. Cela consist
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
 - [AMSO IMFD Tutorial v2 - Orbiter Forum](https://orbiter-forum.com/threads/amso-imfd-tutorial-v2.8748/#post-168870) - [archive](https://drive.proton.me/urls/6ZC652BA00#rwcyNdjOloAR): Tutoriel d'utilisation d'IMFD pour AMSO.  
-- [Apollo 11 avec AMSO - Pappy's Hangar](http://francophone.dansteph.com/?download=90)  
+- [Apollo 11 avec AMSO - Pappy's Hangar](http://francophone.dansteph.com/?download=90) - [archive](https://drive.proton.me/urls/RWNTZKV2M4#GIqXx0t0Z9zi): Tutoriel AMSO prenant Apollo 11 comme exemple didactique.  
 - [IMFD Manual - OrbiterWiki](https://www.orbiterwiki.org/wiki/IMFD_Manual): Manuel en ligne IMFD. NOTA: Le Manuel officiel se trouve aussi en local (`%_ORBITER_2016%\Doc\InterplanetaryMFD\Manual53.pdf`).  
-- [Apollo - IBM](https://www.apollopresskits.com/hubfs/Apollo%20Press%20Kits/IBM.pdf)  
+- [Apollo - IBM](https://www.apollopresskits.com/hubfs/Apollo%20Press%20Kits/IBM.pdf): Comment IBM Huntsville calculait en temps réel les trajectoires Apollo.  
 
