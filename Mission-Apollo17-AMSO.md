@@ -103,23 +103,23 @@ A Gauche
 L'étage SIVb qui va effectuer la poussée dispose d'environ 340s de carburant. Il faut donc trouver une trajectoire bien en dessous de cette valeur de BT. NOTA: le temps de poussée (BT) est lié au dV qui représente la variation de vitesse que doit fournir la poussée. Donc faire diminuer BT revient à diminuer dV. C'est ce paramètre qu'on va surveiller.  
 Pour ça on peut jouer sur TeJ (Time of Ejection), soit l'heure à laquelle est effectuée la poussée TLI. Un bon point de départ est de le fixer à **003:12:37 GET** pour respecter la situation historique.  
 On peut aussi intervenir sur TIn (Time of Injection), qui est l'heure de la LOI (Lunar Orbit Insertion). Sa valeur historique est **086:14:23 GET**.  
-On peut encore jouer sur les paramètres d'Offset, mais initailement pour viser Taurus Littrow on avait **Lon=17°**, **Lat=-16.2°**, reste Rad qu'on peut faire varier.
+On peut encore jouer sur les paramètres d'Offset Lon, Lat et Rad.
 
 En résumé, les valeurs nominales sont:
 - TeJ = 003:12:37 GET  
-- TIn = 086:14:23 GET -3mn (symétrisation de l'orbite) = 086:11:23 GET
-- ??? Lon = 17.0°
-- ??? Lat = -16.2°
+- TIn = 086:14:23 GET
+- Lon = 0.0°
+- Lat = 0.0°
 - Rad 8M -> PeA entre 100k et 200k
-- Lat Lon -> EqI le plus proche possible de 179° (à partir de 170-175° OK)
+- Tatonner avec Rad Lat Lon -> EqI le plus proche possible de 179° (à partir de 170-175° OK) et un PeA de l'ordre de 150k.
 
-Si on fait en sorte d'être à environ 300s de BT à 30mn de la TLI on est largement bon. Il reste alors un peu de carburant dans la SIVb pour l'envoyer un peu plus loin que notre trajectoire et la faire percuter la Lune.
+Et il faut faire en sorte d'être à moins de 340s de BT. Vérifier les paramètres à 30mn de la TLI au maximum.
 
-A droite:
+A gauche:
 - AB
 On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
 
-Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner. TODO: Vérifier la quantité de carburant SIVb dans le scénario. 
+Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner.
 
 ## Séparation CSM
 A 003:42:29 GET le CSM d'Apollo 17 s'est séparé de l'étage SIVb. On procéde à cette séparation en appuyant sur la touche J
