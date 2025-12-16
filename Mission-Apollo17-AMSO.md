@@ -153,6 +153,8 @@ Le CSM Apollo 17 docké au LEM sont restés accrochés à l'étage SIVb jusqu'à
 ## Manoeuvre d'évasion du SIVb
 AMSO produit seul, sans qu'il soit nécessaire d'agir, la manoeuvre d'évasion de l'étage SIVb qui doit s'écraser à la surface de la Lune. On peut guetter la courte poussée qui a lieu quelques minutes après la séparation. Une rotation a lieu 8mn après la séparation, puis 1mn après c'est la poussée.
 
+On peut faire l'exercice de configurer IMFD dans le vaisseau AS-512_Stage3 pour observer sa trajectoire. On constate qu'il doit percuter la Lune
+
 ## Midcourse Correction (MCC)
 A 035:30:00 GET, Apollo 17 a procédé à une midcourse correction. Cela consiste, en fonction de la position effective d'Apollo, de recalculer la trajectoire, en afinant les paramètres. En effectuant une brève poussée de correction le vaisseau affine ainsi son approche.
 
