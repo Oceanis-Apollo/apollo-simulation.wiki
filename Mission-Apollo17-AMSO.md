@@ -176,7 +176,7 @@ Solution trouvée pour les scénarios livrés:
 - TIn 86:17:49
 - PeA 121.6k
 - EqI 174.50
-- BT 12.68s (pas terrible!)
+- BT 12.68s (pas terrible! Usuellement une MCC dure moins d'une seconde)
 
 
 ## Bibliographie
