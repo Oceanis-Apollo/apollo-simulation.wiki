@@ -164,20 +164,29 @@ AMSO produit seul, sans qu'il soit nécessaire d'agir, la manoeuvre d'évasion d
 On peut faire l'exercice de configurer IMFD dans le vaisseau AS-512_Stage3 pour observer sa trajectoire. On constate qu'il doit percuter la Lune
 
 ## Midcourse Correction (MCC)
-**ATTENTION:** Mettre les moteurs RCS en mode rotation.
-A 035:30:00 GET, Apollo 17 a procédé à une midcourse correction. Cela consiste, en fonction de la position effective d'Apollo, de recalculer la trajectoire, en afinant les paramètres. En effectuant une brève poussée de correction le vaisseau affine ainsi son approche.
+**ATTENTION:** Vérifier que les moteurs RCS sont bien en mode rotation.  
+
+Le planning des MCC pour Apollo 17, dans le plan de vol, était le suivant:
+| MCC | GET |
+|-----|-----|
+| MCC 1| 008:45:00 |
+| MCC 2| 035:30:00 |
+| MCC 3| 066:55:00 |
+| MCC 4| 083:55:00 |
+
+A 035:30:00 GET, Apollo 17 a procédé à une seule midcourse correction (la MCC 2). Cela consiste, en fonction de la position effective d'Apollo, de recalculer la trajectoire, en afinant les paramètres. En effectuant une brève poussée de correction le vaisseau affine ainsi son approche.
 
 La procédure est identique à celle employée pour la TLI, à une seule différence, le mode n'est plus *off-axis*, on doit utiliser *realtime*. Tout le reste est effectué de la même manière.
 
 Solution trouvée pour les scénarios livrés: 
-- Lon -8.50°
-- Lat 0.00°
-- Rad 12.41M
-- TIn 86:17:49
-- PeA 121.6k
-- EqI 174.50
-- BT 12.68s (pas terrible! Usuellement une MCC dure moins d'une seconde)
-
+- Lon -8.50°  
+- Lat 0.00°  
+- Rad 12.41M  
+- TIn 86:17:49  
+- PeA 121.6k  
+- EqI 174.50  
+- BT 12.68s (pas terrible! Usuellement une MCC dure moins d'une seconde)  
+Pour améliorer les temps de burn peut_être aurait fallu réussir une meilleure TLI, ou faire la MCC 1.
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
