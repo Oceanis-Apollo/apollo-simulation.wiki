@@ -95,24 +95,22 @@ A Droite:
 - REF - 'Moon'  
 - CNT - 'r-moon'  
 
-L'IMFD de droite est partagé avec celui de gauche; Cela signifie qu'ils travaillent tous deux sur le même calcul. Ce qu'on a programmé à droite c'est une vue *Map*, donc une carte. Le référentiel de cette carte est la Lune. Le paramètre time limit borne le calcul de trajectoire à 600 000s dans le futur (soit environ 7 jours), largement de quoi faire l'aller vers la Lune. On a centré la carte sur la Lune dont on voit la trajectoire, mais surtout la trajectoire calculée qui passe à environ 8M m (8000km) de  la surface de de la lune (paramètre Pea).
-
+L'IMFD de droite est partagé avec celui de gauche; Cela signifie qu'ils travaillent tous deux sur le même calcul. Ce qu'on a programmé à droite c'est une vue *Map*, donc une carte. Le référentiel de cette carte est la Lune. Le paramètre time limit borne le calcul de trajectoire à 600 000s dans le futur (soit environ 7 jours), largement de quoi faire l'aller vers la Lune. On a centré la carte sur la Lune dont on voit la trajectoire, mais surtout la trajectoire calculée subissant l'influence lunaire.
 A Gauche
 - BV (on lit le Burn Time BT en secondes)
 
 L'étage SIVb qui va effectuer la poussée dispose d'environ 340s de carburant. Il faut donc trouver une trajectoire bien en dessous de cette valeur de BT. NOTA: le temps de poussée (BT) est lié au dV qui représente la variation de vitesse que doit fournir la poussée. Donc faire diminuer BT revient à diminuer dV. C'est ce paramètre qu'on va surveiller.  
 Pour ça on peut jouer sur TeJ (Time of Ejection), soit l'heure à laquelle est effectuée la poussée TLI. Un bon point de départ est de le fixer à **003:12:37 GET** pour respecter la situation historique.  
-On peut aussi intervenir sur TIn (Time of Injection), qui est l'heure de la LOI (Lunar Orbit Insertion). Sa valeur historique est **086:14:23 GET**.  
-On peut encore jouer sur les paramètres d'Offset Lon, Lat et Rad.
+On peut aussi intervenir sur TIn (Time of Injection), qui est l'heure de la LOI (Lunar Orbit Insertion). Sa valeur historique est **086:14:23 GET**, on lui ajoute 3mn (millieu de la poussée d'environ 6mn) pour matérialiser que le périapsis doit se trouver au symétrique entre le début et la fin de poussée.  
+On la difficulté consiste à jouer sur les paramètres d'Offset Lon, Lat et Rad, en surveillant l'évolution de TIn, PeA, et EqI **à droite**.
 
 En résumé, les valeurs nominales sont:
 - TeJ = 003:12:37 GET  
 - TIn = 086:14:23 GET + 3mn = 086:17:23 GET
 Tatonner avec les paramètres suivants
-- Rad 8M régler pour PeA à droite entre 100k et 200k
+- Rad 8M régler pour PeA à droite entre 100k et 150k, 120k c'est bien.
 - Lat régler pour EqI à droite le plus proche possible de 179°
-- Lon pour que TIn le plus proche de 086:17:23
-
+- Lon pour que TIn soit le plus proche de 086:17:23
 
 Et il faut faire en sorte d'être à moins de 340s de BT. Vérifier les paramètres à 30mn de la TLI au maximum.
 
@@ -121,6 +119,15 @@ A gauche:
 On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
 
 Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner.
+
+Solution trouvée pour les scénarios livrés: 
+- Lon 13.20°
+- Lat 0.00°
+- Rad 11.17M
+- TIn 86:17:16
+- PeA 122.k
+- EqI 174.28
+- BT 322.9
 
 ## Séparation CSM
 A 003:42:29 GET le CSM d'Apollo 17 s'est séparé de l'étage SIVb. On procéde à cette séparation en appuyant sur la touche J
@@ -157,7 +164,20 @@ AMSO produit seul, sans qu'il soit nécessaire d'agir, la manoeuvre d'évasion d
 On peut faire l'exercice de configurer IMFD dans le vaisseau AS-512_Stage3 pour observer sa trajectoire. On constate qu'il doit percuter la Lune
 
 ## Midcourse Correction (MCC)
+**ATTENTION:** Mettre les moteurs RCS en mode rotation.
 A 035:30:00 GET, Apollo 17 a procédé à une midcourse correction. Cela consiste, en fonction de la position effective d'Apollo, de recalculer la trajectoire, en afinant les paramètres. En effectuant une brève poussée de correction le vaisseau affine ainsi son approche.
+
+La procédure est identique à celle employée pour la TLI, à une seule différence, le mode n'est plus *off-axis*, on doit utiliser *realtime*. Tout le reste est effectué de la même manière.
+
+Solution trouvée pour les scénarios livrés: 
+- Lon -8.50°
+- Lat 0.00°
+- Rad 12.41M
+- TIn 86:17:49
+- PeA 121.6k
+- EqI 174.50
+- BT 12.68s (pas terrible!)
+
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
