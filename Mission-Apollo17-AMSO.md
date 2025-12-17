@@ -188,6 +188,11 @@ Solution trouvée pour les scénarios livrés:
 - BT 12.68s (pas terrible! Usuellement une MCC dure moins d'une seconde)  
 Pour améliorer les temps de burn peut_être aurait fallu réussir une meilleure TLI, ou faire la MCC 1.
 
+## Lunar Orbit Insertion (LOI)  
+On utilise encore IMFD que l'on configure toujours en *Course*, mais cette fois ci en mode *Orbit Insertion*. NOTA: Il faut s'assurer que REF et TGT sont bien 'moon'.  
+On règle *Orbit Insert* en *Apoapsis* (et non pas *Eccentricity*), valeur ApA = 315k.  
+On passe en Auto Burn AB. L'ordinateur fait le reste...
+
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
 - [AMSO IMFD Tutorial v2 - Orbiter Forum](https://orbiter-forum.com/threads/amso-imfd-tutorial-v2.8748/#post-168870) - [archive](https://drive.proton.me/urls/6ZC652BA00#rwcyNdjOloAR): Tutoriel d'utilisation d'IMFD pour AMSO.  
