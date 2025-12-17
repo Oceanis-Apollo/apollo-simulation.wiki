@@ -107,11 +107,12 @@ On peut encore jouer sur les paramètres d'Offset Lon, Lat et Rad.
 
 En résumé, les valeurs nominales sont:
 - TeJ = 003:12:37 GET  
-- TIn = 086:14:23 GET
-- Lon = 0.0°
-- Lat = 0.0°
-- Rad 8M -> PeA entre 100k et 200k
-- Tatonner avec Rad Lat Lon -> EqI le plus proche possible de 179° (à partir de 170-175° OK) et un PeA de l'ordre de 150k.
+- TIn = 086:14:23 GET + 3mn = 086:17:23 GET
+Tatonner avec les paramètres suivants
+- Rad 8M régler pour PeA à droite entre 100k et 200k
+- Lat régler pour EqI à droite le plus proche possible de 179°
+- Lon pour que TIn le plus proche de 086:17:23
+
 
 Et il faut faire en sorte d'être à moins de 340s de BT. Vérifier les paramètres à 30mn de la TLI au maximum.
 
