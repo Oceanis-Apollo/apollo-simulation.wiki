@@ -29,11 +29,9 @@ AMSO est cablé pour fonctionner avec Orbiter Sound, or ici nous utilisons plut�
 
 Le principe de SoundBridge étant d'émuler OrbiterSound dans XRSound, il faut impérativement activer le module *OrbiterSound*  ET *XRSound* depuis le *launchpad*.
 
-Le module AMSO contient une série de fichiers de configuration XRSound. Sur la base de ces fichiers on a constitué une archive encore plus adéquate au contexte attendu. La modification est très subtile et consiste à supprimer la musique. Cette archive de configuration se trouve ici:
-- [XRSound_AMSO_OA](https://drive.google.com/file/d/1WY_vAg9Pmab0vffJ8kswKV06FqzUXemk/view?usp=sharing)  
+Le module AMSO contient une série de fichiers de configuration XRSound. L'archive en question est: `%_ORBITER_2016%\_ADDONS\XRSound_AMSO.zip`. Avant de l'installer on effectue un bakcup du fichier `%_ORBITER_2016%\XRSound\XRSound.cfg` en le copiant sous le nom `%_ORBITER_2016%\XRSound\XRSound.cfg.org`. Ensuite on déploie l'archive `XRSound_AMSO.zip` en racine de `%_ORBITER_2016%`.  
 
-Pour l'installer il faut préalablement effectuer un backup du fichier d'origine `%_ORBITER_2016%\XRSound\XRSound.cfg` en en faisant une copie portant le nom `%_ORBITER_2016%\XRSound\XRSound.cfg.org`.  
-Ensuite il suffit d'extraire l'archive `XRSound_AMSO_OA.zip` en racine de `%_ORBITER_2016%`.
+Une autre configuration est dispobible dans le projet. Il s'agit du fichier du répository: `XRSound\XRSound.cfg`. On suggère de déployer ce fichier dans la configuration Orbiter.
 
 ## Configuration Graphique
 
