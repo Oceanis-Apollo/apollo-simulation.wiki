@@ -189,9 +189,21 @@ Solution trouvée pour les scénarios livrés:
 Pour améliorer les temps de burn peut_être aurait fallu réussir une meilleure TLI, ou faire la MCC 1.
 
 ## Lunar Orbit Insertion (LOI)  
-On utilise encore IMFD que l'on configure toujours en *Course*, mais cette fois ci en mode *Orbit Insertion*. NOTA: Il faut s'assurer que REF et TGT sont bien 'moon'.  
-On règle *Orbit Insert* en *Apoapsis* (et non pas *Eccentricity*), valeur ApA = 315k.  
-On passe en Auto Burn AB. L'ordinateur fait le reste...
+On utilise encore IMFD que l'on configure toujours en *Course*, mais cette fois ci en programme *Delta Velocity*. NOTA: Il faut s'assurer que REF='Moon' et TGT='Moon Egliptic' (e-moon).  
+On vise les paramètres: PeA=112k Apa=315k. TODO: Vérifier pour A17.  
+Tej = GET 086:14:23  
+dVf: valeur négative -> ApA = 315k   
+Comme PeA varie avec dVf, il faut rectifier les deux paramètres (TeJ dVf) pour obtenir PeA=112k, ApA=315k.  
+
+Entre 10 et 15mn avant le burn (TEj entre 600 et 900) on vérifie et on programme l'Auto Burn AB.  
+IMFD Programme Course / Delta Velocity
+PeA 112k Apa 315k
+Gauche REF moon, TGT ecliptic (e-moon)
+Droite Orbit: Moon
+
+TGT: inputting "G" targets a geostationary orbit. Inputting "e" targets the ecliptic. Inputting "l" targets the equatorial. Inputting "r" targets the orbit of the reference planet. 
+CNT: "X" centers your vessel. Inputting "p-Target_Name" Centers your point of closest approach to your target body (your periapsis with reference to that target body). Inputting "r-Target_Name" Centers the target body at your closest approach point to that target body (your periapsis with reference to that target body). 
+
 
 ## Bibliographie
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
