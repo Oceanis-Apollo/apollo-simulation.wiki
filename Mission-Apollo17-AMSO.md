@@ -201,6 +201,14 @@ PeA 112k Apa 315k
 Gauche REF moon, TGT ecliptic (e-moon)
 Droite Orbit: Moon
 
+A droite on active le MFD Orbit pour visualiser le résultat de LOI.
+
+
+
+
+
+
+
 TGT: inputting "G" targets a geostationary orbit. Inputting "e" targets the ecliptic. Inputting "l" targets the equatorial. Inputting "r" targets the orbit of the reference planet. 
 CNT: "X" centers your vessel. Inputting "p-Target_Name" Centers your point of closest approach to your target body (your periapsis with reference to that target body). Inputting "r-Target_Name" Centers the target body at your closest approach point to that target body (your periapsis with reference to that target body). 
 
