@@ -195,7 +195,7 @@ Tej = GET 086:14:23
 dVf: valeur négative -> ApA = 315k   
 Comme PeA varie avec dVf, il faut rectifier les deux paramètres (TeJ dVf) pour obtenir PeA=112k, ApA=315k.  
 
-Entre 10 et 15mn avant le burn (TEj entre 600 et 900) on vérifie et on programme l'Auto Burn AB.  
+Entre 10 et 15mn avant le burn (TEj entre 600 et 900) on vérifie et on programme l'Auto Burn AB (BT lors du test: 326.2s).  
 IMFD Programme Course / Delta Velocity
 PeA 112k Apa 315k
 Gauche REF moon, TGT ecliptic (e-moon)
