@@ -56,7 +56,8 @@ Pour effectuer la navigation Terre Lune avec AMSO il faut disposer de deux modul
 
 - Interplanetary MFD (IMFD): Ce module permet de calculer les trajectoires dans le système solaire, et ainsi définir les paramètres adéquats pour effectuer le trajet Terre Lune, aller et retour. Cet utilitaire se présent sous forme d'un MFD (Multi Functionnal Display = interface d'affichage standard pour les utilitaires Orbiter, visible dans le cockpit de tous les appareils). Ce MFD est très complet et permet de nombreuses choses il est donc très utiles de consulter sa documentation. Il existe aussi un [Manuel IMFD en ligne](https://www.orbiterwiki.org/wiki/IMFD_Manual). Téléchargeable ici:
   - [Interplanetary MFD 5.7 - Orbiter Forum](https://www.orbiter-forum.com/resources/interplanetary-mfd.5500/)
-  - [Interplanetary MFD 5.7 - Archives Oceanis Apollo](https://drive.google.com/file/d/1dMu_2AHwATJ1HftAMNUjayKeTm-gq0bh/view?usp=sharing)
+  - [Interplanetary MFD 5.7 - Archives Oceanis Apollo](https://drive.google.com/file/d/1dMu_2AHwATJ1HftAMNUjayKeTm-gq0bh/view?usp=sharing)  
+  Il est conseillé d'uriliser le fichier de configuration projet `Config\IMFD5.cfg` en remplacement de `%_ORBITER_2016%\Config\IMFD5.cfg` dont on aura fait le backup `%_ORBITER_2016%\Config\IMFD5.cfg.org`
 - Lunar Transfer MFD (LTMFD): Ce module est spécifiquement destiné aux calculs de transferts Terre Lune, et particulièrement bien adapté aux missions Apollo. Téléchargeable ici:  
   - [LunarTransfer MFD 1.6 - Orbiter Forum](https://www.orbiter-forum.com/resources/lunartransfer-mfd-ltmfd.5501/)  
   - [LunarTransfer MFD 1.6 - Archives Oceanis Apollo](https://drive.google.com/file/d/18IH3W2lSgUGAoIQvGgBNZ48AHMMLBDC1/view?usp=sharing)  
