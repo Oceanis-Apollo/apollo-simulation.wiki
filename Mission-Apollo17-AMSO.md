@@ -10,15 +10,15 @@ Le moments importants de la mission sont:
 
 | GET | Evènement | Notes |  
 | --- | --------- | ----- |  
-| **000:00:00** | Décollage ||   
-| **000:11:53** | Earth orbit insertion || 
+| **000:00:00** | Décollage | Launch pad 39-A |   
+| **000:11:53** | Earth orbit insertion | 169x178km | 
 | **003:12:37** | Translunar injection ||
 | **003:42:29** | S-IVB/command and service module separation ||
 | **003:56:45** | Translunar docking ||
 | **004:45:00** | Spacecraft ejection ||
 | **035:30:00** | First midcourse correction ||
 | **081:32:40** | Scientific instrument module door jettison ||
-| **086:14:23** | Lunar orbit insertion ||
+| **086:14:23** | Lunar orbit insertion | 94x317km |
 | **086:59:43** | S-IVB lunar impact ||
 | **090:01:37** | Descent orbit insertion ||
 | **107:47:56** | Lunar module undocking and separation ||
