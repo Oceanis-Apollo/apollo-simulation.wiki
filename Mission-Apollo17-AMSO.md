@@ -11,21 +11,21 @@ Le moments importants de la mission sont:
 | GET | Evènement | Notes |  
 | --- | --------- | ----- |  
 | **000:00:00** | Décollage | Launch pad 39-A |   
-| **000:11:53** | Earth orbit insertion | 169x178km | 
+| **000:11:53** | Earth orbit insertion | 169x170km | 
 | **003:12:37** | Translunar injection ||
 | **003:42:29** | S-IVB/command and service module separation ||
 | **003:56:45** | Translunar docking ||
 | **004:45:00** | Spacecraft ejection ||
 | **035:30:00** | First midcourse correction ||
 | **081:32:40** | Scientific instrument module door jettison ||
-| **086:14:23** | Lunar orbit insertion | 94x317km |
+| **086:14:23** | Lunar orbit insertion | 96x315km |
 | **086:59:43** | S-IVB lunar impact ||
-| **090:01:37** | Descent orbit insertion ||
+| **090:01:37** | Descent orbit insertion | 26x110km |
 | **107:47:56** | Lunar module undocking and separation ||
-| **109:17:29** | Circularization maneuver ||
-| **109:22:42** | Lunar module descent orbit insertion ||
+| **109:17:29** | Circularization maneuver | 100x130km |
+| **109:22:42** | Lunar module descent orbit insertion | 11x110km |
 | **110:09:53** | Powered descent initiation ||
-| **110:21:57** | Lurar landing ||
+| **110:21:57** | Lurar landing | 20°09'55"N 30°45'57"E |
 | **114:21:49** | Start first extravehicular activity ||
 | **121:33:42** | End first extravehicular activity ||
 | **137:55:06** | Start second extravehicular activity ||
