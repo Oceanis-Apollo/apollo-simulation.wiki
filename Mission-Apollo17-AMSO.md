@@ -4,6 +4,12 @@ Il existe un Sound Pack pour Apollo 17 dont on conseille l'installation. Il est 
 - [Apollo 17 AMSO Soundpack - Archives Oceanis Apollo](https://drive.google.com/file/d/1h5dNHKwKtc6j2DwCH8ooLzs8e0hpdINm/view?usp=sharing)  
 Pour installer ce module il suffit de le déployer en racine de `%_ORBITER_2016%`.
 
+## Problème IMFD ?
+De multiples tests lors de la LOI, avec différentes configurations, et différents scénarios (y compris ceux fournis dans AMSO), montrent que l'entrée en orbite n'est pas faite correctement. Au lieu d'avoir un ApA de 315k, il est plutôt de 315M. Après de longues recherches la confirmation du problème est ici [AMSO for Orbiter 2016 released - Orbiter Forum](https://www.orbiter-forum.com/threads/amso-for-orbiter-2016-released.37600/post-561261).  
+A première vue, il semble que le dV soit correct, mais c'est le BT qui est incorrect. Et l'intuition qui vient, c'est que la masse utilisée pour le calcul de la durée de poussée est erronée.  
+En larguant préalablement le LEM le problème disparait. Donc on peut supposer que le poids du LEM est "oublié" par IMFD.  
+En résumé: Il ne faut pas faire confiance à IMFD pour toutes les phases de vol où CSM et LEM sont ensemble.
+
 ## Déroulement de la mission
 Le lancement était programmé pour 1972-12-07 02:53:00 UTC. Une interruption du compte à rebours à 30s du décollage a provoqué une décalage du lancement. Apollo 17 part à 1972-12-07 05:33:00 UTC.
 Le moments importants de la mission sont:
@@ -72,6 +78,9 @@ Le décollage est effectué automatiquement piloté par l'Instrument Unit de la 
 ## TLI
 C'est probablement la manoeuvre la plus complexe à programmer. Il faut ici déterminer la trajectoire que doit suivre le train spatial pour se mettre en route vers la Lune. Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée adéquate qui va conduire Apollo au plus près de la Lune. Usuellement cette opération de calcul était conduite par le [RTCC (Real-Time Computer Complex)](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_msc_rtcc) d'IBM à Huntsville. Le fameux ordinateur embarqué [AGS (Apollo Guidance Computer)](https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer), était nourri de paramètres calculés par le RTCC et transmis par Mission Control aux astronautes. Donc en permanence l'AGS était informé de corrections nécessaires à effectuer, et appliquait les commandes adéquates au vaisseau en fonction de ces paramètres.  
 Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.  
+
+### Méthode IMFD
+**NOTA BENE:** Compte tenu des incertitudes concernant IMFD lorsque CSM et LEM sont ensemble, on peut avoir des doutes sur la situation de la TLI où SIVb CSM et LEM sont ensemble. Mais la méthode ci dessous a été testée et a fonctionné. Cela dit le poids du LEM dans l'ensemble, ne doit pas influencer beaucoup dans une telle poussée.
 
 Activer IMFD (Interplanetary) à gauche et à droite.  SEL - Interplanetary
 
