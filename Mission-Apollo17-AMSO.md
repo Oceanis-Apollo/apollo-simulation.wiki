@@ -214,6 +214,7 @@ CNT: "X" centers your vessel. Inputting "p-Target_Name" Centers your point of cl
 
 
 ## Bibliographie
+- [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
 - [AMSO IMFD Tutorial v2 - Orbiter Forum](https://orbiter-forum.com/threads/amso-imfd-tutorial-v2.8748/#post-168870) - [archive](https://drive.proton.me/urls/6ZC652BA00#rwcyNdjOloAR): Tutoriel d'utilisation d'IMFD pour AMSO.  
 - [Apollo 11 avec AMSO - Pappy's Hangar](http://francophone.dansteph.com/?download=90) - [archive](https://drive.proton.me/urls/RWNTZKV2M4#GIqXx0t0Z9zi): Tutoriel AMSO prenant Apollo 11 comme exemple didactique.  
