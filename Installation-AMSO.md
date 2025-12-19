@@ -48,6 +48,7 @@ En lien avec D3D9, la configuration d'AMSO impose que dans le *launchpad* on eff
 Dans le *Launchpad* il faut vérifier un certain nombre de paramètres:  
 - *Parameters / Complex flight model* activé  
 - *Parameters / Limited fuel* activé  
+- *Parameters / Gravity-gradient torque* désactivé  
 - *Visual Effects / Particle streams* activé  
 - *Visual Effects / Ambient light level* entre 15 et 30  
 
