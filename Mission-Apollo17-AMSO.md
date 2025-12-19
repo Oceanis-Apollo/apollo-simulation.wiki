@@ -8,8 +8,8 @@ Pour installer ce module il suffit de le déployer en racine de `%_ORBITER_2016%
 Le lancement était programmé pour 1972-12-07 02:53:00 UTC. Une interruption du compte à rebours à 30s du décollage a provoqué une décalage du lancement. Apollo 17 part à 1972-12-07 05:33:00 UTC.
 Le moments importants de la mission sont:
 
-| GET | Evènement |
-| --- | --------- |
+| GET | Evènement | Notes |
+| --- | --------- | ===== |
 | **000:00:00** | Décollage |   
 | **000:11:53** | Earth orbit insertion | 
 | **003:12:37** | Translunar injection |
