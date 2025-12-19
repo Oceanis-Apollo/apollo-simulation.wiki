@@ -196,19 +196,12 @@ Solution trouvée pour les scénarios livrés:
 Pour améliorer les temps de burn peut_être aurait fallu réussir une meilleure TLI, ou faire la MCC 1.
 
 ## Lunar Orbit Insertion (LOI)  
-On utilise encore IMFD que l'on configure toujours en *Course*, mais cette fois ci en programme *Delta Velocity*. NOTA: Il faut s'assurer que REF='Moon' et TGT='Moon Egliptic' (e-moon).  
-On vise les paramètres: PeA=112k Apa=315k. TODO: Vérifier pour A17.  
-Tej = GET 086:14:23  
-dVf: valeur négative -> ApA = 315k   
-Comme PeA varie avec dVf, il faut rectifier les deux paramètres (TeJ dVf) pour obtenir PeA=112k, ApA=315k.  
+IMFD montre des défaillances pour cette étape. Problème de configuration?  
 
-Entre 10 et 15mn avant le burn (TEj entre 600 et 900) on vérifie et on programme l'Auto Burn AB (BT lors du test: 326.2s).  
-IMFD Programme Course / Delta Velocity
-PeA 112k Apa 315k
-Gauche REF moon, TGT ecliptic (e-moon)
-Droite Orbit: Moon
+Alors on utilise cette fois LunarTransferMFD. On choisit le programme *LOI*, mode *Advanced*, ApA 315k, PeA 120k. EXE pour lancer le calcul. DV pour visualiser les corrections. Et EXE pour lancer l'AutoBurn.  
+ATTENTION: Il faut ne faut pas effectuer le calcul trop tôt. C'est bien de procéder environ 10mn avant le burn.  
 
-A droite on active le MFD Orbit pour visualiser le résultat de LOI.
+A droite on peut activer le MFD Orbit pour visualiser le résultat de LOI.
 
 
 
