@@ -10,48 +10,48 @@ Le moments importants de la mission sont:
 
 | GET | Evènement | Notes |
 | --- | --------- | ===== |
-| **000:00:00** | Décollage |   
-| **000:11:53** | Earth orbit insertion | 
-| **003:12:37** | Translunar injection |
-| **003:42:29** | S-IVB/command and service module separation |
-| **003:56:45** | Translunar docking |
-| **004:45:00** | Spacecraft ejection |
-| **035:30:00** | First midcourse correction |
-| **081:32:40** | Scientific instrument module door jettison |
-| **086:14:23** | Lunar orbit insertion |
-| **086:59:43** | S-IVB lunar impact |
-| **090:01:37** | Descent orbit insertion |
-| **107:47:56** | Lunar module undocking and separation |
-| **109:17:29** | Circularization maneuver |
-| **109:22:42** | Lunar module descent orbit insertion |
-| **110:09:53** | Powered descent initiation |
-| **110:21:57** | Lurar landing |
-| **114:21:49** | Start first extravehicular activity |
-| **121:33:42** | End first extravehicular activity |
-| **137:55:06** | Start second extravehicular activity |
-| **145:32:02** | End second extravehicular activity |
-| **160:52:48** | Start third extravehicular activity |
-| **168:07:56** | End third extravehicular activity |
-| **178:54:02** | Orbital trim maneuver |
-| **179:53:54** | Plane change |
-| **185:21:37** | Lunar ascent |
-| **185:32:12** | Lunar module vernier adjustment maneuver |
-| **186:15:58** | Terminal phase initiation |
-| **187:37:15** | Docking |
-| **191:18:31** | Lunar module jettison |
-| **191:23:31** | Separation maneuver |
-| **192:58:14** | Lunar module deorbit firing |
-| **193:17:21** | Lunar module impact |
-| **234:02:09** | Transearth injection |
-| **254:54:40** | Start transearth extravehicular activity |
-| **256:00:24** | End transearth extravehicular activity |
-| **298:38:01** | Second midcourse correction |
-| **301:23:49** | Command module/service module separation |
-| **301:38:38** | Entry interface (400 000 feet) |
-| **301:38:55** | Begin blackout |
-| **301:42:15** | End blackout |
-| **301:46:18** | Drogue deployment |
-| **301:51:59** | Landing |    
+| **000:00:00** | Décollage ||   
+| **000:11:53** | Earth orbit insertion || 
+| **003:12:37** | Translunar injection ||
+| **003:42:29** | S-IVB/command and service module separation ||
+| **003:56:45** | Translunar docking ||
+| **004:45:00** | Spacecraft ejection ||
+| **035:30:00** | First midcourse correction ||
+| **081:32:40** | Scientific instrument module door jettison ||
+| **086:14:23** | Lunar orbit insertion ||
+| **086:59:43** | S-IVB lunar impact ||
+| **090:01:37** | Descent orbit insertion ||
+| **107:47:56** | Lunar module undocking and separation ||
+| **109:17:29** | Circularization maneuver ||
+| **109:22:42** | Lunar module descent orbit insertion ||
+| **110:09:53** | Powered descent initiation ||
+| **110:21:57** | Lurar landing ||
+| **114:21:49** | Start first extravehicular activity ||
+| **121:33:42** | End first extravehicular activity ||
+| **137:55:06** | Start second extravehicular activity ||
+| **145:32:02** | End second extravehicular activity ||
+| **160:52:48** | Start third extravehicular activity ||
+| **168:07:56** | End third extravehicular activity ||
+| **178:54:02** | Orbital trim maneuver ||
+| **179:53:54** | Plane change ||
+| **185:21:37** | Lunar ascent ||
+| **185:32:12** | Lunar module vernier adjustment maneuver ||
+| **186:15:58** | Terminal phase initiation ||
+| **187:37:15** | Docking ||
+| **191:18:31** | Lunar module jettison ||
+| **191:23:31** | Separation maneuver ||
+| **192:58:14** | Lunar module deorbit firing ||
+| **193:17:21** | Lunar module impact ||
+| **234:02:09** | Transearth injection ||
+| **254:54:40** | Start transearth extravehicular activity ||
+| **256:00:24** | End transearth extravehicular activity ||
+| **298:38:01** | Second midcourse correction ||
+| **301:23:49** | Command module/service module separation ||
+| **301:38:38** | Entry interface (400 000 feet) ||
+| **301:38:55** | Begin blackout ||
+| **301:42:15** | End blackout ||
+| **301:46:18** | Drogue deployment ||
+| **301:51:59** | Landing ||    
 
 **NOTE IMPORTANTE** Les GET énnoncés ci dessus sont les GET réels. A cause du décalage de 2h40 subi au décollage, la correspondance en GET et les horaires UTC étaient erronées. En d'autres termes si on suivait le planning en GET tel qu'il était rédigé dans les documents de vol, le planning au sol était retardé de 2h40. Donc, le mission control a décidé qu'à 065:00:00 GET les horloges de bord soient avancées à 067:40:00. De cette manière le planning prévu était à nouveau synchronisé sur les horaires GET.
 
