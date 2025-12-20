@@ -231,6 +231,10 @@ On est encore en programme TLI et on paramètre comme ceci:
 - PeA: 96k (altitude historique)
 - TIg: Dépend du moment de la MCC
 
+## Jettison SIM bay Pannel
+A 081:32:40 GET, Apollo 17 a procédé à l'éjection du panneau de la SIM bay. La [SIM (Scientific Instrument Module) bay](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_cm_sim_bay) est un compartiment du CSM, et plus précisément du Service Module, qui contient des instruments scientifiques, deux caméras et un micro satellite.  
+Pour procéder à cette éjection utiliser la touche K.    
+
 ## Lunar Orbit Insertion (LOI)  
 IMFD montre des défaillances pour cette étape. Problème de configuration?  
 
@@ -256,4 +260,4 @@ CNT: "X" centers your vessel. Inputting "p-Target_Name" Centers your point of cl
 - [Apollo 11 avec AMSO - Pappy's Hangar](http://francophone.dansteph.com/?download=90) - [archive](https://drive.proton.me/urls/RWNTZKV2M4#GIqXx0t0Z9zi): Tutoriel AMSO prenant Apollo 11 comme exemple didactique.  
 - [IMFD Manual - OrbiterWiki](https://www.orbiterwiki.org/wiki/IMFD_Manual): Manuel en ligne IMFD. NOTA: Le Manuel officiel se trouve aussi en local (`%_ORBITER_2016%\Doc\InterplanetaryMFD\Manual53.pdf`).  
 - [Apollo - IBM](https://www.apollopresskits.com/hubfs/Apollo%20Press%20Kits/IBM.pdf): Comment IBM Huntsville calculait en temps réel les trajectoires Apollo.  
-
+- [LA SIM BAY - De la Terre à la Lune](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_cm_sim_bay)  
