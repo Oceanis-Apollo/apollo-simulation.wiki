@@ -131,6 +131,16 @@ Tatonner avec les paramètres suivants
 Et il faut faire en sorte d'être à moins de 340s de BT. Vérifier les paramètres à 30mn de la TLI au maximum.
 
 ### Méthode LTMFD
+Le problème de calcul à résoudre est le même, en revanche l'emploi du MFD est plus simple.  
+On passe en programme TLI et on paramètre comme ceci:  
+- Mod: Surface
+- FSt: TLI
+- TIg: Manual
+- Frm: Ecliptic
+- Tgt: Taurus Littrow (on peut utiliser + / - pour choisir dans une liste)
+- PeT: 086:17:23 GET
+- PeA: 96k (altitude historique)
+- TIg: 003:12:37 GET
 
 
 A gauche:
