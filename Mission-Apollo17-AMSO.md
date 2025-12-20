@@ -233,7 +233,7 @@ On est encore en programme TLI et on paramètre comme ceci:
 
 ## Jettison SIM bay Pannel
 A 081:32:40 GET, Apollo 17 a procédé à l'éjection du panneau de la SIM bay. La [SIM (Scientific Instrument Module) bay](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_cm_sim_bay) est un compartiment du CSM, et plus précisément du Service Module, qui contient des instruments scientifiques, deux caméras et un micro satellite.  
-Pour procéder à cette éjection utiliser la touche K.    
+Pour procéder à cette éjection utiliser la touche K pour faire apparaitre le menu "Jettison SIM bay pannel". Puis la touche HAUT (^) produit l'éjection.    
 
 ## Lunar Orbit Insertion (LOI)  
 IMFD montre des défaillances pour cette étape. Problème de configuration?  
