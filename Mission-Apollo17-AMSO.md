@@ -205,6 +205,9 @@ Le planning des MCC pour Apollo 17, dans le plan de vol, était le suivant:
 
 A 035:30:00 GET, Apollo 17 a procédé à une seule midcourse correction (la MCC 2). Cela consiste, en fonction de la position effective d'Apollo, de recalculer la trajectoire, en afinant les paramètres. En effectuant une brève poussée de correction le vaisseau affine ainsi son approche.
 
+On suggère de ne pas respecter la situation historique, mais plutôt de procéder à toutes les MCC du programme. Si en revanche le BT indique 0s, cela signifie que la poussée en question n'est pas nécessaire.
+
+### Méthode IMFD
 La procédure est identique à celle employée pour la TLI, à une seule différence, le mode n'est plus *off-axis*, on doit utiliser *realtime*. Tout le reste est effectué de la même manière.
 
 Solution trouvée pour les scénarios livrés: 
@@ -216,6 +219,17 @@ Solution trouvée pour les scénarios livrés:
 - EqI 174.50  
 - BT 12.68s (pas terrible! Usuellement une MCC dure moins d'une seconde)  
 Pour améliorer les temps de burn peut_être aurait fallu réussir une meilleure TLI, ou faire la MCC 1.
+
+### Méthode LTMFD
+On est encore en programme TLI et on paramètre comme ceci:  
+- Mod: Surface
+- FSt: TLCC
+- TIg: Manual
+- Frm: Ecliptic
+- Tgt: Taurus Littrow (on peut utiliser + / - pour choisir dans une liste)
+- PeT: 086:17:23 GET
+- PeA: 96k (altitude historique)
+- TIg: Dépend du moment de la MCC
 
 ## Lunar Orbit Insertion (LOI)  
 IMFD montre des défaillances pour cette étape. Problème de configuration?  
