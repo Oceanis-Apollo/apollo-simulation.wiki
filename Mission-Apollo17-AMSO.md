@@ -8,7 +8,7 @@ Pour installer ce module il suffit de le déployer en racine de `%_ORBITER_2016%
 De multiples tests lors de la LOI, avec différentes configurations, et différents scénarios (y compris ceux fournis dans AMSO), montrent que l'entrée en orbite n'est pas faite correctement. Au lieu d'avoir un ApA de 315k, il est plutôt de 315M. Après de longues recherches la confirmation du problème est ici [AMSO for Orbiter 2016 released - Orbiter Forum](https://www.orbiter-forum.com/threads/amso-for-orbiter-2016-released.37600/post-561261).  
 A première vue, il semble que le dV soit correct, mais c'est le BT qui est incorrect. Et l'intuition qui vient, c'est que la masse utilisée pour le calcul de la durée de poussée est erronée.  
 En larguant préalablement le LEM le problème disparait. Donc on peut supposer que le poids du LEM est "oublié" par IMFD.  
-En résumé: Il ne faut pas faire confiance à IMFD pour toutes les phases de vol où CSM et LEM sont ensemble.
+En résumé: Il ne faut pas faire confiance à IMFD pour toutes les phases de vol où CSM et LEM sont ensemble. En ce qui concerne la TLI, ca semble fonctionner.
 
 ## Déroulement de la mission
 Le lancement était programmé pour 1972-12-07 02:53:00 UTC. Une interruption du compte à rebours à 30s du décollage a provoqué une décalage du lancement. Apollo 17 part à 1972-12-07 05:33:00 UTC.
@@ -75,7 +75,7 @@ Paramètres de navigation AMSO initialisés dans le scénario:
 - 10s avant le décollage (1972-12-07 05:32:50 UTC): K
 Le décollage est effectué automatiquement piloté par l'Instrument Unit de la Saturn V. On devrait être en orbite à une altitude voisine de 173km d'après le plan de vol. 170km en conditions historiques. En réalité le simulateur nous place à 166.7km (altitude pour toutes les missions à partir d'Apollo 15, 187.7km pour les précédentes).
 
-## TLI
+## Translunar Injection (TLI)
 C'est probablement la manoeuvre la plus complexe à programmer. Il faut ici déterminer la trajectoire que doit suivre le train spatial pour se mettre en route vers la Lune. Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée adéquate qui va conduire Apollo au plus près de la Lune. Usuellement cette opération de calcul était conduite par le [RTCC (Real-Time Computer Complex)](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_msc_rtcc) d'IBM à Huntsville. Le fameux ordinateur embarqué [AGS (Apollo Guidance Computer)](https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer), était nourri de paramètres calculés par le RTCC et transmis par Mission Control aux astronautes. Donc en permanence l'AGS était informé de corrections nécessaires à effectuer, et appliquait les commandes adéquates au vaisseau en fonction de ces paramètres.  
 Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.  
 
@@ -129,6 +129,9 @@ Tatonner avec les paramètres suivants
 - Lon pour que TIn soit le plus proche de 086:17:23
 
 Et il faut faire en sorte d'être à moins de 340s de BT. Vérifier les paramètres à 30mn de la TLI au maximum.
+
+### Méthode LTMFD
+
 
 A gauche:
 - AB
