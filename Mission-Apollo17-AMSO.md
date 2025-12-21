@@ -257,7 +257,15 @@ Le burn doit arriver environ 150s avant le passage au Periaxis de la trajectoire
 Historiquement, l'étage SIVb d'Apollo 17 a percuté la Lune à 086:59:43 GET. Cependant, la trajectoire appliquée automatiquement à cet étage par AMSO juste après l'extraction du LEM, ne respecte pas cet horaire. Cependant, il est possible de suivre la trajectoire de la SIVb. Pour cela on change de vaisseau et on ouvre LTMFD, programme *Flight Monitor*. On peut alors visualiser la trajectoire de ce composant de la Saturn V et voir à quel moment elle va percuter la Lune. On peut lire "Impact" et IpT est le moment prévu de l'impact donné en secondes et en GET. On peut donc noter ce GET pour revenir à la SIVb si on veut assiter à l'impact.
 
 ## Descent orbit insertion (DOI)
-Cette fois ci on laisse tomber les MFD et on utilise un des programmes de l'AFC du CSM.
+Cette fois ci on laisse tomber les MFD et on utilise un des programmes de l'AFC du CSM.  
+
+Vers 089:30:00 GET on engage le programme P17 en appuyant sur K, puis en choisissant *Engage DOI*. HAUT pour activer. Le progamme affiche un compte à rebours pour le next burn.
+
+## Alignement du plan
+Vers 104:48:00 GET (3h00 avant le départ du LEM). Appuyer sur K pour obtenir le programme *Check Orbit>base alignment*. Ce programme indique à quelle distance notre orbite passe du point prévu d'atterrissage. En précisant que le max admissible est 20km.  
+
+Si on dépasse les 20km:  
+Appuyer sur K pour obtenir le programme P18 *Engage Orbit>base alignment*. Ce programme programme une poussée pour aligner notre orbite sur la cible d'atterrissage..
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
