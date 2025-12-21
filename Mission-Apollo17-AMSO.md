@@ -233,12 +233,25 @@ Pour procéder à cette éjection utiliser la touche K pour faire apparaitre le 
 NOTA: Les actions ultérieures *Deploy Magnetometers* et *Deploy Subsatellite* ne sont pas à accomplir, car ces équipements qui étaient présents sur Apollo 15 et 16, étaient absents sur Apollo 17. (cf. [Apollo 17 Press-kit page 56 et suivantes](https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A17_PressKit.pdf) - [archive](https://drive.proton.me/urls/HHC5FAA3RW#SEy4xa5rhfps)).    
 
 ## Lunar Orbit Insertion (LOI)  
-IMFD montre des défaillances pour cette étape. Problème de configuration?  
+IMFD montre des défaillances pour cette étape. On ne peut pas l'utiliser.  
 
 Alors on utilise cette fois LunarTransferMFD. On choisit le programme *LOI*, mode *Advanced*, ApA 315k, PeA 120k. EXE pour lancer le calcul. DV pour visualiser les corrections. Et EXE pour lancer l'AutoBurn.  
-ATTENTION: Il faut ne faut pas effectuer le calcul trop tôt. C'est bien de procéder environ 10mn avant le burn.  
+ATTENTION: Il faut ne faut pas effectuer le calcul trop tôt. C'est bien de procéder environ 10-15mn (max 30mn) avant le burn.  
 
-A droite on peut activer le MFD Orbit pour visualiser le résultat de LOI.
+La LOI historique a eu lieu à 086:14:23 GET. Mais avec LTMFD on ne peut pas régler ce paramètre. On choisit le programme *LOI*.  
+- Mod: Advanced  
+- Att: Star Fixed    
+- Frm: Ecliptic (?)    
+- APA: 315k  
+- PeA: 96k  
+- TrA: 0.0 (?)  
+
+A droite on peut activer le LTMFD programme *Flight Monitor* pour visualiser le résultat de LOI.
+
+Le burn doit arriver environ 150s avant le passage au Periaxis de la trajectoire actuelle (celle avant la LOI). Or le temps qui nous sépare de se passage au Periaxis est donné en secondes par le paramètre PeT. Donc en fonction de l'avance qu'on veut pour le calcul on le fait quand PeT vaut:  
+- 30mn d'avance: PeT=1800s (on ne tient pas compte des 150s de décalage)
+- 15mn d'avance: PeT=1050s
+- 10mn d'avance: PeT=750s
 
 
 
