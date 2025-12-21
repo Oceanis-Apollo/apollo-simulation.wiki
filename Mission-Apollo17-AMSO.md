@@ -253,15 +253,11 @@ Le burn doit arriver environ 150s avant le passage au Periaxis de la trajectoire
 - 15mn d'avance: PeT=1050s
 - 10mn d'avance: PeT=750s
 
+## S-IVB lunar impact
+Historiquement, l'étage SIVb d'Apollo 17 a percuté la Lune à 086:59:43 GET. Cependant, la trajectoire appliquée automatiquement à cet étage par AMSO juste après l'extraction du LEM, ne respecte pas cet horaire. Cependant, il est possible de suivre la trajectoire de la SIVb. Pour cela on change de vaisseau et on ouvre LTMFD, programme *Flight Monitor*. On peut alors visualiser la trajectoire de ce composant de la Saturn V et voir à quel moment elle va percuter la Lune. On peut lire "Impact" et IpT est le moment prévu de l'impact donné en secondes et en GET. On peut donc noter ce GET pour revenir à la SIVb si on veut assiter à l'impact.
 
-
-
-
-
-
-TGT: inputting "G" targets a geostationary orbit. Inputting "e" targets the ecliptic. Inputting "l" targets the equatorial. Inputting "r" targets the orbit of the reference planet. 
-CNT: "X" centers your vessel. Inputting "p-Target_Name" Centers your point of closest approach to your target body (your periapsis with reference to that target body). Inputting "r-Target_Name" Centers the target body at your closest approach point to that target body (your periapsis with reference to that target body). 
-
+## Descent orbit insertion (DOI)
+Cette fois ci on laisse tomber les MFD et on utilise un des programmes de l'AFC du CSM.
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
