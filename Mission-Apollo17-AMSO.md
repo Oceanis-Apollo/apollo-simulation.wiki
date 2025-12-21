@@ -268,10 +268,17 @@ Si on dépasse les 20km:
 Appuyer sur K pour obtenir le programme P18 *Engage Orbit>base alignment*. Ce programme programme une poussée pour aligner notre orbite sur la cible d'atterrissage.
 
 ## Séparation LEM CSM
-Historiquement effectuée à 107:47:56 GET. Il suffit d'appuyer sur J.
-
 A partir de maintenant, pour passer du CSM au LEM c'est la touche , (virgule). En fait c'est M sur un clavier QWERTY.
 
+D'abord il faut entrer dans le LEM (,).  
+Ensuite on le met en route: J.  
+IMPORTANT: On reste dans le LEM pour commander le décrochage.  
+Historiquement effectuée à 107:47:56 GET. Il suffit d'appuyer sur J.
+
+
+## Manoeuvre de circularisation du CSM
+On retourne dans le CSM.  
+A 108:47:00 GET, soit environ 30mn avant l'heure de la manoeuvre de circularisation prévue à 109:17:29 GET. On appui sur K en on enclanche le programme *Engage parking orbit circularization*.
 
 
 
