@@ -267,6 +267,14 @@ Vers 104:48:00 GET (3h00 avant le départ du LEM). Appuyer sur K pour obtenir le
 Si on dépasse les 20km:  
 Appuyer sur K pour obtenir le programme P18 *Engage Orbit>base alignment*. Ce programme programme une poussée pour aligner notre orbite sur la cible d'atterrissage.
 
+## Séparation LEM CSM
+Historiquement effectuée à 107:47:56 GET. Il suffit d'appuyer sur J.
+
+A partir de maintenant, pour passer du CSM au LEM c'est la touche , (virgule). En fait c'est M sur un clavier QWERTY.
+
+
+
+
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
