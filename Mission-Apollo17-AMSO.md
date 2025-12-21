@@ -273,7 +273,7 @@ A partir de maintenant, pour passer du CSM au LEM c'est la touche , (virgule). E
 D'abord il faut entrer dans le LEM (,).  
 Ensuite on le met en route: J.  
 IMPORTANT: On reste dans le LEM pour commander le décrochage.  
-Historiquement effectuée à 107:47:56 GET. Il suffit d'appuyer sur J.
+Historiquement effectuée à 107:47:56 GET. Il faut appuyer sur CTRL+D.  
 
 
 ## Manoeuvre de circularisation du CSM
