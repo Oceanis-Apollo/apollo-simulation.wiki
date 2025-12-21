@@ -265,7 +265,7 @@ Vers 089:30:00 GET on engage le programme P17 en appuyant sur K, puis en choisis
 Vers 104:48:00 GET (3h00 avant le départ du LEM). Appuyer sur K pour obtenir le programme *Check Orbit>base alignment*. Ce programme indique à quelle distance notre orbite passe du point prévu d'atterrissage. En précisant que le max admissible est 20km.  
 
 Si on dépasse les 20km:  
-Appuyer sur K pour obtenir le programme P18 *Engage Orbit>base alignment*. Ce programme programme une poussée pour aligner notre orbite sur la cible d'atterrissage..
+Appuyer sur K pour obtenir le programme P18 *Engage Orbit>base alignment*. Ce programme programme une poussée pour aligner notre orbite sur la cible d'atterrissage.
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
