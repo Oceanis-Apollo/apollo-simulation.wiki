@@ -79,6 +79,8 @@ Le décollage est effectué automatiquement piloté par l'Instrument Unit de la 
 C'est probablement la manoeuvre la plus complexe à programmer. Il faut ici déterminer la trajectoire que doit suivre le train spatial pour se mettre en route vers la Lune. Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée adéquate qui va conduire Apollo au plus près de la Lune. Usuellement cette opération de calcul était conduite par le [RTCC (Real-Time Computer Complex)](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_msc_rtcc) d'IBM à Huntsville. Le fameux ordinateur embarqué [AGS (Apollo Guidance Computer)](https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer), était nourri de paramètres calculés par le RTCC et transmis par Mission Control aux astronautes. Donc en permanence l'AGS était informé de corrections nécessaires à effectuer, et appliquait les commandes adéquates au vaisseau en fonction de ces paramètres.  
 Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.  
 
+Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner. On dispose en effet de 340s de carburant environ.
+
 ### Méthode IMFD
 **NOTA BENE:** Compte tenu des incertitudes concernant IMFD lorsque CSM et LEM sont ensemble, on peut avoir des doutes sur la situation de la TLI où SIVb CSM et LEM sont ensemble. Mais la méthode ci dessous a été testée et a fonctionné. Cela dit le poids du LEM dans l'ensemble, ne doit pas influencer beaucoup dans une telle poussée.
 
@@ -130,6 +132,10 @@ Tatonner avec les paramètres suivants
 
 Et il faut faire en sorte d'être à moins de 340s de BT. Vérifier les paramètres à 30mn de la TLI au maximum.
 
+A gauche:
+- AB
+On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
+
 ### Méthode LTMFD
 Le problème de calcul à résoudre est le même, en revanche l'emploi du MFD est plus simple.  
 On passe en programme TLI et on paramètre comme ceci:  
@@ -142,21 +148,11 @@ On passe en programme TLI et on paramètre comme ceci:
 - PeA: 96k (altitude historique)
 - TIg: 003:12:37 GET
 
+- EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (10 à 15mn avant c'est très bien).  
+- DV permet de visualiser les paramètres de correction de trajectoire.
+- EXE une fois le calcul effectué lance l'autoburn.  
 
-A gauche:
-- AB
-On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
-
-Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner.
-
-Solution trouvée pour les scénarios livrés: 
-- Lon 13.20°
-- Lat 0.00°
-- Rad 11.17M
-- TIn 86:17:16
-- PeA 122.k
-- EqI 174.28
-- BT 322.9
+A gauche, il est utile d'ouvrir un autre LTMFD en programme *Flight Monitor*. Cela permet de visualiser la trajectoire en cours, et ses paramètres.
 
 ## Séparation CSM
 A 003:42:29 GET le CSM d'Apollo 17 s'est séparé de l'étage SIVb. On procéde à cette séparation en appuyant sur la touche J
@@ -234,7 +230,7 @@ On est encore en programme TLI et on paramètre comme ceci:
 ## Jettison SIM bay Pannel
 A 081:32:40 GET, Apollo 17 a procédé à l'éjection du panneau de la SIM bay. La [SIM (Scientific Instrument Module) bay](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_cm_sim_bay) est un compartiment du CSM, et plus précisément du Service Module, qui contient des instruments scientifiques, deux caméras et un micro satellite.  
 Pour procéder à cette éjection utiliser la touche K pour faire apparaitre le menu *Jettison SIM bay pannel*. Eventuellement on peut changer l'entrée de menu avec les touches GAUCHE et DROITE (< >). Puis la touche HAUT (^) valide le menu, et produit l'éjection.  
-NOTA: Les actions ultérieures *Deploy Magnetometers* et *Deploy Subsatellite* ne sont pas à accomplir, car ces équipements qui étaient présents sur Apollo 15 et 16, étaient absents sur Apollo 17.  
+NOTA: Les actions ultérieures *Deploy Magnetometers* et *Deploy Subsatellite* ne sont pas à accomplir, car ces équipements qui étaient présents sur Apollo 15 et 16, étaient absents sur Apollo 17. (cf. [Apollo 17 Press-kit page 56 et suivantes](https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A17_PressKit.pdf) - [archive](https://drive.proton.me/urls/HHC5FAA3RW#SEy4xa5rhfps)).    
 
 ## Lunar Orbit Insertion (LOI)  
 IMFD montre des défaillances pour cette étape. Problème de configuration?  
