@@ -256,7 +256,7 @@ Le burn doit arriver environ 150s avant le passage au Periaxis de la trajectoire
 ## S-IVB lunar impact
 Historiquement, l'étage SIVb d'Apollo 17 a percuté la Lune à 086:59:43 GET. Cependant, la trajectoire appliquée automatiquement à cet étage par AMSO juste après l'extraction du LEM, ne respecte pas cet horaire. Cependant, il est possible de suivre la trajectoire de la SIVb. Pour cela on change de vaisseau et on ouvre LTMFD, programme *Flight Monitor*. On peut alors visualiser la trajectoire de ce composant de la Saturn V et voir à quel moment elle va percuter la Lune. On peut lire "Impact" et IpT est le moment prévu de l'impact donné en secondes et en GET. On peut donc noter ce GET pour revenir à la SIVb si on veut assiter à l'impact.
 
-## Descent orbit insertion (DOI)
+## Descent orbit insertion (DOI 1)
 Cette fois ci on laisse tomber les MFD et on utilise un des programmes de l'AFC du CSM.  
 
 Vers 089:30:00 GET on engage le programme P17 en appuyant sur K, puis en choisissant *Engage DOI*. HAUT pour activer. Le progamme affiche un compte à rebours pour le next burn.
@@ -278,8 +278,19 @@ Historiquement effectuée à 107:47:56 GET. Il faut appuyer sur CTRL+D.
 
 ## Manoeuvre de circularisation du CSM
 On retourne dans le CSM.  
-A 108:47:00 GET, soit environ 30mn avant l'heure de la manoeuvre de circularisation prévue à 109:17:29 GET. On appui sur K en on enclanche le programme *Engage parking orbit circularization*.
+A 108:45:00 GET, soit environ 30mn avant l'heure de la manoeuvre de circularisation prévue à 109:17:29 GET. On appui sur K en on enclanche le programme *Engage parking orbit circularization*.
 
+## LEM Descent orbit insertion (DOI 2)
+Comme cette maneouvre se déroule peu de temps (5mn) après la manoeuvre de circularisation du CSM. Dès que le programme précédent du CSM a été engagé, on retourne dans le LEM. Et on engage le programme *DOI*.
+
+## Power Descent Insertion (PDI)
+On est dans le LEM, K nous donne une série de prrogrammes:
+- Time to PDI:   
+- Check PDI Condidtions.  
+- Engage PDI: Si PDI condition sont GO on engage.  
+- Engage DOI: Non approprié.  
+- Engage Orbit>base alignment: Si PDI conditions no go il faut réaligner.  
+- Engage parking orbit circularization: Manoeuvre de secours.  
 
 
 ## Bibliographie
