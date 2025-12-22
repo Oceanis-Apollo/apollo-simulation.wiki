@@ -301,7 +301,9 @@ Le premier EVA a lieu de 114:21:49 GET à 121:33:42 GET. Les opérations à cond
 - Parking du LRV à côté du [Modularized Equipment Stowage Assembly (MESA)](https://airandspace.si.edu/multimedia-gallery/lunar-module-2-mesa), qui est en quelque sorte le coffre du LEM.  
 - LMP déploie le drapeau des USA.  
 - CDR prépare le LRV.  
-- LMP décharge l'[Apollo Lunar Surface Experiments Package (ALSEP)](https://fr.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package) et va le déployer à environ 100-150m du LEM.  
+- LMP décharge l'[Apollo Lunar Surface Experiments Package (ALSEP)](https://fr.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package) et va le déposer à environ 100-150m du LEM.  
+- L'équipage déploie l'ALSEP.
+- L'équipage se rend en LRV au site de déploiement du SEP.
 
 
 ## Bibliographie
