@@ -292,6 +292,17 @@ On est dans le LEM, K nous donne une série de prrogrammes:
 - Engage Orbit>base alignment: Si PDI conditions no go il faut réaligner.  
 - Engage parking orbit circularization: Manoeuvre de secours.  
 
+## EVA 1
+Le premier EVA a lieu de 114:21:49 GET à 121:33:42 GET. Les opérations à conduire lors de cet EVA sont:
+- Sortie du commandant (CDR)
+- Sortie du pilote du module linaire (LMP)
+- Les deux astronautes déploient le rover lunaire (LRV).  
+- CDR teste le LRV
+- Parking du LRV à côté du [Modularized Equipment Stowage Assembly (MESA)](https://airandspace.si.edu/multimedia-gallery/lunar-module-2-mesa), qui est en quelque sorte le coffre du LEM.  
+- LMP déploie le drapeau des USA.  
+- CDR prépare le LRV.  
+- LMP décharge l'[Apollo Lunar Surface Experiments Package (ALSEP)](https://fr.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package) et va le déployer à environ 100-150m du LEM.  
+
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
