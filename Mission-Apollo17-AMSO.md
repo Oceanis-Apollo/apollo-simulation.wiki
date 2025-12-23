@@ -332,12 +332,15 @@ Si on veut rejouer la mission au plus près, il faut essayer de tenir le plannin
 - 115:47:00 GET CDR et LMP dépacent tout le matériel, sauf la foreuse à 12h du LM à 100m environ.  
 - 117:59:00 GET Déploiement ALSEP terminé.  
 - 118:26:00 GET CDR et LMP embarquent sur le LRV destination station 1.  
-- 119:07:00 GET Arrivée Station 1.  
+- 119:07:00 GET Arrivée Station 1 (camera target pré réglée à cette position).  
 - 119:53:00 GET Départ de la station 1, retour vers le LM.  
 - 120:40:00 GET Arrivée à proximité du LM.  
 - 121:04:00 GET LMP rentre dans le LM.  
 - 121:16:00 GET CDR rentre dans le LM.  
 - 121:20:00 GET Repressurisation fin EVA 1.
+
+## EVA 2
+L'EVA 2 s'est historiquement déroulé de 137:55:06 GET à 145:32:02 GET. 
 
 
 ## Bibliographie
