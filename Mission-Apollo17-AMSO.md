@@ -278,19 +278,23 @@ Historiquement effectuée à 107:47:56 GET. Il faut appuyer sur CTRL+D.
 
 ## Manoeuvre de circularisation du CSM
 On retourne dans le CSM.  
-A 108:45:00 GET, soit environ 30mn avant l'heure de la manoeuvre de circularisation prévue à 109:17:29 GET. On appui sur K en on enclanche le programme *Engage parking orbit circularization*.
+A 108:45:00 GET, soit environ 30mn avant l'heure de la manoeuvre de circularisation prévue à 109:17:29 GET. On appui sur K en on enclanche le programme p19 *Engage parking orbit circularization*.
 
 ## LEM Descent orbit insertion (DOI 2)
-Comme cette maneouvre se déroule peu de temps (5mn) après la manoeuvre de circularisation du CSM. Dès que le programme précédent du CSM a été engagé, on retourne dans le LEM. Et on engage le programme *DOI*.
+On retourne dans le LM si c'est pas déjà fait: , .
+Comme cette manoeuvre se déroule peu de temps (5mn) après la manoeuvre de circularisation du CSM. Dès que le programme précédent du CSM a été engagé, on retourne dans le LEM. Et on engage le programme p17 *DOI*.
 
 ## Power Descent Insertion (PDI)
-On est dans le LEM, K nous donne une série de prrogrammes:
-- Time to PDI:   
-- Check PDI Condidtions.  
-- Engage PDI: Si PDI condition sont GO on engage.  
+Dés lors que la manoeuvre précédente, DOI 2, est terminée on commence la dernière manoeuvre, qui consiste à freiner et aller atterrir.  
+On est dans le LEM, K nous donne une série de programmes:
+- Time to PDI: Temps avant le début de la manoeuvre.   
+- Check PDI Condidtions: GO / NO GO.  
+- Engage PDI: Si PDI condition sont GO on peut engager le programme P63.  
 - Engage DOI: Non approprié.  
 - Engage Orbit>base alignment: Si PDI conditions no go il faut réaligner.  
 - Engage parking orbit circularization: Manoeuvre de secours.  
+
+Lorsqu'on arrive dans la phase finale, un point vert au sol matérialise le point où le LM va atterrir. On peut déplacer ce point avec les flêches, ceci afin d'éviter d'atterrir dans un cratère.
 
 ## EVA 1
 Le premier EVA a lieu de 114:21:49 GET à 121:33:42 GET. Les opérations à conduire lors de cet EVA sont:
