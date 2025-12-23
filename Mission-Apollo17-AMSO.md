@@ -301,10 +301,35 @@ Le premier EVA a lieu de 114:21:49 GET à 121:33:42 GET. Les opérations à cond
 - Parking du LRV à côté du [Modularized Equipment Stowage Assembly (MESA)](https://airandspace.si.edu/multimedia-gallery/lunar-module-2-mesa), qui est en quelque sorte le coffre du LEM.  
 - LMP déploie le drapeau des USA.  
 - CDR prépare le LRV.  
-- LMP décharge l'[Apollo Lunar Surface Experiments Package (ALSEP)](https://fr.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package) et va le déposer à environ 100-150m du LEM.  
+- LMP décharge l'[Apollo Lunar Surface Experiments Package (ALSEP)](https://fr.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package) et va le déposer à environ 100-150m du LEM en face de l'échelle.  
 - L'équipage déploie l'ALSEP.
-- L'équipage se rend en LRV au site de déploiement du SEP.
+- L'équipage se rend en LRV au site de déploiement de l'expérience [Surface Electrical Properties SEP.
+- L'équipage se rend en LRV à la station 1 (arrêt en chemin pour déposer une charge sismique).  
+- L'équipage retourne au site SEP.
+- L'équipage retourne au LEM.
 
+Pour démarrer l'EVA, tout d'abord on vérifie qu'on est bien dans le LEM (passage LEM CSM touche ,). Puis la touche K provoque la sortie du CDR (bandes rouges sur les bras les jambes et le casque) à l'extérieur. A partir de cet instant on bascule d'un astronaute à l'autre avec la touche ,.  
+Donc pour faire sortir le LMP, on fait , puis K.
+
+Si on s'oriente sur le LEM en le regardant par au dessus. Et on considère le pied où de trouve l'échelle comme étant à 12h. Les autres pieds du LEM se trouvent à 3h, 6h, et 9h.  
+Le LRV se trouve entre les pieds 9h et 12h.  
+Le MESA se trouve entre les pieds 12h et 3h.  
+
+Pour déployer le LRV il faut se placer à proximité du LEM et appuyer sur K.  
+
+Pour sortir le matériel du MESA il faut se mettre à proximité du LEM et appuyer su J.  
+La simulation donne accès successivement aux dispositifs suivants:
+- Le drapeau.  
+- L'expérimentation de mesure du vent solaire (d'après la documentation AMSO), mais absent sur Apollo 17. On va dire qu'il s'agit du Lunar Atmospheric Composition Experiment (LACE).  
+- Magnétomètre de la surface lunaire (d'après la documentation AMSO), mais absent sur Apollo 17. On considère que c'est l'expérience Heat Flow Experiment (HFE)  
+- Le téléscope UV. On va en faire l'expérience Lunar Surface Gravimeter (LSG).  
+- La station ALSEP, i;e. le poste central et le Générateur thermoélectrique à radioisotope (RTG).  
+- Le sismomètre passif (LSPEP) qui lui était bien présent sur Apollo 17.  
+- La foreuse.  
+
+Les plans de disposition des éléments sont disponibles dans le [Press Kit Apollo 17](https://apollojournals.org/afj/ap17fj/pdf/a17_press-kit.pdf), pages: 32k pour les activités à proximité du LEM, 37b pour le déploiement ALSEP.
+
+On ne déploie donc pas l'expérience SEP.
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
