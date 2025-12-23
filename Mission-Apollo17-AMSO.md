@@ -296,20 +296,7 @@ On est dans le LEM, K nous donne une série de programmes:
 Lorsqu'on arrive dans la phase finale, un point vert au sol matérialise le point où le LM va atterrir. On peut déplacer ce point avec les flêches, ceci afin d'éviter d'atterrir dans un cratère.
 
 ## EVA 1
-Le premier EVA a lieu de 114:21:49 GET à 121:33:42 GET. Les opérations à conduire lors de cet EVA sont:
-- Sortie du commandant (CDR)
-- Sortie du pilote du module linaire (LMP)
-- Les deux astronautes déploient le rover lunaire (LRV).  
-- CDR teste le LRV
-- Parking du LRV à côté du [Modularized Equipment Stowage Assembly (MESA)](https://airandspace.si.edu/multimedia-gallery/lunar-module-2-mesa), qui est en quelque sorte le coffre du LEM.  
-- LMP déploie le drapeau des USA.  
-- CDR prépare le LRV.  
-- LMP décharge l'[Apollo Lunar Surface Experiments Package (ALSEP)](https://fr.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package) et va le déposer à environ 100-150m du LEM en face de l'échelle.  
-- L'équipage déploie l'ALSEP.
-- L'équipage se rend en LRV au site de déploiement de l'expérience [Surface Electrical Properties SEP.
-- L'équipage se rend en LRV à la station 1 (arrêt en chemin pour déposer une charge sismique).  
-- L'équipage retourne au site SEP.
-- L'équipage retourne au LEM.
+Le premier EVA a historiquement eu lieu de 114:21:49 GET à 121:33:42 GET. Les opérations à conduire lors de cet EVA sont:
 
 Pour démarrer l'EVA, tout d'abord on vérifie qu'on est bien dans le LEM (passage LEM CSM touche ,). Puis la touche K provoque la sortie du CDR (bandes rouges sur les bras les jambes et le casque) à l'extérieur. A partir de cet instant on bascule d'un astronaute à l'autre avec la touche ,.  
 Donc pour faire sortir le LMP, on fait , puis K.
@@ -330,17 +317,27 @@ La simulation donne accès successivement aux dispositifs suivants:
 - Le sismomètre passif (LSPEP) qui lui était bien présent sur Apollo 17.  
 - La foreuse.  
 
+NOTE: On ne déploie donc pas l'expérience SEP dans notre simulation.
+
 Les plans de disposition des éléments sont disponibles dans le [Press Kit Apollo 17](https://apollojournals.org/afj/ap17fj/pdf/a17_press-kit.pdf), pages: 32k pour les activités à proximité du LEM, 37b pour le déploiement ALSEP.
 
-Si on veut rejouer la mission au plus près:  
-- CDR et LMP déploient le LRV.  
-- CDR teste le LRV et se gare à proximité du LM à 2h00 (cf. carte).  
-- LMP plante le drapeau.  
-- CDR et LMP dépacent tout le matériel, sauf la foreuse à 12h du LM à 100m environ.  
-- CDR et LMP embarquent sur le LRV destination station 1.  
-- CDR et LMP rentrent au LM.  
-
-On ne déploie donc pas l'expérience SEP.
+Si on veut rejouer la mission au plus près, il faut essayer de tenir le planning prévisionnel suivant:  
+- 114:20:00 GET Dépressurisation, début d'EVA 1.  
+- 114:35:00 GET Sortie du CDR.  
+- 114:38:00 GET Sortie du LMP.  
+- 114:41:00 GET CDR et LMP déploient le LRV.  
+- 115:00:00 GET CDR teste le LRV et se gare à proximité du LM à 2h00 (cf. carte).  
+- 115:05:00 GET LMP A côté de MESA.  
+- 115:33:00 GET LMP plante le drapeau.  
+- 115:47:00 GET CDR et LMP dépacent tout le matériel, sauf la foreuse à 12h du LM à 100m environ.  
+- 117:59:00 GET Déploiement ALSEP terminé.  
+- 118:26:00 GET CDR et LMP embarquent sur le LRV destination station 1.  
+- 119:07:00 GET Arrivée Station 1.  
+- 119:53:00 GET Départ de la station 1, retour vers le LM.  
+- 120:40:00 GET Arrivée à proximité du LM.  
+- 121:04:00 GET LMP rentre dans le LM.  
+- 121:16:00 GET CDR rentre dans le LM.  
+- 121:20:00 GET Repressurisation fin EVA 1.
 
 
 ## Bibliographie
