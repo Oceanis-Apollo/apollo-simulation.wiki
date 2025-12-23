@@ -341,4 +341,5 @@ On ne déploie donc pas l'expérience SEP.
 - [Apollo - IBM](https://www.apollopresskits.com/hubfs/Apollo%20Press%20Kits/IBM.pdf): Comment IBM Huntsville calculait en temps réel les trajectoires Apollo.  
 - [LA SIM BAY - De la Terre à la Lune](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_cm_sim_bay)  
 - [On the Moon with Apollo 17 - NASA](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a17/EP-101-OCR.pdf) - [archive](https://drive.proton.me/urls/MHKD0K9XP0#FfApRzqljoBf): Ce document a été rédigé par le directeur des missions scientifiques de la NASA en octobre 1972. Il détaille l'ensemble des expériences conduites lors de la mission Apollo 17. C'est un programme détaillé des expériences conduites lors de la mission.  
-- [Science in Orbit During Apollo - National Air and Space Museum](https://airandspace.si.edu/stories/editorial/science-orbit-during-apollo)
+- [Science in Orbit During Apollo - National Air and Space Museum](https://airandspace.si.edu/stories/editorial/science-orbit-during-apollo)  
+- [Coordinates and Maps of the Apollo 17 Landing Site](https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2018EA000408) - [archive](https://drive.proton.me/urls/7FVAR1EFGR#ztM7KOYikjtP)
