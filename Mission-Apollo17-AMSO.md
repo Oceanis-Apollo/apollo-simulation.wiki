@@ -139,17 +139,16 @@ On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
 ### Méthode LTMFD
 Le problème de calcul à résoudre est le même, en revanche l'emploi du MFD est plus simple.  
 On passe en programme TLI et on paramètre comme ceci:  
-- Mod: Surface
-- FSt: TLI
-- TIg: Manual
-- Frm: Ecliptic
-- Tgt: Taurus Littrow (on peut utiliser + / - pour choisir dans une liste)
-- PeT: 086:17:23 GET
-- PeA: 96k (altitude historique)
-- TIg: 003:12:37 GET
-
+- Mod: Surface  
+- FSt: TLI  
+- TIg: Manual  
+- Frm: Ecliptic  
+- Tgt: Taurus Littrow (on peut utiliser + / - pour choisir dans une liste)  
+- PeT: 086:17:23 GET  
+- PeA: 96k (altitude historique)  
+- TIg: 003:12:37 GET  
 - EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (10 à 15mn avant c'est très bien).  
-- DV permet de visualiser les paramètres de correction de trajectoire.
+- DV permet de visualiser les paramètres de correction de trajectoire.  
 - EXE une fois le calcul effectué lance l'autoburn.  
 
 A gauche, il est utile d'ouvrir un autre LTMFD en programme *Flight Monitor*. Cela permet de visualiser la trajectoire en cours, et ses paramètres.
