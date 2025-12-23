@@ -329,6 +329,14 @@ La simulation donne accès successivement aux dispositifs suivants:
 
 Les plans de disposition des éléments sont disponibles dans le [Press Kit Apollo 17](https://apollojournals.org/afj/ap17fj/pdf/a17_press-kit.pdf), pages: 32k pour les activités à proximité du LEM, 37b pour le déploiement ALSEP.
 
+Si on veut rejouer la mission au plus près:  
+- CDR et LMP déploient le LRV.  
+- CDR teste le LRV et se gare à proximité du LM à 2h00 (cf. carte).  
+- LMP plante le drapeau.  
+- CDR et LMP dépacent tout le matériel, sauf la foreuse à 12h du LM à 100m environ.  
+- CDR et LMP embarquent sur le LRV destination station 1.  
+- CDR et LMP rentrent au LM.  
+
 On ne déploie donc pas l'expérience SEP.
 
 
