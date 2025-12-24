@@ -340,23 +340,44 @@ Si on veut rejouer la mission au plus près, il faut essayer de tenir le plannin
 - 121:20:00 GET Repressurisation fin EVA 1.
 
 ## EVA 2
-L'EVA 2 s'est historiquement déroulé de 137:55:06 GET à 145:32:02 GET. 
-- 139:10:00 GET Dépressurisation, début d'EVA 2.
-- 139:26:00 GET Sortie du CDR. 
-- 139:29:00 GET Sortie du LMP. 
-- 140:02:00 GET Départ LRV en direction de la Station 2.
-- 141:08:00 GET Arrivée à la Station 2.
-- 141:59:00 GET Départ LRV en direction de la Station 3.
-- 142:28:00 GET Arrivée à la Station 3.
-- 143:13:00 GET Départ LRV en direction de la Station 4.
-- 143:32:00 GET Arrivée à la Station 4.
-- 144:13:00 GET Départ LRV en direction de la Station 5.
-- 144:46:00 GET Arrivée à la Station 5.
-- 145:16:00 GET Départ LRV en direction du LM.
-- 145:26:00 GET Arrivée à proximité du LM. 
-- 145:57:00 GET LMP rentre dans le LM.  
-- 146:06:00 GET CDR rentre dans le LM.  
-- 146:10:00 GET Repressurisation fin EVA 2.
+L'EVA 2 s'est historiquement déroulé de 137:55:06 GET à 145:32:02 GET.  
+La planning prévisionnel était:  
+- 137:55:00 GET Dépressurisation, début d'EVA 2.  
+- 138:11:00 GET Sortie du CDR.  
+- 138:14:00 GET Sortie du LMP.  
+- 138:35:00 GET LMP marche jusqu'au SEP pour l'activer.  
+- 138:47:00 GET Départ LRV en direction de la Station 2.  
+- 139:53:00 GET Arrivée à la Station 2.  
+- 141:44:00 GET Départ LRV en direction de la Station 3.  
+- 141:13:00 GET Arrivée à la Station 3.  
+- 141:58:00 GET Départ LRV en direction de la Station 4.  
+- 142:17:00 GET Arrivée à la Station 4.  
+- 142:58:00 GET Départ LRV en direction de la Station 5.  
+- 143:31:00 GET Arrivée à la Station 5.  
+- 143:01:00 GET Départ LRV en direction du LM.  
+- 143:11:00 GET Arrivée à proximité du LM.  
+- 144:42:00 GET LMP rentre dans le LM.  
+- 144:51:00 GET CDR rentre dans le LM.  
+- 144:55:00 GET Repressurisation fin EVA 2.  
+
+## EVA 3
+L'EVA 2 s'est historiquement déroulé de 160:52:48 GET à 168:07:56 GET.  
+- 162:40:00 GET Dépressurisation, début d'EVA 2.  
+- 162:55:00 GET Sortie du CDR.  
+- 162:59:00 GET Sortie du LMP.  
+- 163:15:00 GET LMP marche jusqu'au SEP pour l'activer.
+- 163:25:00 GET CDR en LRV jusqu'au SEP pour embarquer LMP, départ vers Station 6.
+- 163:52:00 GET Arrivée à la Station 6.  
+- 164:39:00 GET Départ LRV en direction de la Station 7.  
+- 164:50:00 GET Arrivée à la Station 7.  
+- 165:37:00 GET Départ LRV en direction de la Station 8.  
+- 165:50:00 GET Arrivée à la Station 8.  
+- 166:37:00 GET Départ LRV en direction de la Station 9.  
+- 166:53:00 GET Arrivée à la Station 9.  
+- 167:23:00 GET Départ LRV en direction de la Station 10.  
+- 167:47:00 GET Arrivée à la Station 10.  
+- 168:23:00 GET Départ LRV en direction du LM.  
+- 168:59:00 GET LMP marche jusqu'au SEP pour récupérer la sonde à neutrons.
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
