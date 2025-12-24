@@ -341,7 +341,22 @@ Si on veut rejouer la mission au plus près, il faut essayer de tenir le plannin
 
 ## EVA 2
 L'EVA 2 s'est historiquement déroulé de 137:55:06 GET à 145:32:02 GET. 
-
+- 139:10:00 GET Dépressurisation, début d'EVA 2.
+- 139:26:00 GET Sortie du CDR. 
+- 139:29:00 GET Sortie du LMP. 
+- 140:02:00 GET Départ LRV en direction de la Station 2.
+- 141:08:00 GET Arrivée à la Station 2.
+- 141:59:00 GET Départ LRV en direction de la Station 3.
+- 142:28:00 GET Arrivée à la Station 3.
+- 143:13:00 GET Départ LRV en direction de la Station 4.
+- 143:32:00 GET Arrivée à la Station 4.
+- 144:13:00 GET Départ LRV en direction de la Station 5.
+- 144:46:00 GET Arrivée à la Station 5.
+- 145:16:00 GET Départ LRV en direction du LM.
+- 145:26:00 GET Arrivée à proximité du LM. 
+- 145:57:00 GET LMP rentre dans le LM.  
+- 146:06:00 GET CDR rentre dans le LM.  
+- 146:10:00 GET Repressurisation fin EVA 2.
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
