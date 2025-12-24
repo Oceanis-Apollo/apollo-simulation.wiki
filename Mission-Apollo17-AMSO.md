@@ -383,6 +383,9 @@ L'EVA 2 s'est historiquement déroulé de 160:52:48 GET à 168:07:56 GET.
 - 168:48:00 GET CDR rentre dans le LM.  
 - 168:50:00 GET Repressurisation fin EVA 2.  
 
+## CSM Plane Change
+A 179:53:54 GET, historiquement, le CSM avait ajusté son plan d'orbite pour passer au dessus de la base de Taurus Littrow. Une heure avant cet horaire, on passe dans le CSM et on procède à la manoeuvre d'alignement. 
+
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
