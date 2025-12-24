@@ -384,7 +384,43 @@ L'EVA 2 s'est historiquement déroulé de 160:52:48 GET à 168:07:56 GET.
 - 168:50:00 GET Repressurisation fin EVA 2.  
 
 ## CSM Plane Change
-A 179:53:54 GET, historiquement, le CSM avait ajusté son plan d'orbite pour passer au dessus de la base de Taurus Littrow. Une heure avant cet horaire, on passe dans le CSM et on procède à la manoeuvre d'alignement. 
+A 179:53:54 GET, historiquement, le CSM avait ajusté son plan d'orbite pour passer au dessus de la base de Taurus Littrow. Une heure avant cet horaire, on passe dans le CSM et on procède à la manoeuvre d'alignement.  
+K Check orbit>base alignment  
+
+## Décollage LM  
+Effectué historiquement à 185:21:37 GET.  
+Trois heures avant l'horaire historique de décollage (environ 182:00:00 GET) On passe dans le LM  
+J  
+K  
+time to ASCENT  
+Check ASCENT conditions  
+Engage ASCENT countdown  
+P ?> RUN  
+Pendant la montée TRL+L sur les deux vaisseaux pour allumer les lumières de position.  
+P34> RUN  
+
+Pour le retour des astronautes dans le CSM, se placer dans le LM: J désactive le LM.
+
+## Ejection du LM  
+L'éjection du LM Apollo 17 a eu lieu à 191:18:31 GET.  
+J 2 fois (question: Definitive UNDOCK?)  
+Quelques instants plus tard le LM allume son moteur principal et freine pour aller s'écraser sur la Lune.  
+
+
+## Trans Earth Injection (TEI)
+Le trajet retour, est produit pas une trajectoire produite pas une poussée dite Trans Earth Injection (TEI). La procédure est simlaire à la TLI de l'aller. Mais cette fois çi, quitter la faible gravité de la Lune, et retrouver celle plus importante de la Terre, nécessite moins d'énergie.  
+La TEI a eu lieu historiquement à 234:02:09 GET  
+Pour effectuer le calcul de poussée, on utilise LTMFD.  
+- Programme: TEI  
+- Mod: Reentry
+- Fst: TEI  
+- TIg: Manual  
+- Frm: Ecliptic  
+- ReA: 6° (angle de rentrée dans l'atmosphère)  
+- TIg: 234:02:09
+- ReT: 301:38:38
+!!! On a un pb LTMFD ne sait pas gérer des GET au delà de 300h!
+
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
