@@ -362,22 +362,26 @@ La planning prévisionnel était:
 
 ## EVA 3
 L'EVA 2 s'est historiquement déroulé de 160:52:48 GET à 168:07:56 GET.  
-- 162:40:00 GET Dépressurisation, début d'EVA 2.  
-- 162:55:00 GET Sortie du CDR.  
-- 162:59:00 GET Sortie du LMP.  
-- 163:15:00 GET LMP marche jusqu'au SEP pour l'activer.
-- 163:25:00 GET CDR en LRV jusqu'au SEP pour embarquer LMP, départ vers Station 6.
-- 163:52:00 GET Arrivée à la Station 6.  
-- 164:39:00 GET Départ LRV en direction de la Station 7.  
-- 164:50:00 GET Arrivée à la Station 7.  
-- 165:37:00 GET Départ LRV en direction de la Station 8.  
-- 165:50:00 GET Arrivée à la Station 8.  
-- 166:37:00 GET Départ LRV en direction de la Station 9.  
-- 166:53:00 GET Arrivée à la Station 9.  
-- 167:23:00 GET Départ LRV en direction de la Station 10.  
-- 167:47:00 GET Arrivée à la Station 10.  
-- 168:23:00 GET Départ LRV en direction du LM.  
-- 168:59:00 GET LMP marche jusqu'au SEP pour récupérer la sonde à neutrons.
+- 160:50:00 GET Dépressurisation, début d'EVA 2.  
+- 161:05:00 GET Sortie du CDR.  
+- 161:09:00 GET Sortie du LMP.  
+- 161:25:00 GET LMP marche jusqu'au SEP pour l'activer.
+- 161:35:00 GET CDR en LRV jusqu'au SEP pour embarquer LMP, départ vers Station 6.
+- 162:02:00 GET Arrivée à la Station 6.  
+- 163:49:00 GET Départ LRV en direction de la Station 7.  
+- 164:00:00 GET Arrivée à la Station 7.  
+- 164:47:00 GET Départ LRV en direction de la Station 8.  
+- 165:00:00 GET Arrivée à la Station 8.  
+- 165:47:00 GET Départ LRV en direction de la Station 9.  
+- 166:03:00 GET Arrivée à la Station 9.  
+- 166:33:00 GET Départ LRV en direction de la Station 10.  
+- 166:57:00 GET Arrivée à la Station 10.  
+- 167:33:00 GET Départ LRV en direction du LM.  
+- 168:09:00 GET LMP marche jusqu'au SEP pour récupérer la sonde à neutrons.
+- 168:31:00 GET CDR gare le LRV à distance du LM.  
+- 168:42:00 GET LMP rentre dans le LM.  
+- 168:48:00 GET CDR rentre dans le LM.  
+- 168:50:00 GET Repressurisation fin EVA 2.  
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
