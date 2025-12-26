@@ -410,6 +410,8 @@ Quelques instants plus tard le LM allume son moteur principal et freine pour all
 ## Trans Earth Injection (TEI)
 Le trajet retour, est produit pas une trajectoire produite pas une poussée dite Trans Earth Injection (TEI). La procédure est simlaire à la TLI de l'aller. Mais cette fois çi, quitter la faible gravité de la Lune, et retrouver celle plus importante de la Terre, nécessite moins d'énergie.  
 La TEI a eu lieu historiquement à 234:02:09 GET  
+
+### Méthode LTMFD
 Pour effectuer le calcul de poussée, on utilise LTMFD.  
 - Programme: TEI  
 - Mod: Reentry
@@ -421,6 +423,33 @@ Pour effectuer le calcul de poussée, on utilise LTMFD.
 - ReT: 301:38:38
 !!! On a un pb LTMFD ne sait pas gérer des GET au delà de 300h!
 
+### Méthode IMFD
+IMFD
+
+Gauche:
+Base approach
+Ref: Earth
+Src: Moon
+Approach for: Re-Entry (old)
+TEj=GET 234:02:09
+Target:
+Lon: 156.765 = 156°12'36"W
+Lat: -0.720 = 0°43'12"S
+Alt: 120k
+Ant: 21°
+target time: le plus proche possible de GET 301:38:38 (entry interface historique)
+Faire varier GET Eject pour que EqI soit supérieur à Lat
+
+Droite:
+PG shared 0
+Orbit Eject:  
+Mode: Higher Orbit -> Base Approach
+REF moon
+PRJ self
+TEj changer pour éviter de percuter la Lune.
+A 20-30mn du départ revérifier les paramètres
+Vérifier le BT
+AB
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
