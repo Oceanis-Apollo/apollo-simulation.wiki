@@ -448,8 +448,8 @@ Droite:
 - PRJ self  
 - TEj changer pour éviter de percuter la Lune.  
 - A 20-30mn du départ revérifier les paramètres  
-- Vérifier le BT  
-- AB  
+- Vérifier le BT (à gauche)  
+- AB (à gauche)  
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
