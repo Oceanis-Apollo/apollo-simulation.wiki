@@ -424,32 +424,32 @@ Pour effectuer le calcul de poussée, on utilise LTMFD.
 !!! On a un pb LTMFD ne sait pas gérer des GET au delà de 300h!
 
 ### Méthode IMFD
-IMFD
+IMFD  
 
-Gauche:
-Base approach
-Ref: Earth
-Src: Moon
-Approach for: Re-Entry (old)
-TEj=GET 234:02:09
-Target:
-Lon: 156.765 = 156°12'36"W
-Lat: -0.720 = 0°43'12"S
-Alt: 120k
-Ant: 21°
-target time: le plus proche possible de GET 301:38:38 (entry interface historique)
-Faire varier GET Eject pour que EqI soit supérieur à Lat
+Gauche:  
+- Mode: Base approach  
+- Ref: Earth  
+- Src: Moon  
+- Approach for: Re-Entry (old)  
+- TEj=GET 234:02:09  
+- Target:  
+- Lon: 156.765 = 156°12'36"W  
+- Lat: -0.720 = 0°43'12"S  
+- Alt: 120k  
+- Ant: 21°  
+- target time: le plus proche possible de GET 301:38:38 (entry interface historique)  
+- Faire varier GET Eject pour que EqI soit supérieur à Lat  
 
-Droite:
-PG shared 0
-Orbit Eject:  
-Mode: Higher Orbit -> Base Approach
-REF moon
-PRJ self
-TEj changer pour éviter de percuter la Lune.
-A 20-30mn du départ revérifier les paramètres
-Vérifier le BT
-AB
+Droite:  
+- PG shared 0  
+- Orbit Eject:  
+- Mode: Higher Orbit -> Base Approach  
+- REF moon  
+- PRJ self  
+- TEj changer pour éviter de percuter la Lune.  
+- A 20-30mn du départ revérifier les paramètres  
+- Vérifier le BT  
+- AB  
 
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
