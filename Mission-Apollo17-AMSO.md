@@ -451,6 +451,14 @@ Droite:
 - Vérifier le BT (à gauche)  
 - AB (à gauche)  
 
+## Mid Course Corrections
+Le planning des MCC était le suivant:  
+| MCC | GET |
+| --- | --- |
+| MCC 5 | 253:40:00 |
+| MCC 6 | 282:18:00 |
+| MCC 7 | 301:18:00 |
+
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
