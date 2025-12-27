@@ -54,6 +54,9 @@ EXE dans l'affichage DV lance l'autoburn.
 
 A gauche, il est utile d'ouvrir un autre LTMFD en programme Flight Monitor. Cela permet de visualiser la trajectoire en cours, et ses paramètres.
 
+## Séparation CSM
+A 003:20:59 GET Apollo 8 a séparé le CSM de l'étage SIVb. On procède à cette opération en appuyant sur J.  
+
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
 - [The Apollo 8 Flight Journal - Apollo Flight Journal](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/index.html)  
