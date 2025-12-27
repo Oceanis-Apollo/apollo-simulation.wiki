@@ -32,6 +32,7 @@ Les moments importants de la mission sont:
 
 
 ## Bibliographie
+- [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
 - [The Apollo 8 Flight Journal - Apollo Flight Journal](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/index.html)  
 - [Apollo 8 Press Kit - Apollo Flight Journal](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/pdf/a08-presskit.pdf) - [Archive](https://drive.proton.me/urls/N4CVFA9TPR#wyY5q7eCVU90)
 - [Apollo 8 Mission Operations Report (AS-503) Post Launch Information](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/pdf/a08-postlaunch-rep.pdf) - [Archive](https://drive.proton.me/urls/YAZ26K189W#ksbdToqAMtpd)  
