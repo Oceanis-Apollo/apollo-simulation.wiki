@@ -35,7 +35,8 @@ Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée a
 Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.
 
 La TLI d'Apollo 8 a eu lieu à 002:50:37 GET.  
-Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. On va essayer de s'approcher de ce temps, mais ce qu'il faut savoir c'est que nous disposons de 340s de carburant environ dans la SIVb.
+L'inclinaison de l'orbite par rapport à l'équateur lunaire était de 12.5°, ce qui donne un heading de 270-12.5=257.5°
+Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. On va essayer de s'approcher de ce temps, mais ce qu'il faut savoir c'est que nous disposons de 340s de carburant environ dans la SIVb. Et nous devons impérativement, en dernier lieu vérifier ce point.  
 
 ### Méthode LTMFD
 - Mod: Heading
@@ -44,11 +45,14 @@ Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. 
 - Frm: Ecliptic
 - PeT: 069:06:20 GET = horaire de LOI 1, 069:08:20 GET - 2mn (car on symétrise 4mn de poussée LOI 1 autour du perigée)
 - PeA: 111k
+- Heading: 257.5°
 - TIg: 002:50:37 GET
 
 EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (10 à 15mn avant c'est très bien).
 DV permet de visualiser les paramètres de correction de trajectoire.
 EXE dans l'affichage DV lance l'autoburn.
+
+A gauche, il est utile d'ouvrir un autre LTMFD en programme Flight Monitor. Cela permet de visualiser la trajectoire en cours, et ses paramètres.
 
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
