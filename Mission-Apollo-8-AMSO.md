@@ -28,8 +28,27 @@ Les moments importants de la mission sont:
 
 ## Décollage
 - 5mn avant le décollage (1968-12-21 12:46:00 UTC): J
-- 10s avant le décollage (1968-12-21 12:50:50 UTC): K Le décollage est effectué automatiquement piloté par l'Instrument Unit de la Saturn V. On devrait être en orbite à une altitude voisine de 173km d'après le plan de vol. 170km en conditions historiques. En réalité le simulateur nous place à 166.7km (altitude pour toutes les missions à partir d'Apollo 15, 187.7km pour les précédentes).
+- 10s avant le décollage (1968-12-21 12:50:50 UTC): K Le décollage est effectué automatiquement piloté par l'Instrument Unit de la Saturn V. On devrait être sur une orbite d'environ 181x190km d'après le plan de vol. En fait le simulateur nous place sur une orbite circulaire de 187km.
 
+## Translunar Injection (TLI)
+Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée adéquate qui va conduire Apollo 8 au plus près de la Lune. Usuellement cette opération de calcul était conduite par le [RTCC (Real-Time Computer Complex)](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_msc_rtcc) d'IBM à Huntsville. Le fameux ordinateur embarqué [AGS (Apollo Guidance Computer)](https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer), était nourri de paramètres calculés par le RTCC et transmis par Mission Control aux astronautes. Donc en permanence l'AGS était informé de corrections nécessaires à effectuer, et appliquait les commandes adéquates au vaisseau en fonction de ces paramètres.
+Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.
+
+La TLI d'Apollo 8 a eu lieu à 002:50:37 GET.  
+Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. On va essayer de s'approcher de ce temps, mais ce qu'il faut savoir c'est que nous disposons de 340s de carburant environ dans la SIVb.
+
+### Méthode LTMFD
+- Mod: Heading
+- FSt: TLI
+- TIg: Manual
+- Frm: Ecliptic
+- PeT: 069:06:20 GET = horaire de LOI 1, 069:08:20 GET - 2mn (car on symétrise 4mn de poussée LOI 1 autour du perigée)
+- PeA: 111k
+- TIg: 002:50:37 GET
+
+EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (10 à 15mn avant c'est très bien).
+DV permet de visualiser les paramètres de correction de trajectoire.
+EXE dans l'affichage DV lance l'autoburn.
 
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
