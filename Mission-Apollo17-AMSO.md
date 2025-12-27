@@ -430,6 +430,19 @@ Le planning des MCC était le suivant:
 | MCC 6 | 282:18:00 |
 | MCC 7 | 301:18:00 |
 
+Pour les MCC on garde ReT, Hed, ReA, on fixe TIg à l'horaire de la MCC, FSt: TECC.
+
+## Séparation du CM et du SM
+Le module de service (SM), devenu inutile est séparé du module de commande (CM), historiquement à 301:23:49 GET, soit environ 5mn après la dernière correction.  
+Avant la manoeuvre on profite du carburant restant dans le SM. On se place en retrograde: $.  
+Pour séparer on appuie sur J.  
+Le module de service se place automatiquement sur une trajectoire de dégagement.  
+
+## Rentrée atmosphérique
+Elle doit survenir aux alentours de 301:38:38 GET puisque c'est ce qu'on a réglé comme trajectoire.  
+On se place bien en retrograde avant l'entrée dans l'atmosphère (vers 200km d'altitude). Et on laisse tomber.  
+Les MFD interessants sont Surface, Orbit, et Map. Surface donne en particulier deux paramètres à suivre: altitude et DNP (pression dynamique) qui ne doit pas dépasser 250kPa, sinon le module de commande est détruit.  
+
 ## Bibliographie
 - [Apollo 17 - Space Facts](https://www.spacefacts.de/mission/english/apollo-17.htm)  
 - [Mission Documents - Apollo 17 Flight Journal](https://apollojournals.org/afj/ap17fj/a17-documents.html)  
