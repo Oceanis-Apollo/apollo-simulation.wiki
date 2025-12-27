@@ -65,6 +65,14 @@ Pour effectuer la navigation Terre Lune avec AMSO il faut disposer de deux modul
 
 Ne pas oublier d'activer ces modules dans le *Launchpad*.
 
+## Customisations
+Dans le projet *apollo-simulation* on trouve un certain nombre de fichiers de customisation, qui corrigent certaines approximations, ou optimisent l'emploi d'AMSO. Ces fichiers sont:
+- `Config\AMSO\Moon.cfg`  
+- `Config\Moon\Base\AMSO\Taurus_Littrow.cfg`  
+- `Config\IMFD5.cfg`  
+- `XRSound\XRSound.cfg`  
+Chaque fichier doit être recopié sur un chemin identique relativement à `%_ORBITER_2016%`. Avant cela, on suggère de faire un backup des fichiers originaux en leur ajoutant l'extension `.org`.
+
 ## Nettoyage
 On peut effacer le répertoire `%_ORBITER_2016%\_ADDONS`.
 
