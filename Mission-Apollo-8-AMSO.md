@@ -129,11 +129,20 @@ Les coordonnées d'atterrissage du CM d'Apollo 8 ont été: 08°07.5’N, 165°0
 Il est important de savoir que 1k de carburant correspond à peu près à 31s de poussée. On peut donc calculer le BT maximal, en gardant un peu de marge.  
 Tant que le BT reste inférieur à notre capacité, on peut tenter de coller aux horaires les plus proches possibles de l'historique. En revanche, il ne faut pas espérer atterrir aux même coordonnées qu'historiquement.    
 
+## Mid Course Correction (MCC)
+Au retour d'Apollo 8, une seule Mid Course Correction est prévue (MCC3) à 103:59:54 GET.
 
-86.16.10 101.8
-
-10.4k
-328s
+## Méthode LTMFD
+On conserve l'ensemble du paramétrage TEI. Sauf que FSt devient TECC, et TIg devient 103:59:54.
+- Programme: TEI
+- Mod: Reentry
+- FSt: TECC
+- TIg: Manual
+- Frm: Earth Equ
+- ReT: 146:46:13
+- Hed: idem
+- ReA: 6.5°
+- TIg: 103:59:54
 
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
