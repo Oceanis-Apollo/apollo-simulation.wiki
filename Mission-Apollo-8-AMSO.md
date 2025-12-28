@@ -63,6 +63,25 @@ A 003:20:59 GET Apollo 8 a séparé le CSM de l'étage SIVb. On procède à cett
 Historiquement les deux manoeuvres automatiques d'évasion de l'étage SIVb ont eu lieu à 003:40:01 GET et 004:45:01 GET. Donc, sur ce point, la simulation ne respecte pas les horaires historiques. On peut ajouter que le carburant restant dans la SIVb a été éjecté à 005:07:56. Cet étage est toujours dans l'espace actuellement (cf. [Saturn S-IVB-503N - Heavens Above](https://www.heavens-above.com/SatInfo.aspx?satid=3627&lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT)).
 
 ## Midcourse Correction (MCC)
+ATTENTION: Vérifier que les moteurs RCS sont bien en mode rotation.
+
+Le planning des MCC pour Apollo 8, dans le plan de vol, était le suivant:
+
+| MCC | GET |
+| -- | -- |
+| MCC 1 | 011:00:00 |
+| MCC 2 | 061:08:51 |
+
+### Méthode LTMFD
+Pour effectuer la manoeuvre on conserve l'ensemble des paramètres de TLI. Mais on change en revanche FSt qui devient TLCC (Trans Lunar Course Correction), et TIg qu'on règle sur l'horaire de la correction.
+- Mod: Heading
+- FSt: TLCC
+- TIg: Manual
+- Frm: Ecliptic
+- PeT: 069:06:20 GET
+- PeA: 111k
+- Heading: 257.5°
+- TIg: horaire de MCC
 
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
