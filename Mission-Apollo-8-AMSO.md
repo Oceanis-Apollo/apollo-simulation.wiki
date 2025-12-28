@@ -127,7 +127,7 @@ A environ 2h00 du départ on paramètre la TEI (vers 087:00:00 GET), on prépare
 
 Les coordonnées d'atterrissage du CM d'Apollo 8 ont été: 08°07.5’N, 165°01.2’W = 08,125°N, 165.02°W. A partir des paramètres initiaux ci dessus, on modifie légèrement TIg et Hed pour trouver la solution la moins couteuse en énergie (dVt ou BT minimal).  
 Il est important de savoir que 1k de carburant correspond à peu près à 31s de poussée. On peut donc calculer le BT maximal, en gardant un peu de marge.  
-Tant que le BT reste inférieur à notre capacité, on peut tenter de coller aux horaires les plus proches possibles de l'historique. En revanche, il ne faut pas espérer atterrir aux même coordonnées qu'historiquement.    
+Tant que le BT reste inférieur à notre capacité, on peut tenter de coller aux horaires les plus proches possibles de l'historique. En revanche, il ne faut pas espérer atterrir aux même coordonnées qu'historiquement, cependant il ne faut pas atterrir trop à l'Ouest où il fera nuit.  
 
 ## Mid Course Correction (MCC)
 Au retour d'Apollo 8, une seule Mid Course Correction est prévue (MCC3) à 103:59:54 GET.
