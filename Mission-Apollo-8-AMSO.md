@@ -62,6 +62,10 @@ A 003:20:59 GET Apollo 8 a séparé le CSM de l'étage SIVb. On procède à cett
 
 Historiquement les deux manoeuvres automatiques d'évasion de l'étage SIVb ont eu lieu à 003:40:01 GET et 004:45:01 GET. Donc, sur ce point, la simulation ne respecte pas les horaires historiques. On peut ajouter que le carburant restant dans la SIVb a été éjecté à 005:07:56. Cet étage est toujours dans l'espace actuellement (cf. [Saturn S-IVB-503N - Heavens Above](https://www.heavens-above.com/SatInfo.aspx?satid=3627&lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT)).
 
+## Barbecue Roll
+Les différences de températures produites à la surface du CSM, selon qu'il est éclairé ou à l'ombre sont considérables. Et ces différences peuvent avoir des conséquences catastrophiques sur la structure, qui se dilate lorsqu'elle est chauffée, et se rétracte lorsqu'elle est froide. Pour compenser ce problème, on fait pivoter doucement le CSM sur son axe de roulis, de sorte qu'il ne présente pas toujours la même face à la lumière du Soleil. Pour cela on applique une courte poussée de roulis (RCS en mode rotation / , puis touche 6 ou 4). Cette rotation qui réchauffe tous les côtés du CSM comme un roti sur une broche a donc été surnommé "barbecue roll".  
+[What is BBQ-roll? - John Rocco - Youtube](https://youtu.be/p1-tONlHrLk?si=F5PSUOoM74cdlCDA)  
+
 ## Midcourse Correction (MCC)
 ATTENTION: Vérifier que les moteurs RCS sont bien en mode rotation.
 
