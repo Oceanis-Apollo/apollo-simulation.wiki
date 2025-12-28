@@ -87,7 +87,7 @@ Pour effectuer la manoeuvre on conserve l'ensemble des paramètres de TLI. Mais 
 - Heading: 257.7°
 - TIg: horaire de MCC
 
-## Lunar Orbit Insertion (LOI 1)
+## Lunar Orbit Insertion 1 (LOI 1)
 La LOI 1 d'Apollo 8 a eu lieu à 069:08:20 GET. 
 
 ### Méthode LTMFD
@@ -96,6 +96,17 @@ LTMFD ne permet pas de régler directement le moment de la poussée. On attend d
 - Att: Star Fixed (correspond à la méthode d'orientation utilisée par Apollo)
 - Frm: Moon Equ
 - APA: 315k
+- PeA: 111k
+- TrA: -20.0° (valeur recommandée pour Apollo)
+
+## Lunar Orbit Insertion 2 (LOI 2)
+La LOI 2 d'Apollo 8 a eu lieu à 073:35:07 GET. C'est à dire environ 4h30mn après la première LOI, soit encore environ 2 orbites après LOI 1. Donc, on attend de repasser au périaxis une première fois. Puis, à mi chemin entre périaxis et apoaxis, on peut lancer le calcul de LOI 2. A environ 30mn du TIg on redemande le calcul, puis on passe en auto burn.
+
+### Méthode LTMFD
+- Mod: Advanced
+- Att: Star Fixed (correspond à la méthode d'orientation utilisée par Apollo)
+- Frm: Moon Equ
+- APA: 111k
 - PeA: 111k
 - TrA: -20.0° (valeur recommandée pour Apollo)
 
