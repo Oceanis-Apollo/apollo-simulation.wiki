@@ -87,6 +87,18 @@ Pour effectuer la manoeuvre on conserve l'ensemble des paramètres de TLI. Mais 
 - Heading: 257.7°
 - TIg: horaire de MCC
 
+## Lunar Orbit Insertion (LOI 1)
+La LOI 1 d'Apollo 8 a eu lieu à 069:08:20 GET. 
+
+### Méthode LTMFD
+LTMFD ne permet pas de régler directement le moment de la poussée. On attend d'être à environ 2h00 du burn pour régler les paramètres.
+- Mod: Advanced
+- Att: Star Fixed (correspond à la méthode d'orientation utilisée par Apollo)
+- Frm: Moon Equ
+- APA: 315k
+- PeA: 111k
+- TrA: -20.0° (valeur recommandée pour Apollo)
+
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
 - [The Apollo 8 Flight Journal - Apollo Flight Journal](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/index.html)  
