@@ -18,8 +18,8 @@ Les moments importants de la mission sont:
 | 003:20:59 | S-IVB/Command Module separation |  |
 | 011:00:00 | Midcourse correction 1 | 2,4s |
 | 060:59:56 | Midcourse correction 2 | 11,8s |
-| 069:08:20 | Lunar orbit insertion 1 | 111x315km 246,9s |
-| 073:35:07 | Lunar orbit insertion 2 | 111x111km 9,6s |
+| 069:08:20 | Lunar orbit insertion 1 | 111x315km, 12.29°, 246,9s |
+| 073:35:07 | Lunar orbit insertion 2 | 111x111km, 12,29°, 9,6s |
 | 089:19:17 | Transearth injection ignition | 203,7s |
 | 103:59:54 | Midcourse correction 3 | 13,7s |
 | 146:28:48 | CM/SM separation |  |
@@ -35,7 +35,7 @@ Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée a
 Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.
 
 La TLI d'Apollo 8 a eu lieu à 002:50:37 GET.  
-L'inclinaison de l'orbite par rapport à l'équateur lunaire était de 12.5°, ce qui donne un heading de 270-12.5=257.5°
+L'inclinaison de l'orbite par rapport à l'équateur lunaire était de 12.29°, ce qui donne un heading de 270-12.29=257.71°
 Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. On va essayer de s'approcher de ce temps, mais ce qu'il faut savoir c'est que nous disposons de 340s de carburant environ dans la SIVb. Et nous devons impérativement, en dernier lieu vérifier ce point.  
 
 ### Méthode LTMFD
@@ -45,7 +45,7 @@ Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. 
 - Frm: Ecliptic
 - PeT: 069:06:20 GET = horaire de LOI 1, 069:08:20 GET - 2mn (car on symétrise 4mn de poussée LOI 1 autour du perigée)
 - PeA: 111k
-- Heading: 257.5°
+- Heading: 257.7°
 - TIg: 002:50:37 GET
 
 EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (10 à 15mn avant c'est très bien).
@@ -80,7 +80,7 @@ Pour effectuer la manoeuvre on conserve l'ensemble des paramètres de TLI. Mais 
 - Frm: Ecliptic
 - PeT: 069:06:20 GET
 - PeA: 111k
-- Heading: 257.5°
+- Heading: 257.7°
 - TIg: horaire de MCC
 
 ## Bibliographie
