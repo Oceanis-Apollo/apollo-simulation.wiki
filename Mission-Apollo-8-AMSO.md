@@ -60,6 +60,10 @@ A 003:20:59 GET Apollo 8 a séparé le CSM de l'étage SIVb. On procède à cett
 8mn après la séparation l'étage SIVb pivote automatiquement pour prendre une trajectoire d'évitement du CSM.  
 1mn plus tard, soit 9mn après la séparation, l'étage SIVb allume ses moteurs et gagne une orbite qui échappe à l'attraction terrestre. L'étage va orbiter indéfiniment autour du Soleil.
 
+Historiquement les deux manoeuvres automatiques d'évasion de l'étage SIVb ont eu lieu à 003:40:01 GET et 004:45:01 GET. Donc, sur ce point, la simulation ne respecte pas les horaires historiques. On peut ajouter que le carburant restant dans la SIVb a été éjecté à 005:07:56. Cet étage est toujours dans l'espace actuellement (cf. [Saturn S-IVB-503N - Heavens Above](https://www.heavens-above.com/SatInfo.aspx?satid=3627&lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT)).
+
+## Midcourse Correction (MCC)
+
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
 - [The Apollo 8 Flight Journal - Apollo Flight Journal](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/index.html)  
