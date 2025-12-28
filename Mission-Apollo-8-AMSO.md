@@ -144,6 +144,12 @@ On conserve l'ensemble du paramétrage TEI. Sauf que FSt devient TECC, et TIg de
 - ReA: 6.5°
 - TIg: 103:59:54
 
+## Séparation du CM et du SM  
+Le module de service (SM), devenu inutile est séparé du module de commande (CM), historiquement à 146:28:48 GET, pour Apollo 8.  
+Avant la manoeuvre on profite du carburant restant dans le SM. On se place en retrograde: $.  
+Pour séparer on appuie sur J.  
+Le module de service se place automatiquement sur une trajectoire de dégagement. Il va tomber dans l'atmosphère et se désintégrer.  
+
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
 - [The Apollo 8 Flight Journal - Apollo Flight Journal](https://www.nasa.gov/wp-content/uploads/static/history/afj/ap08fj/index.html)  
