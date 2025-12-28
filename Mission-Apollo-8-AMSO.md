@@ -23,7 +23,7 @@ Les moments importants de la mission sont:
 | 089:19:17 | Transearth injection ignition | 203,7s |
 | 103:59:54 | Midcourse correction 3 | 13,7s |
 | 146:28:48 | CM/SM separation |  |
-| 146:46:13 | Entry interface | 122km |
+| 146:46:13 | Entry interface | 122km, -6.5° |
 | 147:00:42 | Landing | 08°07.5’N, 165°01.2’W |
 
 ## Décollage
@@ -104,11 +104,29 @@ La LOI 2 d'Apollo 8 a eu lieu à 073:35:07 GET. C'est à dire environ 4h30mn apr
 
 ### Méthode LTMFD
 - Mod: Advanced
-- Att: Star Fixed (correspond à la méthode d'orientation utilisée par Apollo)
+- Att: Star Fixed
 - Frm: Moon Equ
 - APA: 111k
 - PeA: 111k
-- TrA: -20.0° (valeur recommandée pour Apollo)
+- TrA: -20.0°
+
+## Trans Earth Injection (TEI)
+La poussée de retour vers la Terre, Trans Earth Injection (TEI), est analogue à la TLI, mais demande moins d'énergie. Pour Apollo 8, elle a eu lieu à 089:19:17 GET, soit après environ 10 orbites autour de la Lune (2 avant LOI 2, 8 après). Les 8 orbites après LOI 2, représentent un peu moins de 16h00. Donc le départ a bien lieu peu après 089:00:00 GET.  
+A environ 2h00 du départ on paramètre la TEI (vers 087:00:00 GET), on prépare les paramètres de TEI.
+
+### Méthode LTMFD
+- Programme: TEI
+- Mod: Reentry
+- Fst: TEI
+- TIg: Manual
+- Frm: Earth Equ
+- ReT: 146:46:13
+- Hed: 45°
+- ReA: 6.5° (angle de rentrée dans l'atmosphère)
+- TIg: 089:19:17
+
+Les coordonnées d'atterrissage du CM d'Apollo 8 ont été: 08°07.5’N, 165°01.2’W = 08,125°N, 165.02°W. A partir des paramètres initiaux ci dessus, on modifie légèrement TIg et Hed pour trouver la solution la moins couteuse en énergie (dVt ou BT minimal).  
+Tant que le BT reste inférieur à 180s, on peut tenter de coller aux horaires les plus proches possibles de l'historique.  
 
 ## Bibliographie
 - [Apollo 8 - Wikipedia](https://fr.wikipedia.org/wiki/Apollo_8)  
