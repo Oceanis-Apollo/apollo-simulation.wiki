@@ -109,14 +109,15 @@ LTMFD ne permet pas de régler directement le moment de la poussée. On attend d
 - PeA: 111k
 - TrA: -20.0° (valeur recommandée pour Apollo)
 
-C'est la première fois qu'on fait une consommation importante du carburant CSM. Mais on ne peut pas contrôler vraiment cette consommation. EN revanche, on peut déterminer la quantité de carburant qu'il nous faut conserver pour terminer la mission, en se basant sur les burn time historiques.  
+C'est la première fois qu'on fait une consommation importante du carburant CSM. Mais on ne peut pas contrôler vraiment cette consommation. En revanche, on peut déterminer la quantité de carburant qu'il nous faut conserver pour terminer la mission, en se basant sur les burn time historiques.  
 Il faut effectuer:  
 - LOI 2 10s.  
 - TEI 203s.  
 - MCC 3 14s.  
 - TOTAL: 227s, soit 227/31.3 = 7.25k  
 
-Si la quantité de carburant restant après cette phase est proche ou inférieure à cette valeur c'est NO GO pour le reste de la mission.
+On regarde le BT calculé par LTMFD. Si la quantité de carburant restant avant la LOI est inférieure à 7.25k + BT / 31.3k, c'est NO GO pour la LOI 1.
+Si la quantité de carburant restant après cette phase est proche ou inférieure à 7.25k c'est NO GO pour le reste de la mission.
 
 ## Lunar Orbit Insertion 2 (LOI 2)
 La LOI 2 d'Apollo 8 a eu lieu à 073:35:07 GET. C'est à dire environ 4h30mn après la première LOI, soit encore environ 2 orbites après LOI 1. Donc, on attend de repasser au périaxis une première fois. Puis, à mi chemin entre périaxis et apoaxis, on peut lancer le calcul de LOI 2. A environ 30mn du TIg on redemande le calcul, puis on passe en auto burn.
@@ -128,6 +129,15 @@ La LOI 2 d'Apollo 8 a eu lieu à 073:35:07 GET. C'est à dire environ 4h30mn apr
 - APA: 111k
 - PeA: 111k
 - TrA: -20.0°
+
+Le bilan énergétique est le suivant. Apreès la LOI 2, il reste à accomplir les manoeuvres:  
+- TEI 203s.  
+- MCC 3 14s.  
+- TOTAL: 217s, soit 217/31.3 = 6.93k
+  
+On regarde le BT calculé par LTMFD. Si la quantité de carburant restant avant la LOI est inférieure à 6.93k + BT / 31.3k, c'est NO GO pour la LOI 2.
+Si la quantité de carburant restant après cette phase est proche ou inférieure à 6.93k c'est NO GO pour le reste de la mission.
+
 
 ## Trans Earth Injection (TEI)
 La poussée de retour vers la Terre, Trans Earth Injection (TEI), est analogue à la TLI, mais demande moins d'énergie. Pour Apollo 8, elle a eu lieu à 089:19:17 GET, soit après environ 10 orbites autour de la Lune (2 avant LOI 2, 8 après). Les 8 orbites après LOI 2, représentent un peu moins de 16h00. Donc le départ a bien lieu peu après 089:00:00 GET.  
