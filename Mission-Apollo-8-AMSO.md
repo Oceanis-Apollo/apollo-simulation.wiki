@@ -92,7 +92,7 @@ Pour effectuer la manoeuvre on conserve l'ensemble des paramètres de TLI. Mais 
 - FSt: TLCC
 - TIg: Manual
 - Frm: Ecliptic
-- PeT: 069:06:20 GET
+- PeT: 069:10:20 GET
 - PeA: 111k
 - Heading: Lors de la MCC1 on reste sur 270°, lors de la MCC 2 on peut opter soit pour 270+12.3=282.3°, soit pour 270-12.3=257.7°.
 - TIg: horaire de MCC
