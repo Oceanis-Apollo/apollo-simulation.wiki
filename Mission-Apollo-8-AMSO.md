@@ -101,7 +101,7 @@ Pour effectuer la manoeuvre on conserve l'ensemble des paramètres de TLI. Mais 
 La LOI 1 d'Apollo 8 a eu lieu à 069:08:20 GET. 
 
 ### Méthode LTMFD
-LTMFD ne permet pas de régler directement le moment de la poussée. On attend d'être à environ 2h00 du burn pour régler les paramètres.
+LTMFD ne permet pas de régler directement le moment de la poussée. On attend d'être à environ 2h00 du burn historique pour régler les paramètres, et obtenir un horaire de la poussée. On relance un calcul 30mn avant, et on active l'auto burn.  
 - Mod: Advanced
 - Att: Star Fixed (correspond à la méthode d'orientation utilisée par Apollo)
 - Frm: Moon Equ
