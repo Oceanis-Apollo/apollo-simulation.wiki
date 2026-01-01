@@ -43,12 +43,14 @@ Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. 
 - FSt: TLI
 - TIg: Manual
 - Frm: Ecliptic
-- PeT: 069:06:20 GET = horaire de LOI 1, 069:08:20 GET - 2mn (car on symétrise 4mn de poussée LOI 1 autour du perigée)
+- PeT: 069:10:20 GET = horaire de LOI 1 (069:08:20 GET) + 2mn (car on symétrise les 4mn de poussée LOI 1 autour du perigée)
 - PeA: 111k
-- Heading: 257.7°
+- Heading: 270.0° A ce stade on ne se soucie pas de l'inclinaison orbitale à l'arrivé.
 - TIg: 002:50:37 GET
 
-EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (10 à 15mn avant c'est très bien).
+EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (30mn avant c'est très bien).
+Si on doit modifier des paramètres pour obtenir une solution, il vaut mieux modifier les paramètres de départ (TIg) que ceux d'arrivée.
+
 DV permet de visualiser les paramètres de correction de trajectoire.
 EXE dans l'affichage DV lance l'autoburn.
 
