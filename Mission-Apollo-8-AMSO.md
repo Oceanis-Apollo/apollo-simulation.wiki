@@ -51,7 +51,8 @@ Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. 
 EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (30mn avant c'est très bien).
 Si on doit modifier des paramètres pour obtenir une solution, il vaut mieux modifier les paramètres de départ (TIg) que ceux d'arrivée.
 
-DV permet de visualiser les paramètres de correction de trajectoire.
+DV permet de visualiser les paramètres de correction de trajectoire, et le Burn Time (BT).
+**NOTA BENE**: Le carburant dont on dispose donne un temps de poussée de 4.7s/k de carburant. Donc, si on dispose de 75.5k, on dispose de 354s de poussée. Il faut que le BT soit en dessous de ce chiffre avec une certaine marge de sécurité.
 EXE dans l'affichage DV lance l'autoburn.
 
 A gauche, il est utile d'ouvrir un autre LTMFD en programme Flight Monitor. Cela permet de visualiser la trajectoire en cours, et ses paramètres.
