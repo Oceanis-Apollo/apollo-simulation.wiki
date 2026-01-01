@@ -109,6 +109,15 @@ LTMFD ne permet pas de régler directement le moment de la poussée. On attend d
 - PeA: 111k
 - TrA: -20.0° (valeur recommandée pour Apollo)
 
+C'est la première fois qu'on fait une consommation importante du carburant CSM. Mais on ne peut pas contrôler vraiment cette consommation. EN revanche, on peut déterminer la quantité de carburant qu'il nous faut conserver pour terminer la mission, en se basant sur les burn time historiques.  
+Il faut effectuer:  
+- LOI 2 10s.  
+- TEI 203s.  
+- MCC 3 14s.  
+- TOTAL: 227s, soit 227/31.3 = 7.25k  
+
+Si la quantité de carburant restant après cette phase est proche ou inférieure à cette valeur c'est NO GO pour le reste de la mission.
+
 ## Lunar Orbit Insertion 2 (LOI 2)
 La LOI 2 d'Apollo 8 a eu lieu à 073:35:07 GET. C'est à dire environ 4h30mn après la première LOI, soit encore environ 2 orbites après LOI 1. Donc, on attend de repasser au périaxis une première fois. Puis, à mi chemin entre périaxis et apoaxis, on peut lancer le calcul de LOI 2. A environ 30mn du TIg on redemande le calcul, puis on passe en auto burn.
 
