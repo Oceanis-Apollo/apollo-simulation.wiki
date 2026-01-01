@@ -94,7 +94,7 @@ Pour effectuer la manoeuvre on conserve l'ensemble des paramètres de TLI. Mais 
 - Frm: Ecliptic
 - PeT: 069:06:20 GET
 - PeA: 111k
-- Heading: 257.7°
+- Heading: Lors de la MCC1 on reste sur 270°, lors de la MCC 2 on peut opter soit pour 270+12.3=282.3°, soit pour 270-12.3=257.7°.
 - TIg: horaire de MCC
 
 ## Lunar Orbit Insertion 1 (LOI 1)
