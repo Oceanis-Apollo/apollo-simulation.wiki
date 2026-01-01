@@ -148,7 +148,7 @@ A environ 2h00 du départ on paramètre la TEI (vers 087:00:00 GET), on prépare
 - Mod: Reentry
 - Fst: TEI
 - TIg: Manual
-- Frm: Earth Equ
+- Frm: Ecliptic
 - ReT: 146:46:13
 - Hed: 45°
 - ReA: 6.5° (angle de rentrée dans l'atmosphère)
@@ -167,7 +167,7 @@ On conserve l'ensemble du paramétrage TEI. Sauf que FSt devient TECC, et TIg de
 - Mod: Reentry
 - FSt: TECC
 - TIg: Manual
-- Frm: Earth Equ
+- Frm: Ecliptic
 - ReT: 146:46:13
 - Hed: idem
 - ReA: 6.5°
