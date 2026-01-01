@@ -116,8 +116,8 @@ Il faut effectuer:
 - MCC 3 14s.  
 - TOTAL: 227s, soit 227/31.3 = 7.25k  
 
-On regarde le BT calculé par LTMFD. Si la quantité de carburant restant avant la LOI est inférieure à 7.25k + BT / 31.3k, c'est NO GO pour la LOI 1.
-Si la quantité de carburant restant après cette phase est proche ou inférieure à 7.25k c'est NO GO pour le reste de la mission.
+On regarde le BT calculé par LTMFD. Si la quantité de carburant restant avant la LOI est inférieure à 7.25k + BT / 31.3k, c'est NO GO pour la LOI 1.  
+Si la quantité de carburant restant après cette phase est proche ou inférieure à 7.25k c'est NO GO pour le reste de la mission.  
 
 ## Lunar Orbit Insertion 2 (LOI 2)
 La LOI 2 d'Apollo 8 a eu lieu à 073:35:07 GET. C'est à dire environ 4h30mn après la première LOI, soit encore environ 2 orbites après LOI 1. Donc, on attend de repasser au périaxis une première fois. Puis, à mi chemin entre périaxis et apoaxis, on peut lancer le calcul de LOI 2. A environ 30mn du TIg on redemande le calcul, puis on passe en auto burn.
@@ -135,8 +135,8 @@ Le bilan énergétique est le suivant. Apreès la LOI 2, il reste à accomplir l
 - MCC 3 14s.  
 - TOTAL: 217s, soit 217/31.3 = 6.93k
   
-On regarde le BT calculé par LTMFD. Si la quantité de carburant restant avant la LOI est inférieure à 6.93k + BT / 31.3k, c'est NO GO pour la LOI 2.
-Si la quantité de carburant restant après cette phase est proche ou inférieure à 6.93k c'est NO GO pour le reste de la mission.
+On regarde le BT calculé par LTMFD. Si la quantité de carburant restant avant la LOI est inférieure à 6.93k + BT / 31.3k, c'est NO GO pour la LOI 2.  
+Si la quantité de carburant restant après cette phase est proche ou inférieure à 6.93k c'est NO GO pour le reste de la mission.  
 
 
 ## Trans Earth Injection (TEI)
