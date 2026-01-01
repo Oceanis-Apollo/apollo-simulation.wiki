@@ -126,8 +126,8 @@ La LOI 2 d'Apollo 8 a eu lieu à 073:35:07 GET. C'est à dire environ 4h30mn apr
 - Mod: Advanced
 - Att: Star Fixed
 - Frm: Moon Equ
-- APA: 111k
-- PeA: 111k
+- APA: En théorie 111k, mais en réalité on ne peut pa descendre en dessous du PeA actuel que l'on doit donc contrôler.
+- PeA: Idem évidemment.
 - TrA: -20.0°
 
 Le bilan énergétique est le suivant. Apreès la LOI 2, il reste à accomplir les manoeuvres:  
