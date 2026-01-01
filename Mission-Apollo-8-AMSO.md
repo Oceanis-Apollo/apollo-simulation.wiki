@@ -26,6 +26,15 @@ Les moments importants de la mission sont:
 | 146:46:13 | Entry interface | 122km, -6.5° |
 | 147:00:42 | Landing | 08°07.5’N, 165°01.2’W |
 
+## Conversions carburant temps
+### Pour le 3eme étage (SIVb)
+Le carburant de la SIVb donne un temps de poussée de 4.7s/k de carburant.  
+A l'arrivée en orbite, il reste usuellement environ 75.4k dans l'étage SIVb, soit une capacité de 337s de poussée.
+  
+## Pour le Module de Service (SM)  
+Le carburant du module de service donne un temps de poussée de 31.3s/k de carburant.  
+Le SM contenant initialement 18.4k de carburant peut pousser pendant un total de 579s.    
+
 ## Décollage
 - 5mn avant le décollage (1968-12-21 12:46:00 UTC): J
 - 10s avant le décollage (1968-12-21 12:50:50 UTC): K Le décollage est effectué automatiquement piloté par l'Instrument Unit de la Saturn V. On devrait être sur une orbite d'environ 181x190km d'après le plan de vol. En fait le simulateur nous place sur une orbite circulaire de 187km.
@@ -35,8 +44,6 @@ Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée a
 Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.
 
 La TLI d'Apollo 8 a eu lieu à 002:50:37 GET.  
-L'inclinaison de l'orbite par rapport à l'équateur lunaire était de 12.29°, ce qui donne un heading de 270-12.29=257.71°
-Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. On va essayer de s'approcher de ce temps, mais ce qu'il faut savoir c'est que nous disposons de 340s de carburant environ dans la SIVb. Et nous devons impérativement, en dernier lieu vérifier ce point.  
 
 ### Méthode LTMFD
 - Mod: Heading
@@ -51,9 +58,9 @@ Pour info, le burn time (BT) historique pour la TLI d'Apollo 8 a été de 318s. 
 EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (30mn avant c'est très bien).
 Si on doit modifier des paramètres pour obtenir une solution, il vaut mieux modifier les paramètres de départ (TIg) que ceux d'arrivée.
 
-DV permet de visualiser les paramètres de correction de trajectoire, et le Burn Time (BT).
-**NOTA BENE**: Le carburant dont on dispose donne un temps de poussée de 4.7s/k de carburant. Donc, si on dispose de 75.5k, on dispose de 354s de poussée. Il faut que le BT soit en dessous de ce chiffre avec une certaine marge de sécurité.
-EXE dans l'affichage DV lance l'autoburn.
+DV permet de visualiser les paramètres de correction de trajectoire, et le Burn Time (BT).  
+**NOTA BENE**: Le carburant dont on dispose donne un temps de poussée de 4.7s/k de carburant. Donc, si on dispose de 75.5k, on dispose de 354s de poussée. Il faut que le BT soit en dessous de ce chiffre avec une certaine marge de sécurité.  
+EXE dans l'affichage DV lance l'autoburn.  
 
 A gauche, il est utile d'ouvrir un autre LTMFD en programme Flight Monitor. Cela permet de visualiser la trajectoire en cours, et ses paramètres.
 
