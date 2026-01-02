@@ -25,12 +25,12 @@ Le moments importants de la mission sont:
 | **004:45:00** | Spacecraft ejection ||
 | **035:30:00** | First midcourse correction ||
 | **081:32:40** | Scientific instrument module door jettison ||
-| **086:14:23** | Lunar orbit insertion | 96x315km |
+| **086:14:23** | Lunar orbit insertion | 94,5x316,7km |
 | **086:59:43** | S-IVB lunar impact ||
-| **090:01:37** | Descent orbit insertion | 26x110km |
+| **090:01:37** | Descent orbit insertion | 27,8x109,3km |
 | **107:47:56** | Lunar module undocking and separation ||
-| **109:17:29** | Circularization maneuver | 100x130km |
-| **109:22:42** | Lunar module descent orbit insertion | 11x110km |
+| **109:17:29** | Circularization maneuver | 114,8x114,8km |
+| **109:22:42** | Lunar module descent orbit insertion | 7,4x111,1km |
 | **110:09:53** | Powered descent initiation ||
 | **110:21:57** | Lurar landing | 20°09'55"N 30°45'57"E |
 | **114:21:49** | Start first extravehicular activity ||
