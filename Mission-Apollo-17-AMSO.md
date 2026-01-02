@@ -13,24 +13,24 @@ En résumé: Il ne faut pas faire confiance à IMFD pour toutes les phases de vo
 
 ## Déroulement de la mission
 Le lancement était programmé pour 1972-12-07 02:53:00 UTC. Une interruption du compte à rebours à 30s du décollage a provoqué une décalage du lancement. Apollo 17 part à 1972-12-07 05:33:00 UTC.
-Les moments importants de la mission sont:
+Les moments importants de la mission sont (NOTA: les orbites et temps de poussée sont ceux du plan de vol):
 
 | GET | Evènement | Notes |  
 | --- | --------- | ----- |  
 | **000:00:00** | Décollage | Launch pad 39-A |   
 | **000:11:53** | Earth orbit insertion | 167x167km | 
-| **003:12:37** | Translunar injection ||
+| **003:12:37** | Translunar injection | 346s |
 | **003:42:29** | S-IVB/command and service module separation ||
 | **003:56:45** | Translunar docking ||
 | **004:45:00** | Spacecraft ejection ||
 | **035:30:00** | First midcourse correction ||
 | **081:32:40** | Scientific instrument module door jettison ||
-| **086:14:23** | Lunar orbit insertion | 95x317km |
+| **086:14:23** | Lunar orbit insertion | 95x317km, 395.4s |
 | **086:59:43** | S-IVB lunar impact ||
-| **090:01:37** | Descent orbit insertion 1 | 28x109km rev.3 |
+| **090:01:37** | Descent orbit insertion 1 | 28x109km, 22.9s, rev.3 |
 | **107:47:56** | Lunar module undocking and separation | rev.12 |
-| **109:17:29** | Circularization maneuver | 113x113km rev.12 |
-| **109:22:42** | Lunar module descent orbit insertion 2 | 13x111km rev.13 |
+| **109:17:29** | Circularization maneuver | 113x113km, 4s, rev.12 |
+| **109:22:42** | Lunar module descent orbit insertion 2 | 13x111km, 26,9s, rev.13 |
 | **110:09:53** | Powered descent initiation | rev.13 |
 | **110:21:57** | Lurar landing | 20°09'55"N 30°45'57"E |
 | **114:21:49** | Start first extravehicular activity ||
@@ -40,8 +40,8 @@ Les moments importants de la mission sont:
 | **160:52:48** | Start third extravehicular activity ||
 | **168:07:56** | End third extravehicular activity ||
 | **178:54:02** | Orbital trim maneuver ||
-| **179:53:54** | Plane change | rev.48 |
-| **185:21:37** | Lunar ascent | rev.51 |
+| **179:53:54** | Plane change | 18.7s, rev.48 |
+| **185:21:37** | Lunar ascent | 142,2s, rev.51 |
 | **185:32:12** | Lunar module vernier adjustment maneuver ||
 | **186:15:58** | Terminal phase initiation | rev.52 |
 | **187:37:15** | Docking ||
@@ -199,7 +199,7 @@ Le planning des MCC pour Apollo 17, dans le plan de vol, était le suivant:
 | MCC 3| 066:55:00 |
 | MCC 4| 083:55:00 |
 
-A 035:30:00 GET, Apollo 17 a procédé à une seule midcourse correction (la MCC 2). Cela consiste, en fonction de la position effective d'Apollo, de recalculer la trajectoire, en afinant les paramètres. En effectuant une brève poussée de correction le vaisseau affine ainsi son approche.
+A 035:30:00 GET, Apollo 17 a procédé à une seule midcourse correction (la MCC 2), et une poussée de 1,6s. Cela consiste, en fonction de la position effective d'Apollo, de recalculer la trajectoire, en afinant les paramètres. En effectuant une brève poussée de correction le vaisseau affine ainsi son approche.
 
 On suggère de ne pas respecter la situation historique, mais plutôt de procéder à toutes les MCC du programme. Si en revanche le BT indique 0s, cela signifie que la poussée en question n'est pas nécessaire.
 
