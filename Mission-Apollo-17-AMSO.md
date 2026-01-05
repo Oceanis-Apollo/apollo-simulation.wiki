@@ -77,80 +77,26 @@ Paramètres de navigation AMSO initialisés dans le scénario:
 Le décollage est effectué automatiquement piloté par l'Instrument Unit de la Saturn V. On devrait être en orbite à une altitude voisine de 173km d'après le plan de vol. 170km en conditions historiques. En réalité le simulateur nous place à 166.7km (altitude pour toutes les missions à partir d'Apollo 15, 187.7km pour les précédentes).
 
 ## Translunar Injection (TLI)
-C'est probablement la manoeuvre la plus complexe à programmer. Il faut ici déterminer la trajectoire que doit suivre le train spatial pour se mettre en route vers la Lune. Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée adéquate qui va conduire Apollo au plus près de la Lune. Usuellement cette opération de calcul était conduite par le [RTCC (Real-Time Computer Complex)](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_msc_rtcc) d'IBM à Huntsville. Le fameux ordinateur embarqué [AGS (Apollo Guidance Computer)](https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer), était nourri de paramètres calculés par le RTCC et transmis par Mission Control aux astronautes. Donc en permanence l'AGS était informé de corrections nécessaires à effectuer, et appliquait les commandes adéquates au vaisseau en fonction de ces paramètres.  
+C'est probablement la manoeuvre la plus complexe à programmer. Il faut ici déterminer la trajectoire que doit suivre le train spatial pour se mettre en route vers la Lune. Le 3eme étage de Saturn V (SIVb) va être rallumé pour effectuer la poussée adéquate qui va conduire Apollo au plus près de la Lune. Usuellement cette opération de calcul était conduite par le [RTCC (Real-Time Computer Complex)](http://www.de-la-terre-a-la-lune.com/apollo.php?page=technos_msc_rtcc) d'IBM à Huntsville. Le fameux ordinateur embarqué [AGS (Apollo Guidance Computer)](https://fr.wikipedia.org/wiki/Apollo_Guidance_Computer), était nourri de paramètres calculés par le RTCC et transmis par Mission Control aux astronautes. Donc en permanence l'AGC était informé de corrections nécessaires à effectuer, et appliquait les commandes adéquates au vaisseau en fonction de ces paramètres.  
 Le calcul de la TLI consiste donc à déterminer le paramétrage de poussée calculé par le RTCC et ensuite programmé dans l'AGC.  
 
-Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. C'est supérieur à ce que la simulation peut donner. On dispose en effet de 340s de carburant environ.
-
-### Méthode IMFD
-**NOTA BENE:** Compte tenu des incertitudes concernant IMFD lorsque CSM et LEM sont ensemble, on peut avoir des doutes sur la situation de la TLI où SIVb CSM et LEM sont ensemble. Mais la méthode ci dessous a été testée et a fonctionné. Cela dit le poids du LEM dans l'ensemble, ne doit pas influencer beaucoup dans une telle poussée.
-
-Activer IMFD (Interplanetary) à gauche et à droite.  SEL - Interplanetary
-
-A Gauche:  
-- MNU - MOD: Global Configuration
-- Mission Timer -> GET
-- Landing Target -> Taurus Littrow
-- MNU - Course  
-- Tranfsfert Programs: Target Intercept - SET  
-- Target Object Required, Select the Target - TGT - 'Moon'  
-- Realtime -> Off-Axis  
-- MOD - Operation modes:  Offset Disabled -> Velocity Frame (Vel. Frame)  
-- ??? Rad = 8M
-- MOD (pour voir la carte)
-
-Sur l'IMFD de gauche on a donc initié IMFD en programme *Target Interception* à destination de la Lune. L'IMFD effectue donc par défaut un calcul allant de l'orbite actuelle visant le centre de la Lune. Le mode de poussée choisi est *Off-Axis* qui est un mode de calcul particulièrement approprié aux injections translunaires et aux missions Apollo en particulier. Il consiste à calculer un vecteur de poussée sur les trois dimensions tangentielle à la trajectoire du vaisseau, et en particulier de compenser un éventuel décalage dans le cas où les orbites de départ et d'arrivée ne sont pas parfaitement alignées. Ensuite l'offset a été activé. Cela permet, au lieu de viser le centre de la Lune, de s'en écarter d'un vecteur dont on fixe le paramètre en coordonnées sphériques (latitude, longutude, et rayon). On a fixé ici un rayon de 8M (8.10^6m = 8000km).
-
-A Droite:   
-- MNU - PG - '0'  
-- MAP - TGT - 'Moon'  
-- MOD (jusqu'à avoir l'écran *Map-config*)  
-- Time Limit -> 600k  
-- MOD (écran *Map*)  
-- Désactiver Azo  
-- Activer Dsp (All)    
-- Activer Int  
-- Activer Plan (Course-Plan)  
-- REF - 'Moon'  
-- CNT - 'r-moon'  
-
-L'IMFD de droite est partagé avec celui de gauche; Cela signifie qu'ils travaillent tous deux sur le même calcul. Ce qu'on a programmé à droite c'est une vue *Map*, donc une carte. Le référentiel de cette carte est la Lune. Le paramètre time limit borne le calcul de trajectoire à 600 000s dans le futur (soit environ 7 jours), largement de quoi faire l'aller vers la Lune. On a centré la carte sur la Lune dont on voit la trajectoire, mais surtout la trajectoire calculée subissant l'influence lunaire.
-A Gauche
-- BV (on lit le Burn Time BT en secondes)
-
-L'étage SIVb qui va effectuer la poussée dispose d'environ 340s de carburant. Il faut donc trouver une trajectoire bien en dessous de cette valeur de BT. NOTA: le temps de poussée (BT) est lié au dV qui représente la variation de vitesse que doit fournir la poussée. Donc faire diminuer BT revient à diminuer dV. C'est ce paramètre qu'on va surveiller.  
-Pour ça on peut jouer sur TeJ (Time of Ejection), soit l'heure à laquelle est effectuée la poussée TLI. Un bon point de départ est de le fixer à **003:12:37 GET** pour respecter la situation historique.  
-On peut aussi intervenir sur TIn (Time of Injection), qui est l'heure de la LOI (Lunar Orbit Insertion). Sa valeur historique est **086:14:23 GET**, on lui ajoute 3mn (millieu de la poussée d'environ 6mn) pour matérialiser que le périapsis doit se trouver au symétrique entre le début et la fin de poussée.  
-On la difficulté consiste à jouer sur les paramètres d'Offset Lon, Lat et Rad, en surveillant l'évolution de TIn, PeA, et EqI **à droite**.
-
-En résumé, les valeurs nominales sont:
-- TeJ = 003:12:37 GET  
-- TIn = 086:14:23 GET + 3mn = 086:17:23 GET
-Tatonner avec les paramètres suivants
-- Rad 8M régler pour PeA à droite entre 100k et 150k, 120k c'est bien.
-- Lat régler pour EqI à droite le plus proche possible de 179°
-- Lon pour que TIn soit le plus proche de 086:17:23
-
-Et il faut faire en sorte d'être à moins de 340s de BT. Vérifier les paramètres à 30mn de la TLI au maximum.
-
-A gauche:
-- AB
-On active ainsi l'autoburn, comme si l'AGC allait prendre le relais.
+Pour info, le BT pour la TLI prévue pour Apollo 17 dans le plan de vol était de 5mn45,7s soit 345,7s, et la poussée a en fait duré 351s. NOTA: Pour évaluer le burn time maximal on peut considérer que la SIVb donne un temps de poussée de 4.7s/k de carburant. Le temps de poussée (BT) est lié au dV qui représente la variation de vitesse que doit fournir la poussée. Donc faire diminuer BT revient à diminuer dV. C'est ce paramètre qu'on surveille. 
 
 ### Méthode LTMFD
-Le problème de calcul à résoudre est le même, en revanche l'emploi du MFD est plus simple.  
 On passe en programme TLI et on paramètre comme ceci:  
-- Mod: Surface  
+- Mod: Surface (on vise un point à la surface de la Lune).  
 - FSt: TLI  
 - TIg: Manual  
 - Frm: Ecliptic  
-- Tgt: Taurus Littrow (on peut utiliser + / - pour choisir dans une liste)  
-- PeT: 086:17:23 GET  
-- PeA: 96k (altitude historique)  
-- TIg: 003:12:37 GET  
-- EXE lance le calcul. Il ne faut pas l'effectuer trop tôt (10 à 15mn avant c'est très bien).  
-- DV permet de visualiser les paramètres de correction de trajectoire.  
-- EXE une fois le calcul effectué lance l'autoburn.  
+- Tgt: Taurus Littrow (Le point d'atterrissage d'Apollo 17. On peut utiliser + / - pour choisir dans une liste)  
+- PeT: 086:17:43 GET (horaire historique de la poussée LOI + 200s, ces 200s correspondent à la moitié de la poussée de LOI qui doit correspondre au passge au périgée lunaire)  
+- PeA: 95k (altitude au passage au périgée prévue dans le plan de vol)  
+- TIg: 003:12:37 GET (horaire de TLI historique) 
+- EXE: Lance le calcul. Effectuer le dernier calcul 30m environ avant l'horaire de poussée.  
+- DV: Permet de visualiser les paramètres de correction de trajectoire.  
+- EXE: Une fois le calcul effectué lance l'autoburn.  
+
+Il est possible de passer TIg en "Auto", et laisser LTMFD décider de l'horaire de poussée. On obtient en général un burn time optimal. Cependant il est important d'attendre d'avoir terminé la première orbite avant d'effectuer ce calcul. La TLI est effectuée lors de la 2eme orbite.  
 
 A gauche, il est utile d'ouvrir un autre LTMFD en programme *Flight Monitor*. Cela permet de visualiser la trajectoire en cours, et ses paramètres.
 
@@ -203,28 +149,15 @@ A 035:30:00 GET, Apollo 17 a procédé à une seule midcourse correction (la MCC
 
 On suggère de ne pas respecter la situation historique, mais plutôt de procéder à toutes les MCC du programme. Si en revanche le BT indique 0s, cela signifie que la poussée en question n'est pas nécessaire.
 
-### Méthode IMFD
-La procédure est identique à celle employée pour la TLI, à une seule différence, le mode n'est plus *off-axis*, on doit utiliser *realtime*. Tout le reste est effectué de la même manière.
-
-Solution trouvée pour les scénarios livrés: 
-- Lon -8.50°  
-- Lat 0.00°  
-- Rad 12.41M  
-- TIn 86:17:49  
-- PeA 121.6k  
-- EqI 174.50  
-- BT 12.68s (pas terrible! Usuellement une MCC dure moins d'une seconde)  
-Pour améliorer les temps de burn peut_être aurait fallu réussir une meilleure TLI, ou faire la MCC 1.
-
 ### Méthode LTMFD
 On est encore en programme TLI et on paramètre comme ceci:  
 - Mod: Surface
 - FSt: TLCC
 - TIg: Manual
 - Frm: Ecliptic
-- Tgt: Taurus Littrow (on peut utiliser + / - pour choisir dans une liste)
-- PeT: 086:17:23 GET
-- PeA: 96k (altitude historique)
+- Tgt: Taurus Littrow
+- PeT: 086:17:43 GET
+- PeA: 95k
 - TIg: Dépend du moment de la MCC
 
 ## Jettison SIM bay Pannel
