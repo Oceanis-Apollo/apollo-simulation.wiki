@@ -177,7 +177,7 @@ La LOI historique a eu lieu à 086:14:23 GET. Mais avec LTMFD on ne peut pas ré
 - Frm: Ecliptic (?)    
 - APA: 315k  
 - PeA: 96k  
-- TrA: 0.0 (?)  
+- TrA: -20° (Documentation LTMFD)  
 
 A droite on peut activer le LTMFD programme *Flight Monitor* pour visualiser le résultat de LOI.
 
