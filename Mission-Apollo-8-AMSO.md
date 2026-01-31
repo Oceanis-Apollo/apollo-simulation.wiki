@@ -6,6 +6,19 @@ Il existe un Sound Pack pour Apollo 8 dont on conseille l'installation. Il est d
 
 Pour installer ce module il suffit de le déployer en racine de %_ORBITER_2016%.
 
+## Scénarios
+Un certain nombre de scénarios sont disponibles depuis le launcher. Ils se trouvent dans `apollo-simulation\Apollo-08\AMSO`:  
+- **Apollo-08_Launch**: 5mn30s avant le décollage.  
+- **Apollo-08_GET-000-58-09**: GET 000:58:09, en orbite terrestre après le lancement.  
+- **Apollo-08_GET-002-59-00**: GET 002:59:00, en orbite terrestre juste avant la TLI.  
+- **Apollo-08_GET-003-31-08**: GET 003:31:08, après la séparation CSM / SIVb.  
+- **Apollo-08_GET-011-02-22**: GET 011:02:22, juste après la MCC 1.  
+- **Apollo-08_GET-061-27-13**: GET 061:27:13, après la MCC 2.  
+- **Apollo-08_GET-069-08-02**: GET 069:08:02, juste avant la LOI 1.  
+- **Apollo-08_GET-073-31-19**: GET 073:31:19, juste avant la LOI 2.  
+- **Apollo-08_GET-089-32-59**: GET 089:32:59, après la TEI, au départ de la Lune.  
+- **Apollo-08_GET-104-00-40**: GET 104:00:40, après la MCC 3, en approche terrestre.  
+
 ## Déroulement de la mission
 Le lancement était programmé pour 1968-12-21 07:51:00 EST = 1968-12-21 12:51:00 UTC.  
 Les moments importants de la mission sont:
