@@ -5,6 +5,13 @@ Il existe un Sound Pack pour Apollo 17 dont on conseille l'installation. Il est 
 
 Pour installer ce module il suffit de le déployer en racine de `%_ORBITER_2016%`.
 
+## Scénarios
+Un certain nombre de scénarios sont disponibles depuis le launcher. Ils se trouvent dans `apollo-simulation\Apollo-17\AMSO`:  
+- Apollo-17_Launch: 5mn30s avant le décollage.
+- Apollo-17_GET-000-15-00: GET 000:15:00, l'étage SIVb et le CSM sont en orbite terrestre.
+- Apollo-17_GET-086-35-28: GET 086:35:28, juste après la LOI, LM / CSM sont en orbite lunaire.
+- Apollo-17_GET-110-55-36: GET 110:55:36, le LM vient d'atterrir sur la Lune, le CSM est en orbite d'attente.
+
 ## Problème IMFD ?
 De multiples tests lors de la LOI, avec différentes configurations, et différents scénarios (y compris ceux fournis dans AMSO), montrent que l'entrée en orbite n'est pas faite correctement. Au lieu d'avoir un ApA de 315k, il est plutôt de 315M. Après de longues recherches la confirmation du problème est ici [AMSO for Orbiter 2016 released - Orbiter Forum](https://www.orbiter-forum.com/threads/amso-for-orbiter-2016-released.37600/post-561261).  
 A première vue, il semble que le dV soit correct, mais c'est le BT qui est incorrect. Et l'intuition qui vient, c'est que la masse utilisée pour le calcul de la durée de poussée est erronée.  
