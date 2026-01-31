@@ -358,11 +358,12 @@ En tatonnant avec TIg autour de 234:00:00 et Hed. On cherche une solution dont l
 
 ## Mid Course Corrections
 Le planning des MCC était le suivant:  
-| MCC | GET |
-| --- | --- |
-| MCC 5 | 253:40:00 |
-| MCC 6 | 282:18:00 |
-| MCC 7 | 301:18:00 |
+Compte tenu du décalage de 2h40 au moment du lancement il faut rectifier ces GET:  
+| MCC | GET plan de vol | GET |
+| --- | --- | --- |
+| MCC 5 | 253:40:00 | 250:00:00 |
+| MCC 6 | 282:18:00 | 279:38:00 |
+| MCC 7 | 301:18:00 | 298:38:00 |
 
 Pour les MCC on garde ReT, Hed, ReA, on fixe TIg à l'horaire de la MCC, FSt: TECC.
 
