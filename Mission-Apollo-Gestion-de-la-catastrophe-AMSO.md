@@ -24,9 +24,15 @@ Durant la Launch Phase, on identifie essentiellement 4 sous phases appelées mod
 Le [Flight Manual d'Apollo 8, par exemple](https://drive.proton.me/urls/3EBS4NSCNG#7n3nnytxfkRY) détaille un peu plus les 4 modes.  
 
 ### Mode I
-Pendant le Mode I, c'est le LES qui gère automatiquement la séquence d'urgence. Il y a trois sous modes du mode I:
-- Mode Ia: Du Pad à 42s de vol. On est en altitude basse. Il n'est pas possible de stopper les moteurs du lanceur, car les conséquences d'un arrêt seraient plus destructrices que le problème de vol lui même. La vidéo [The 30 Seconds Saturn Five Was Not Allowed to Fail - apollo11space - Youtube](https://youtu.be/54YIANJ2pU8?si=HgAUK5xw-TZf_KEa) évoque ce point.
+Pendant le Mode I, c'est le LES qui gère automatiquement la séquence d'urgence. Il y a trois sous modes du mode I:  
+- Mode Ia: Du Pad à 42s de vol. On est en altitude basse. Il n'est pas possible de stopper les moteurs du lanceur, car les conséquences d'un arrêt seraient plus destructrices que le problème de vol lui même. La vidéo [The 30 Seconds Saturn Five Was Not Allowed to Fail - apollo11space - Youtube](https://youtu.be/54YIANJ2pU8?si=HgAUK5xw-TZf_KEa) évoque ce point.  
+  Le LES déclenche une séquence qui éjecte le CM, l'éloigne rapidement vers la mer et à une altitude suffisante (utilisation du PC motor pour produire une rotation). Les réservoirs de carburant des RCS du CM sont vidés rapidement, l'apex est éjecté et les drogues, puis les parachutes sont déployés.
+- Mode Ib: 42s à 1mn 50s. On est à altitude moyenne. Mais surtout on est dans la zone Max Q (50s à 1mn40s) où une annulation et donc une éjection du CM par le LES soit très risquée. En effet, dans cette zone, il est probable que les effets de l'éjection ne détruise le Command Module, où ne fasse subir aux astronautes des contraintes physiques mortelles. Le sujet est abordé dans la vidéo [Why Saturn V Could Not Abort During Max Q - apollo11space - Youtube](https://youtu.be/acaor4kyhkc?si=nYCrn0I9rRi24gOS).
+  La séquence LES du mode Ib est similaire à celle du mode Ia, sans la rotation produite par le PC motor, et l'évacuation rapide du carburant des RCS. Les canards permettent l'orientation correcte du CM et sa stabilisation.
+- Mode Ic: 1mn50s à 3mn07s. Le lanceur est à haute altitude, de sorte que la faible atmosphère ne permet pas aux canards d'orienter le CM. L'équipage doit effectuer une correction manuelle pour placer le Command Module dans une position de retour adéquate. Le LES gère le reste.
 
 ## Bibliographie:
 - [APOLLO EXPERIENCE REPORT - ABORT PLANNING - NASA](https://drive.proton.me/urls/XEV40VJDRW#NPzxO38JFcM0)  
 - [Saturn V Flight Manual SA 503](https://drive.proton.me/urls/3EBS4NSCNG#7n3nnytxfkRY)
+- [The 30 Seconds Saturn Five Was Not Allowed to Fail - apollo11space - Youtube](https://youtu.be/54YIANJ2pU8?si=HgAUK5xw-TZf_KEa)
+- [Why Saturn V Could Not Abort During Max Q - apollo11space - Youtube](https://youtu.be/acaor4kyhkc?si=nYCrn0I9rRi24gOS)
