@@ -10,5 +10,23 @@ Le document [APOLLO EXPERIENCE REPORT - ABORT PLANNING - NASA](https://drive.pro
 
 On va donc essayer d'étudier ici en détail comment on gère une situation d'urgence lors de chacune de ces phases.  
 
+## Launch Phase
+La phase de lancement est considérée comme la plus dangereuse du vol. En particulier, les dangers portent sur les 3 astronautes mais aussi éventuellement sur l'infrastructure de pas de tir et éventuellement les personnes à proximité. Par ailleurs c'est au moment du décollage qu'il y a le potentiel explosif le plus grand. Au fur et à mesure que le lanceur s'éloigne, le danger diminue, ainsi qu'à chaque séparation d'un étage.  
+L'analyse d'un dysfonctionnement, et la décision d'un abandon est la conséquence du monitoring effectué par le mission control, ou l'équipage, ou l'Emergency Detection System (EDS). Une série de paramètres de vol sont surveillés: fonctionnement des moteurs, attitude (orientation) du véhicule, vitesse de modification de l'attitude (rotations essentiellement), état des appareils de contrôle de position et de guidage, accélération (les g), et pression dans les réservoirs. Tout écart de ces paramètres est toléré dans certaines limites, au delà de ces limites l'annulation est déclenchée.  
+L'anullation peut être déclenchée par l'EDS, l'équipage, ou en dernier ressort le mission control.  
+
+Durant la Launch Phase, on identifie essentiellement 4 sous phases appelées modes:  
+- Mode I: On est en mode atmosphérique, ce qui implique un risque d'explosion plus important que lors du reste du vol. Il est donc indispensable de disposer d'un système permettant d'éloigner rapidement le module de commande du lanceur. Ce dispositif est la LES tower (Launch Escape Subsystem). L'annulation de la mission pendant le mode 1, produit une séparation du module de commande, et une poussée immédiate des moteurs du LES qui éloigne rapidement les astronautes, et les place dans des conditions permettant aux parachutes du module de commande de s'ouvrir et ainsi de laisser retomber le module de commande en toute sécurité.
+- Mode II: Pour ce mode on se trouve à une altitude où les effets atmosphériques ne conduisent pas à un risque élevé d'explosion. Dans ce mode, une annulation conduit à l'éjection du CSM suivie d'une orientation pour lui permettre une rentrée atmosphérique correcte, puis on procède à une rentrée classique.
+- Mode III: Dans ce cas la vitesse acquise nécessite une poussée rétrograde effectuée par le CSM avant rentrée dans l'atmosphère. Cette nécessité d'une poussée est la conséquence de deux causes: la nécessité de réduire la vitesse d'entrée dans l'atmosphère, mais aussi la nécessité de retomber dans une zone maritime.
+- Mode IV: Si on est à moins de 2 minutes de la fin de poussée de mise en orbite, l'annulation de mission consiste à séparer le CSM, et l'utiliser pour terminer la mise en orbite. Ensuite, une fois en orbite, une solution de retour sur Terre est mise en place de façon classique.   
+
+Le [Flight Manual d'Apollo 8, par exemple](https://drive.proton.me/urls/3EBS4NSCNG#7n3nnytxfkRY) détaille un peu plus les 4 modes.  
+
+### Mode I
+Pendant le Mode I, c'est le LES qui gère automatiquement la séquence d'urgence. Il y a trois sous modes du mode I:
+- Mode Ia: Du Pad à 42s de vol. On est en altitude basse. Il n'est pas possible de stopper les moteurs du lanceur, car les conséquences d'un arrêt seraient plus destructrices que le problème de vol lui même. La vidéo [The 30 Seconds Saturn Five Was Not Allowed to Fail - apollo11space - Youtube](https://youtu.be/54YIANJ2pU8?si=HgAUK5xw-TZf_KEa) évoque ce point.
+
 ## Bibliographie:
 - [APOLLO EXPERIENCE REPORT - ABORT PLANNING - NASA](https://drive.proton.me/urls/XEV40VJDRW#NPzxO38JFcM0)  
+- [Saturn V Flight Manual SA 503](https://drive.proton.me/urls/3EBS4NSCNG#7n3nnytxfkRY)
