@@ -39,6 +39,7 @@ La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précis
 - Ejection du CM.  
 
 ### Mode III
+Il n'y a pas de définition précise du mode III, on va considérer le passage en mode III à partir de la séparation de l'étage SII.  
 Le moteur SPS est utilisé pour ralentir l'ensemble CSM (manœuvre rétrograde) afin d'atterrir à un point prédéterminé dans l'océan Atlantique. La durée de la combustion du SPS dépend du moment où l'interruption de mission est déclenchée. Une fois la manœuvre rétrograde terminée, le module de commande se sépare du module de service, adopte l'attitude de rentrée atmosphérique et suit les procédures de rentrée normales.  
 La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précise la manoeuvre:  
 - 00:00 Séparation CSM / LV
@@ -49,6 +50,7 @@ La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précis
 - Ejection du CM.  
 
 ### Mode IV
+Le mode IV est défini différement dans certains documents. Soit 2mn avant la mise en orbite, soit une vitesse supérieure à 7315m/s (24 000pieds/s).  
 Pour ce mode on ne va pas décrire la procédure en détail telle qu'elle est décrite dans la checklist.  
 On commence par séparer le CSM du LV. Puis on se place de telle manière à effectuer un burn de mise en altitude stable, avec un périgée supérieur à 139km (75nm), et apogée max à 370km (200nm). Mais dans ce cas la solution prévue dépend énormément des circonstances. Une fois en orbite il est possible de calculer une trajectoire de rentrée atmosphérique.
 
