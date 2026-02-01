@@ -32,7 +32,28 @@ Pendant le Mode I, c'est le LES qui gère automatiquement la séquence d'urgence
 - **Mode IC**: 1mn50s à 3mn07s. La La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précise de 16.5nm = 30km à l'éjection de la tour LES. Le lanceur est à haute altitude, de sorte que la faible atmosphère ne permet pas aux canards d'orienter le CM. La checklist indique que au dessus de 32nm = 60km, l'équipage doit effectuer une correction manuelle pour placer le Command Module dans une position de retour adéquate. Le LES gère le reste.
 
 ### Mode II
+Les moteurs RCS du SM sont utilisés pour éloigner le CSM du LV, sauf si le véhicule risque d'exploser ou si des on subit des taux de rotation excessifs lors de la séparation LV/CSM. Lorsque le CSM est à une distance de sécurité et stable, le CM est séparé du SM et manœuvré pour adopter une attitude de rentrée atmosphérique. Une procédure de rentrée atmosphérique normale est ensuite executée.  
+La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précise la manoeuvre:  
+- 00:00 Séparation du CSM  
+- 00:24 V82E = Donne les paramètres orbitax. L'objectif est de mesurer le temps avant la chute libre. Si ce temps est supérieur à 2mn, il faut placer le CSM en position yaw=45° gauche.  
+- Ejection du CM.  
 
+### Mode III
+Le moteur SPS est utilisé pour ralentir l'ensemble CSM (manœuvre rétrograde) afin d'atterrir à un point prédéterminé dans l'océan Atlantique. La durée de la combustion du SPS dépend du moment où l'interruption de mission est déclenchée. Une fois la manœuvre rétrograde terminée, le module de commande se sépare du module de service, adopte l'attitude de rentrée atmosphérique et suit les procédures de rentrée normales.  
+La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précise la manoeuvre:  
+- 00:00 Séparation CSM / LV
+- 00:24 
+  Si l'altitude augmente: Mise en position roll=180°, pitch=194°, yaw=0° (ce qui est important c'est le pitch 194° quasi parfaitement rétrograde à 14° près).  
+  - 02:05: Poussée jusqu'à vitesse verticale nulle (arrêt de la montée).
+- Si le temps avant la chute libre est supérieur à 2mn, on place le CSM en position yaw=45° gauche.  
+- Ejection du CM.  
+
+### Mode IV
+Pour ce mode on ne va pas décrire la procédure en détail telle qu'elle est décrite dans la checklist.  
+On commence par séparer le CSM du LV. Puis on se place de telle manière à effectuer un burn de mise en altitude stable, avec un périgée supérieur à 139km (75nm), et apogée max à 370km (200nm). Mais dans ce cas la solution prévue dépend énormément des circonstances. Une fois en orbite il est possible de calculer une trajectoire de rentrée atmosphérique.
+
+### Valeurs nominales de rentrée
+Les valeurs nominales de rentrée sont à 122km d'altitude (400 000 pieds), un angle de 6.5°, et une vitesse de 11km/s (36k pieds/s). L'objectif est de passer sous la vitesse de 7770m/s qui assure de ne pas repartir en orbite.
 
 ## Bibliographie:
 - [APOLLO EXPERIENCE REPORT - ABORT PLANNING - NASA](https://drive.proton.me/urls/XEV40VJDRW#NPzxO38JFcM0)  
