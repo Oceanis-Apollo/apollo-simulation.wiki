@@ -39,7 +39,7 @@ La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précis
 - Ejection du CM.  
 
 ### Mode III
-Il n'y a pas de définition précise du mode III, on va considérer le passage en mode III à partir de la séparation de l'étage SII.  
+Il n'y a pas de définition précise du mode III. Un document indique 90km d'altitude (50nm), sinon on va considérer le passage en mode III à partir de la séparation de l'étage SII.  
 Le moteur SPS est utilisé pour ralentir l'ensemble CSM (manœuvre rétrograde) afin d'atterrir à un point prédéterminé dans l'océan Atlantique. La durée de la combustion du SPS dépend du moment où l'interruption de mission est déclenchée. Une fois la manœuvre rétrograde terminée, le module de commande se sépare du module de service, adopte l'attitude de rentrée atmosphérique et suit les procédures de rentrée normales.  
 La [Checklist CSM](https://drive.proton.me/urls/59J5C93YR4#jiApDIY9Rb5f) précise la manoeuvre:  
 - 00:00 Séparation CSM / LV
